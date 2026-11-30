@@ -502,5 +502,36 @@ const EPISODES = [
         {name:"블랙 숄더백", price:22900, ok:true, hide:false, url:"https://link.coupang.com/a/i4wRHV3Ogu", img:"ootd9m_n_4_5.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD10",
+    label: "OOTD 10",
+    pov: "아침마다 옷장 앞에서 뭐 입지만 반복하는 나",
+    looks: [
+      { name: "스카이블루 가디건 플리츠 미니 룩", imgs: ["ootd10m_l1_1.jpg"], items: [
+        {name:"스카이블루 크롭 니트 가디건", price:14680, ok:true, hide:false, url:"https://link.coupang.com/a/i6VNaQx5uC", img:"ootd10m_n_1_1.jpg"},
+        {name:"아이보리 플리츠 미니스커트", price:18220, ok:true, hide:false, url:"https://link.coupang.com/a/i6VNaWGlZ6", img:"ootd10m_n_1_2.jpg"},
+        {name:"아이보리 퍼 숏부츠", price:21900, ok:true, hide:false, url:"https://link.coupang.com/a/i6VNa4CxpI", img:"ootd10m_n_1_3.jpg"},
+        {name:"아이보리 미니 숄더백", price:19700, ok:true, hide:false, url:"https://link.coupang.com/a/i6VNbbfFE4", img:"ootd10m_n_1_4.jpg"}
+      ]},
+      { name: "카키 항공점퍼 데님 미니 룩", imgs: ["ootd10m_l2_1.jpg"], items: [
+        {name:"카키 크롭 항공점퍼", price:20800, ok:true, hide:false, url:"https://link.coupang.com/a/i6VNbh5a6S", img:"ootd10m_n_2_1.jpg"},
+        {name:"연청 A라인 데님 미니스커트", price:18000, ok:true, hide:false, url:"https://link.coupang.com/a/i6VNbou2Kq", img:"ootd10m_n_2_2.jpg"},
+        {name:"라이트 그레이 니트 레그워머", price:9800, ok:true, hide:false, url:"https://link.coupang.com/a/i6VNbv9C1Y", img:"ootd10m_n_2_3.jpg"},
+        {name:"블랙 레이스업 워커", price:18900, ok:true, hide:false, url:"https://link.coupang.com/a/i6VNbJvmnc", img:"ootd10m_n_2_4.jpg"},
+        {name:"블랙 숄더백", price:18200, ok:true, hide:false, url:"https://link.coupang.com/a/i6VNbQAKoC", img:"ootd10m_n_2_5.jpg"}
+      ]},
+      { name: "레드 체크 자켓 블랙 미니 룩", imgs: ["ootd10m_l3_1.jpg"], items: [
+        {name:"레드 타탄 체크 크롭 자켓", price:22070, ok:true, hide:false, url:"https://link.coupang.com/a/i6VNbXM4T6", img:"ootd10m_n_3_1.jpg"},
+        {name:"블랙 H라인 미니스커트", price:15310, ok:true, hide:false, url:"https://link.coupang.com/a/i6VNb52z0e", img:"ootd10m_n_3_2.jpg"},
+        {name:"블랙 통굽 로퍼", price:21900, ok:true, hide:false, url:"https://link.coupang.com/a/i6VNcjP01s", img:"ootd10m_n_3_3.jpg"},
+        {name:"블랙 미니백", price:19500, ok:true, hide:false, url:"https://link.coupang.com/a/i6VNcqsy2C", img:"ootd10m_n_3_4.jpg"}
+      ]},
+      { name: "아이보리 니트 원피스 롱부츠 룩", imgs: ["ootd10m_l4_1.jpg"], items: [
+        {name:"아이보리 골지 니트 미니 원피스", price:8800, ok:true, hide:false, url:"https://link.coupang.com/a/i6VNcuJGjQ", img:"ootd10m_n_4_1.jpg"},
+        {name:"다크브라운 롱부츠", price:25800, ok:true, hide:false, url:"https://link.coupang.com/a/i6VNcAiak0", img:"ootd10m_n_4_2.jpg"},
+        {name:"다크브라운 숄더백", price:17900, ok:true, hide:false, url:"https://link.coupang.com/a/i6VNcF4vca", img:"ootd10m_n_4_3.jpg"}
+      ]}
+    ]
   }
 ];
