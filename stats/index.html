@@ -77,7 +77,7 @@ td.nm small{display:block;color:var(--sub);font-size:11.5px}
 </div>
 <script>
 (function(){
-  var U='https://mmhwibktabalqtrvblyt.supabase.co', K='sb_publishable_u4HV1l7KkTm7qRGVg_0MsA_9GmAnbZW', CH='all', DV='20261201005047';
+  var U='https://mmhwibktabalqtrvblyt.supabase.co', K='sb_publishable_u4HV1l7KkTm7qRGVg_0MsA_9GmAnbZW', CH='all', DV='20261201005255';
   var CHN={minji:'민지',yaar:'야르',peachmilk:'하린',denimdaily:'지우'}, CHS=['minji','yaar','peachmilk','denimdaily'];
   try{ var sc=localStorage.getItem('ootd_stats_ch'); if(sc==='all'||CHN[sc]) CH=sc; }catch(e){}
   var $=function(id){return document.getElementById(id)};
@@ -283,7 +283,7 @@ td.nm small{display:block;color:var(--sub);font-size:11.5px}
     var box=$('tk'); if(!box) return;
     var R=[]; all.forEach(function(v){ if(v._r) R=v._r; });
     var T=[], no=0, line=function(text){ T.push(text); no++; return '<div style="display:flex;gap:10px;align-items:center;border-top:1px solid var(--line);padding:10px 0"><span style="flex:none;width:22px;font-size:12px;color:var(--sub)">'+no+'</span><div style="flex:1;min-width:0;font-size:15px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere">'+esc(text)+'</div><button class="more cpbtn" data-i="'+(T.length-1)+'" style="flex:none;margin:0">복사</button></div>'; };
-    var h='<div class="card"><h2>댓글 답글</h2><p class="hint">어떤 댓글에나 복사해서 달 수 있는 답글이에요. 같은 문장을 연달아 달지 말고 돌려 가며 써 주세요.</p></div>';
+    var h='<div class="card"><h2>댓글 답글</h2><p class="hint">어떤 댓글에나 복사해서 달 수 있는 답글이에요. DM이 나간 뒤에 달고(보통 20분 안), 같은 문장을 연달아 달지 말고 돌려 가며 써 주세요.</p></div>';
     h+=R.length?R.map(function(g){ return '<div class="card"><h2>'+esc(g.g)+'</h2>'+g.list.map(line).join('')+'</div>'; }).join(''):'<div class="card"><p class="hint">아직 문구가 없어요.</p></div>';
     box.innerHTML=h;
     [].forEach.call(box.querySelectorAll('.cpbtn'),function(btn){ btn.onclick=function(){ var text=T[+btn.getAttribute('data-i')];
