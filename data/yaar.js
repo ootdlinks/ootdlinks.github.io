@@ -309,5 +309,41 @@ const EPISODES = [
         {name:"블랙 미니 숄더 토드백", price:20000, ok:true, hide:false, url:"https://link.coupang.com/a/iXmNQeXi8G", img:"ootd7y_n_10_4.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD08",
+    label: "OOTD 08",
+    pov: "카페 약속인데 뭐 입을지 한 시간째 고르는 나",
+    looks: [
+      { name: "아이보리 가디건 블랙 플리츠 룩", imgs: ["ootd8y_l1_1.jpg"], items: [
+        {name:"아이보리 케이블 크롭 니트 가디건", price:21370, ok:true, hide:false, url:"https://link.coupang.com/a/i7R18TzPHw", img:"ootd8y_n_1_1.jpg"},
+        {name:"블랙 밴딩 플리츠 A라인 미니스커트", price:13400, ok:true, hide:false, url:"https://link.coupang.com/a/i7R18YoGFo", img:"ootd8y_n_1_2.jpg"},
+        {name:"블랙 스퀘어 통굽 롱부츠", price:31900, ok:true, hide:false, url:"https://link.coupang.com/a/i7R186kR40", img:"ootd8y_n_1_3.jpg"}
+      ]},
+      { name: "핑크 가디건 아이보리 미니 룩", imgs: ["ootd8y_l2_1.jpg"], items: [
+        {name:"연핑크 크롭 니트 가디건", price:17800, ok:true, hide:false, url:"https://link.coupang.com/a/i7R19e4UFM", img:"ootd8y_n_2_1.jpg"},
+        {name:"아이보리 A라인 미니스커트", price:23590, ok:true, hide:false, url:"https://link.coupang.com/a/i7R19k6VjM", img:"ootd8y_n_2_2.jpg"},
+        {name:"흰 루즈 니삭스", price:9900, ok:true, hide:false, url:"https://link.coupang.com/a/i7R19pVb3s", img:"ootd8y_n_2_3.jpg"},
+        {name:"블랙 메리제인 슈즈", price:29790, ok:true, hide:false, url:"https://link.coupang.com/a/i7R19wsSwm", img:"ootd8y_n_2_4.jpg"},
+        {name:"아이보리 미니 숄더백", price:15180, ok:true, hide:false, url:"https://link.coupang.com/a/i7R19AZ8ma", img:"ootd8y_n_2_5.jpg"}
+      ]},
+      { name: "아이보리 터틀 부츠컷 데님 룩", imgs: ["ootd8y_l3_1.jpg"], items: [
+        {name:"아이보리 골지 터틀넥", price:22610, ok:true, hide:false, url:"https://link.coupang.com/a/i7R19Hwj7t", img:"ootd8y_n_3_1.jpg"},
+        {name:"중청 부츠컷 데님", price:27900, ok:true, hide:false, url:"https://link.coupang.com/a/i7R19N3Gk8", img:"ootd8y_n_3_2.jpg"},
+        {name:"브라운 앞코 롱부츠", price:30500, ok:true, hide:false, url:"https://link.coupang.com/a/i7R2bT4h9U", img:"ootd8y_n_3_3.jpg"},
+        {name:"브라운 숄더백", price:27400, ok:true, hide:false, url:"https://link.coupang.com/a/i7R2bZaKfQ", img:"ootd8y_n_3_4.jpg"}
+      ]},
+      { name: "블랙 터틀 레드 타탄 룩", imgs: ["ootd8y_l4_1.jpg"], items: [
+        {name:"블랙 슬림 터틀넥", price:36800, ok:true, hide:false, url:"https://link.coupang.com/a/i7R2b4gWmO", img:"ootd8y_n_4_1.jpg"},
+        {name:"레드 타탄 체크 미니스커트", price:26800, ok:true, hide:false, url:"https://link.coupang.com/a/i7R2b9Gejs", img:"ootd8y_n_4_2.jpg"},
+        {name:"블랙 가죽 니하이 부츠", price:34120, ok:true, hide:false, url:"https://link.coupang.com/a/i7R2ceu5hk", img:"ootd8y_n_4_3.jpg"},
+        {name:"블랙 숄더백", price:22900, ok:true, hide:false, url:"https://link.coupang.com/a/i7R2cjBhoi", img:"ootd8y_n_4_4.jpg"}
+      ]},
+      { name: "블랙 니트 조끼 레더 미니 룩", imgs: ["ootd8y_l5_1.jpg"], items: [
+        {name:"블랙 스퀘어넥 세미크롭 니트 조끼", price:16900, ok:true, hide:false, url:"https://link.coupang.com/a/i7R2ctPKx2", img:"ootd8y_n_5_1.jpg"},
+        {name:"블랙 H라인 레더 미니스커트", price:17900, ok:true, hide:false, url:"https://link.coupang.com/a/i7R2cym0nQ", img:"ootd8y_n_5_2.jpg"},
+        {name:"블랙 스판 니하이 롱부츠", price:45020, ok:true, hide:false, url:"https://link.coupang.com/a/i7R2cBZGpg", img:"ootd8y_n_5_3.jpg"}
+      ]}
+    ]
   }
 ];
