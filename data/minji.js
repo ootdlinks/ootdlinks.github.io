@@ -568,5 +568,36 @@ const EPISODES = [
         {name:"블랙 니하이 롱부츠", price:30600, ok:true, hide:false, url:"https://link.coupang.com/a/i7t51JHlgy", img:"ootd11m_n_5_3.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD12",
+    label: "OOTD 12",
+    pov: "월화수목금 다르게 입으려고 미리 짜 보는 나",
+    looks: [
+      { name: "라벤더 가디건 크림 미니 룩", imgs: ["ootd12m_l1_1.jpg"], items: [
+        {name:"라벤더 꽈배기 크롭 니트 가디건", price:19700, ok:true, hide:false, url:"https://link.coupang.com/a/i77NNAJ36W", img:"ootd12m_n_1_1.jpg"},
+        {name:"크림 트위드 H라인 미니스커트", price:15900, ok:true, hide:false, url:"https://link.coupang.com/a/i78dyXcYwK", img:"ootd12m_n_1_2.jpg"},
+        {name:"아이보리 메리제인", price:20130, ok:true, hide:false, url:"https://link.coupang.com/a/i77NNN2Wzs", img:"ootd12m_n_1_3.jpg"}
+      ]},
+      { name: "크림 니트 데님 롱부츠 룩", imgs: ["ootd12m_l2_1.jpg"], items: [
+        {name:"크림 부클 크롭 니트", price:15730, ok:true, hide:false, url:"https://link.coupang.com/a/i77NNSAcpg", img:"ootd12m_n_2_1.jpg"},
+        {name:"진청 H라인 데님 미니스커트", price:15900, ok:true, hide:false, url:"https://link.coupang.com/a/i77NNXXZEj", img:"ootd12m_n_2_2.jpg"},
+        {name:"카멜 스웨이드 셔링 롱부츠", price:37240, ok:true, hide:false, url:"https://link.coupang.com/a/i77NN3ESI0", img:"ootd12m_n_2_3.jpg"}
+      ]},
+      { name: "블랙 니트 그린 체크 미니 룩", imgs: ["ootd12m_l3_1.jpg"], items: [
+        {name:"블랙 슬림 골지 니트", price:17400, ok:true, hide:false, url:"https://link.coupang.com/a/i77NN8KKAK", img:"ootd12m_n_3_1.jpg"},
+        {name:"그린 체크 플리츠 미니스커트", price:8000, ok:true, hide:false, url:"https://link.coupang.com/a/i77NOecjbU", img:"ootd12m_n_3_2.jpg"},
+        {name:"블랙 페니 로퍼", price:19990, ok:true, hide:false, url:"https://link.coupang.com/a/i77NOjxvxc", img:"ootd12m_n_3_3.jpg"}
+      ]},
+      { name: "차콜 니트 원피스 롱부츠 룩", imgs: ["ootd12m_l4_1.jpg"], items: [
+        {name:"차콜 브이넥 니트 미니 원피스", price:13500, ok:true, hide:false, url:"https://link.coupang.com/a/i77NOoWNtR", img:"ootd12m_n_4_1.jpg"},
+        {name:"블랙 니하이 롱부츠", price:21900, ok:true, hide:false, url:"https://link.coupang.com/a/i77NOunrBA", img:"ootd12m_n_4_2.jpg"}
+      ]},
+      { name: "와인 숏패딩 블랙 미니 룩", imgs: ["ootd12m_l5_1.jpg"], items: [
+        {name:"와인 크롭 숏패딩", price:20700, ok:true, hide:false, url:"https://link.coupang.com/a/i77NOAhQc0", img:"ootd12m_n_5_1.jpg"},
+        {name:"블랙 H라인 밴딩 미니스커트", price:7900, ok:true, hide:false, url:"https://link.coupang.com/a/i77NOE7VTw", img:"ootd12m_n_5_2.jpg"},
+        {name:"블랙 통굽 앵클부츠", price:24760, ok:true, hide:false, url:"https://link.coupang.com/a/i77NOJHMC4", img:"ootd12m_n_5_3.jpg"}
+      ]}
+    ]
   }
 ];
