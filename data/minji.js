@@ -533,5 +533,40 @@ const EPISODES = [
         {name:"다크브라운 숄더백", price:17900, ok:true, hide:false, url:"https://link.coupang.com/a/i6VNcF4vca", img:"ootd10m_n_4_3.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD11",
+    label: "OOTD 11",
+    pov: "연말 약속이 다섯 개라 코디도 다섯 벌 짜는 나",
+    looks: [
+      { name: "버터옐로 니트 롱 플리츠 룩", imgs: ["ootd11m_l1_1.jpg"], items: [
+        {name:"버터옐로 꽈배기 브이넥 크롭 니트", price:16900, ok:true, hide:false, url:"https://link.coupang.com/a/i7t50fveqO", img:"ootd11m_n_1_1.jpg"},
+        {name:"아이보리 플리츠 롱스커트", price:26800, ok:true, hide:false, url:"https://link.coupang.com/a/i7t50lWlQ4", img:"ootd11m_n_1_2.jpg"},
+        {name:"베이지 퍼 숏부츠", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/i7t50pWRNY", img:"ootd11m_n_1_3.jpg"},
+        {name:"아이보리 퀼팅 미니 토트백", price:15500, ok:true, hide:false, url:"https://link.coupang.com/a/i7t50vplWC", img:"ootd11m_n_1_4.jpg"}
+      ]},
+      { name: "레드 니트 체크 미니 룩", imgs: ["ootd11m_l2_1.jpg"], items: [
+        {name:"레드 브이넥 니트", price:19900, ok:true, hide:false, url:"https://link.coupang.com/a/i7t50A4KjI", img:"ootd11m_n_2_1.jpg"},
+        {name:"베이지 체크 플리츠 미니스커트", price:22000, ok:true, hide:false, url:"https://link.coupang.com/a/i7t50GE4lM", img:"ootd11m_n_2_2.jpg"},
+        {name:"아이보리 골지 롱양말", price:8900, ok:true, hide:false, url:"https://link.coupang.com/a/i7t50LwnGS", img:"ootd11m_n_2_3.jpg"},
+        {name:"블랙 통굽 메리제인", price:25060, ok:true, hide:false, url:"https://link.coupang.com/a/i7t50QHgHs", img:"ootd11m_n_2_4.jpg"}
+      ]},
+      { name: "브라운 레더 자켓 아이보리 미니 룩", imgs: ["ootd11m_l3_1.jpg"], items: [
+        {name:"다크브라운 크롭 레더 자켓", price:23900, ok:true, hide:false, url:"https://link.coupang.com/a/i7t50WyBDo", img:"ootd11m_n_3_1.jpg"},
+        {name:"아이보리 코듀로이 플리츠 미니", price:19460, ok:true, hide:false, url:"https://link.coupang.com/a/i7t501pUYu", img:"ootd11m_n_3_2.jpg"},
+        {name:"다크브라운 앵클부츠", price:25500, ok:true, hide:false, url:"https://link.coupang.com/a/i7t506So68", img:"ootd11m_n_3_3.jpg"},
+        {name:"브라운 스웨이드 숄더백", price:21800, ok:true, hide:false, url:"https://link.coupang.com/a/i7t51cug20", img:"ootd11m_n_3_4.jpg"}
+      ]},
+      { name: "블랙 숏패딩 와이드 데님 룩", imgs: ["ootd11m_l4_1.jpg"], items: [
+        {name:"블랙 크롭 숏패딩", price:9990, ok:true, hide:false, url:"https://link.coupang.com/a/i7t51hWLbE", img:"ootd11m_n_4_1.jpg"},
+        {name:"중청 와이드 데님 팬츠", price:22900, ok:true, hide:false, url:"https://link.coupang.com/a/i7t51pjKk8", img:"ootd11m_n_4_2.jpg"},
+        {name:"화이트 통굽 스니커즈", price:19900, ok:true, hide:false, url:"https://link.coupang.com/a/i7t51vtgDk", img:"ootd11m_n_4_3.jpg"}
+      ]},
+      { name: "블랙 벨벳 원피스 퍼 볼레로 룩", imgs: ["ootd11m_l5_1.jpg"], items: [
+        {name:"블랙 벨벳 미니 원피스", price:24800, ok:true, hide:false, url:"https://link.coupang.com/a/i7t51AkzYq", img:"ootd11m_n_5_1.jpg"},
+        {name:"화이트 퍼 볼레로", price:38720, ok:true, hide:false, url:"https://link.coupang.com/a/i7t51FdRQW", img:"ootd11m_n_5_2.jpg"},
+        {name:"블랙 니하이 롱부츠", price:30600, ok:true, hide:false, url:"https://link.coupang.com/a/i7t51JHlgy", img:"ootd11m_n_5_3.jpg"}
+      ]}
+    ]
   }
 ];
