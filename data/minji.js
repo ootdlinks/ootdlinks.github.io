@@ -631,5 +631,51 @@ const EPISODES = [
         {name:"블랙 메리제인 힐", price:17900, ok:true, hide:false, url:"https://link.coupang.com/a/i9aKXoYeSy", img:"ootd13m_n_5_3.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD14",
+    label: "OOTD 14",
+    pov: "산타 코디 해 보려다 빨간 옷만 쌓인 나",
+    looks: [
+      { name: "산타 포인트 레드 가디건 룩", imgs: ["ootd14m_l1_1.jpg"], items: [
+        {name:"화이트 터틀넥 이너", price:39800, ok:true, hide:false, url:"https://link.coupang.com/a/jaiZrSLaCa", img:"ootd14m_n_1_1.jpg"},
+        {name:"레드 숏 니트 가디건(퍼 트림)", price:31300, ok:true, hide:false, url:"https://link.coupang.com/a/jagsPvpXXM", img:"ootd14m_n_1_2.jpg"},
+        {name:"블랙 플리츠 미니스커트", price:21500, ok:true, hide:false, url:"https://link.coupang.com/a/jagsPBlClU", img:"ootd14m_n_1_3.jpg"},
+        {name:"블랙 롱부츠", price:50000, ok:true, hide:false, url:"https://link.coupang.com/a/jagsPHfcSi", img:"ootd14m_n_1_4.jpg"},
+        {name:"루돌프 머리띠", price:6740, ok:true, hide:false, url:"https://link.coupang.com/a/jagsPMaiDA", img:"ootd14m_n_1_5.jpg"}
+      ]},
+      { name: "레드 체크 겹침 룩", imgs: ["ootd14m_l2_1.jpg"], items: [
+        {name:"화이트 블라우스 이너", price:21860, ok:true, hide:false, url:"https://link.coupang.com/a/jagsPTFd4S", img:"ootd14m_n_2_1.jpg"},
+        {name:"레드 체크 셔츠", price:16800, ok:true, hide:false, url:"https://link.coupang.com/a/jagsP2A6P6", img:"ootd14m_n_2_2.jpg"},
+        {name:"크림 니트 조끼", price:13800, ok:true, hide:false, url:"https://link.coupang.com/a/jagsP7Vu6m", img:"ootd14m_n_2_3.jpg"},
+        {name:"그린 체크 미니스커트", price:27060, ok:true, hide:false, url:"https://link.coupang.com/a/jagsQchoBw", img:"ootd14m_n_2_4.jpg"},
+        {name:"블랙 레그워머", price:8300, ok:true, hide:false, url:"https://link.coupang.com/a/jagsQjc7MG", img:"ootd14m_n_2_5.jpg"},
+        {name:"블랙 메리제인 슈즈", price:34900, ok:true, hide:false, url:"https://link.coupang.com/a/jagsSuBMPs", img:"ootd14m_n_2_6.jpg"}
+      ]},
+      { name: "레드 벨벳 파티 룩", imgs: ["ootd14m_l3_1.jpg"], items: [
+        {name:"레드 벨벳 미니 원피스", price:24800, ok:true, hide:false, url:"https://link.coupang.com/a/jagsSzzhLM", img:"ootd14m_n_3_1.jpg"},
+        {name:"화이트 퍼 케이프 볼레로", price:16200, ok:true, hide:false, url:"https://link.coupang.com/a/jagsSFhbIi", img:"ootd14m_n_3_2.jpg"},
+        {name:"블랙 오버니삭스(스타킹 대용)", price:19900, ok:true, hide:false, url:"https://link.coupang.com/a/jagsSNljpI", img:"ootd14m_n_3_3.jpg"},
+        {name:"블랙 앵클부츠", price:40640, ok:true, hide:false, url:"https://link.coupang.com/a/jagsSSiOl2", img:"ootd14m_n_3_4.jpg"},
+        {name:"산타 모자 헤어핀", price:3500, ok:true, hide:false, url:"https://link.coupang.com/a/jagsSYtZ0u", img:"ootd14m_n_3_5.jpg"}
+      ]},
+      { name: "딥그린 와인 룩", imgs: ["ootd14m_l4_1.jpg"], items: [
+        {name:"화이트 캐미솔 이너", price:9490, ok:true, hide:false, url:"https://link.coupang.com/a/jagsS2PTvE", img:"ootd14m_n_4_1.jpg"},
+        {name:"딥그린 오프숄더 니트", price:18900, ok:true, hide:false, url:"https://link.coupang.com/a/jagsS8UPiC", img:"ootd14m_n_4_2.jpg"},
+        {name:"와인 H라인 미니스커트", price:15450, ok:true, hide:false, url:"https://link.coupang.com/a/jagsTe0ILc", img:"ootd14m_n_4_3.jpg"},
+        {name:"크림 니삭스", price:4900, ok:true, hide:false, url:"https://link.coupang.com/a/jagsTkk61s", img:"ootd14m_n_4_4.jpg"},
+        {name:"블랙 로퍼", price:39900, ok:true, hide:false, url:"https://link.coupang.com/a/jagsVtsY1I", img:"ootd14m_n_4_5.jpg"},
+        {name:"레드 리본 헤어핀", price:9900, ok:true, hide:false, url:"https://link.coupang.com/a/jagsVx6tEW", img:"ootd14m_n_4_6.jpg"}
+      ]},
+      { name: "화이트 퍼 레드 니트 룩", imgs: ["ootd14m_l5_1.jpg"], items: [
+        {name:"레드 니트", price:19900, ok:true, hide:false, url:"https://link.coupang.com/a/jagsVEs0zY", img:"ootd14m_n_5_1.jpg"},
+        {name:"화이트 퍼 크롭 재킷", price:39800, ok:true, hide:false, url:"https://link.coupang.com/a/jagsVH0vRY", img:"ootd14m_n_5_2.jpg"},
+        {name:"블랙 숏팬츠", price:18900, ok:true, hide:false, url:"https://link.coupang.com/a/jagsVNkT8e", img:"ootd14m_n_5_3.jpg"},
+        {name:"블랙 레그워머", price:8900, ok:true, hide:false, url:"https://link.coupang.com/a/jagsVRYoLs", img:"ootd14m_n_5_4.jpg"},
+        {name:"블랙 롱부츠", price:43920, ok:true, hide:false, url:"https://link.coupang.com/a/jagsVXt8ii", img:"ootd14m_n_5_5.jpg"},
+        {name:"레드 베레모", price:8900, ok:true, hide:false, url:"https://link.coupang.com/a/jagsV1SqYu", img:"ootd14m_n_5_6.jpg"},
+        {name:"레드 체크 머플러", price:25880, ok:true, hide:false, url:"https://link.coupang.com/a/jagsV6Vd6G", img:"ootd14m_n_5_7.jpg"}
+      ]}
+    ]
   }
 ];
