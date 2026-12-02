@@ -345,5 +345,78 @@ const EPISODES = [
         {name:"블랙 스판 니하이 롱부츠", price:45020, ok:true, hide:false, url:"https://link.coupang.com/a/i7R2cBZGpg", img:"ootd8y_n_5_3.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD09",
+    label: "OOTD 09",
+    pov: "친구랑 약속인데 서로 뭐 입는지부터 묻는 우리",
+    looks: [
+      { name: "아이보리와 핑크 가디건 미니 룩", imgs: ["ootd9y_l1_1.jpg"], items: [
+        {name:"[흑발] 아이보리 케이블 크롭 니트 가디건", price:21370, ok:true, hide:false, url:"https://link.coupang.com/a/i72EVuh3kq", img:"ootd9y_n_1_1.jpg"},
+        {name:"[흑발] 블랙 밴딩 플리츠 A라인 미니스커트", price:13400, ok:true, hide:false, url:"https://link.coupang.com/a/i72EODVJRY", img:"ootd9y_n_1_2.jpg"},
+        {name:"[흑발] 블랙 스퀘어 통굽 롱부츠", price:31900, ok:true, hide:false, url:"https://link.coupang.com/a/i72EG8HbGe", img:"ootd9y_n_1_3.jpg"},
+        {name:"[핑크] 연핑크 크롭 니트 가디건", price:17800, ok:true, hide:false, url:"https://link.coupang.com/a/i72ERV4vwi", img:"ootd9y_n_1_4.jpg"},
+        {name:"[핑크] 아이보리 A라인 미니스커트", price:23590, ok:true, hide:false, url:"https://link.coupang.com/a/i72EN0LF9g", img:"ootd9y_n_1_5.jpg"},
+        {name:"[핑크] 흰 루즈 니삭스", price:9900, ok:true, hide:false, url:"https://link.coupang.com/a/i72ER6RgsK", img:"ootd9y_n_1_6.jpg"},
+        {name:"[핑크] 블랙 메리제인 슈즈", price:29790, ok:true, hide:false, url:"https://link.coupang.com/a/i72EJxrUjs", img:"ootd9y_n_1_7.jpg"},
+        {name:"[핑크] 아이보리 미니 숄더백", price:15180, ok:true, hide:false, url:"https://link.coupang.com/a/i72EGbnBIW", img:"ootd9y_n_1_8.jpg"}
+      ]},
+      { name: "레드 타탄 자켓과 타탄 미니 룩", imgs: ["ootd9y_l2_1.jpg"], items: [
+        {name:"[흑발] 레드 타탄 체크 크롭 자켓", price:22070, ok:true, hide:false, url:"https://link.coupang.com/a/i72EViFptc", img:"ootd9y_n_2_1.jpg"},
+        {name:"[흑발] 블랙 H라인 미니스커트", price:15310, ok:true, hide:false, url:"https://link.coupang.com/a/i72EGsJJyC", img:"ootd9y_n_2_2.jpg"},
+        {name:"[흑발] 블랙 통굽 로퍼", price:21900, ok:true, hide:false, url:"https://link.coupang.com/a/i72EJJl9iK", img:"ootd9y_n_2_3.jpg"},
+        {name:"[흑발] 블랙 미니백", price:19500, ok:true, hide:false, url:"https://link.coupang.com/a/i72ERFQ6r6", img:"ootd9y_n_2_4.jpg"},
+        {name:"[핑크] 블랙 슬림 터틀넥", price:36800, ok:true, hide:false, url:"https://link.coupang.com/a/i72EOMMt1U", img:"ootd9y_n_2_5.jpg"},
+        {name:"[핑크] 레드 타탄 체크 미니스커트", price:26800, ok:true, hide:false, url:"https://link.coupang.com/a/i72EGWf05k", img:"ootd9y_n_2_6.jpg"},
+        {name:"[핑크] 블랙 가죽 니하이 부츠", price:34120, ok:true, hide:false, url:"https://link.coupang.com/a/i72ENRI6SW", img:"ootd9y_n_2_7.jpg"},
+        {name:"[핑크] 블랙 숄더백", price:22900, ok:true, hide:false, url:"https://link.coupang.com/a/i72ERKqXbE", img:"ootd9y_n_2_8.jpg"}
+      ]},
+      { name: "블랙 벨벳 원피스와 니트 조끼 룩", imgs: ["ootd9y_l3_1.jpg"], items: [
+        {name:"[흑발] 블랙 벨벳 미니 원피스", price:24800, ok:true, hide:false, url:"https://link.coupang.com/a/i72EUXHmuW", img:"ootd9y_n_3_1.jpg"},
+        {name:"[흑발] 화이트 퍼 볼레로", price:38720, ok:true, hide:false, url:"https://link.coupang.com/a/i72ERyKNXg", img:"ootd9y_n_3_2.jpg"},
+        {name:"[흑발] 블랙 니하이 롱부츠", price:30600, ok:true, hide:false, url:"https://link.coupang.com/a/i72EN9yEW4", img:"ootd9y_n_3_3.jpg"},
+        {name:"[핑크] 블랙 스퀘어넥 세미크롭 니트 조끼", price:16900, ok:true, hide:false, url:"https://link.coupang.com/a/i72EJqCCIu", img:"ootd9y_n_3_4.jpg"},
+        {name:"[핑크] 블랙 H라인 레더 미니스커트", price:17900, ok:true, hide:false, url:"https://link.coupang.com/a/i72EJPBUom", img:"ootd9y_n_3_5.jpg"},
+        {name:"[핑크] 블랙 스판 니하이 롱부츠", price:45020, ok:true, hide:false, url:"https://link.coupang.com/a/i72EGiboCi", img:"ootd9y_n_3_6.jpg"}
+      ]},
+      { name: "스카이블루 가디건과 터틀 부츠컷 룩", imgs: ["ootd9y_l4_1.jpg"], items: [
+        {name:"[흑발] 스카이블루 크롭 니트 가디건", price:14680, ok:true, hide:false, url:"https://link.coupang.com/a/i72EJVyTTw", img:"ootd9y_n_4_1.jpg"},
+        {name:"[흑발] 아이보리 플리츠 미니스커트", price:18220, ok:true, hide:false, url:"https://link.coupang.com/a/i72EKjYo44", img:"ootd9y_n_4_2.jpg"},
+        {name:"[흑발] 아이보리 퍼 숏부츠", price:21900, ok:true, hide:false, url:"https://link.coupang.com/a/i72EVoWQY8", img:"ootd9y_n_4_3.jpg"},
+        {name:"[흑발] 아이보리 미니 숄더백", price:19700, ok:true, hide:false, url:"https://link.coupang.com/a/i72EOwy4XI", img:"ootd9y_n_4_4.jpg"},
+        {name:"[핑크] 아이보리 골지 터틀넥", price:22610, ok:true, hide:false, url:"https://link.coupang.com/a/i72EOVO3ie", img:"ootd9y_n_4_5.jpg"},
+        {name:"[핑크] 중청 부츠컷 데님", price:27900, ok:true, hide:false, url:"https://link.coupang.com/a/i72ER1HiZE", img:"ootd9y_n_4_6.jpg"},
+        {name:"[핑크] 브라운 앞코 롱부츠", price:30500, ok:true, hide:false, url:"https://link.coupang.com/a/i72EVNSXw4", img:"ootd9y_n_4_7.jpg"},
+        {name:"[핑크] 브라운 숄더백", price:27400, ok:true, hide:false, url:"https://link.coupang.com/a/i72EJ6X2d2", img:"ootd9y_n_4_8.jpg"}
+      ]},
+      { name: "레드 니트와 버터옐로 니트 룩", imgs: ["ootd9y_l5_1.jpg"], items: [
+        {name:"[흑발] 레드 브이넥 니트", price:19900, ok:true, hide:false, url:"https://link.coupang.com/a/i72EG2sA20", img:"ootd9y_n_5_1.jpg"},
+        {name:"[흑발] 베이지 체크 플리츠 미니스커트", price:22000, ok:true, hide:false, url:"https://link.coupang.com/a/i72EJDpt2O", img:"ootd9y_n_5_2.jpg"},
+        {name:"[흑발] 아이보리 골지 롱양말", price:8900, ok:true, hide:false, url:"https://link.coupang.com/a/i72ENIBF4m", img:"ootd9y_n_5_3.jpg"},
+        {name:"[흑발] 블랙 통굽 메리제인", price:25060, ok:true, hide:false, url:"https://link.coupang.com/a/i72EOheJWe", img:"ootd9y_n_5_4.jpg"},
+        {name:"[핑크] 버터옐로 꽈배기 브이넥 크롭 니트", price:16900, ok:true, hide:false, url:"https://link.coupang.com/a/i72EOomYQm", img:"ootd9y_n_5_5.jpg"},
+        {name:"[핑크] 아이보리 코듀로이 플리츠 미니", price:19460, ok:true, hide:false, url:"https://link.coupang.com/a/i72EJ1OZem", img:"ootd9y_n_5_6.jpg"},
+        {name:"[핑크] 베이지 퍼 숏부츠", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/i72EShTlSK", img:"ootd9y_n_5_7.jpg"},
+        {name:"[핑크] 아이보리 퀼팅 미니 토트백", price:15500, ok:true, hide:false, url:"https://link.coupang.com/a/i72ERs7qfK", img:"ootd9y_n_5_8.jpg"}
+      ]},
+      { name: "브라운 레더 자켓과 아이보리 원피스 룩", imgs: ["ootd9y_l6_1.jpg"], items: [
+        {name:"[흑발] 다크브라운 크롭 레더 자켓", price:23900, ok:true, hide:false, url:"https://link.coupang.com/a/i72EVVxxOC", img:"ootd9y_n_6_1.jpg"},
+        {name:"[흑발] 아이보리 코듀로이 플리츠 미니", price:19460, ok:true, hide:false, url:"https://link.coupang.com/a/i72EJ1OZem", img:"ootd9y_n_6_2.jpg"},
+        {name:"[흑발] 다크브라운 앵클부츠", price:25500, ok:true, hide:false, url:"https://link.coupang.com/a/i72EVaZkt2", img:"ootd9y_n_6_3.jpg"},
+        {name:"[흑발] 브라운 스웨이드 숄더백", price:21800, ok:true, hide:false, url:"https://link.coupang.com/a/i72EVHDcrs", img:"ootd9y_n_6_4.jpg"},
+        {name:"[핑크] 아이보리 골지 니트 미니 원피스", price:8800, ok:true, hide:false, url:"https://link.coupang.com/a/i72EGn9SO4", img:"ootd9y_n_6_5.jpg"},
+        {name:"[핑크] 다크브라운 롱부츠", price:25800, ok:true, hide:false, url:"https://link.coupang.com/a/i72ESct3V6", img:"ootd9y_n_6_6.jpg"},
+        {name:"[핑크] 다크브라운 숄더백", price:17900, ok:true, hide:false, url:"https://link.coupang.com/a/i72ERQCWU8", img:"ootd9y_n_6_7.jpg"}
+      ]},
+      { name: "카키 항공점퍼와 블랙 숏패딩 룩", imgs: ["ootd9y_l7_1.jpg"], items: [
+        {name:"[흑발] 카키 크롭 항공점퍼", price:20800, ok:true, hide:false, url:"https://link.coupang.com/a/i72EGyEIoe", img:"ootd9y_n_7_1.jpg"},
+        {name:"[흑발] 연청 A라인 데님 미니스커트", price:18000, ok:true, hide:false, url:"https://link.coupang.com/a/i72EGFsvhA", img:"ootd9y_n_7_2.jpg"},
+        {name:"[흑발] 라이트 그레이 니트 레그워머", price:9800, ok:true, hide:false, url:"https://link.coupang.com/a/i72EU4bxAG", img:"ootd9y_n_7_3.jpg"},
+        {name:"[흑발] 블랙 레이스업 워커", price:18900, ok:true, hide:false, url:"https://link.coupang.com/a/i72EHeZxFA", img:"ootd9y_n_7_4.jpg"},
+        {name:"[핑크] 블랙 크롭 숏패딩", price:9990, ok:true, hide:false, url:"https://link.coupang.com/a/i72EVBrcHY", img:"ootd9y_n_7_5.jpg"},
+        {name:"[핑크] 블랙 H라인 미니스커트", price:15310, ok:true, hide:false, url:"https://link.coupang.com/a/i72EGsJJyC", img:"ootd9y_n_7_6.jpg"},
+        {name:"[핑크] 화이트 통굽 스니커즈", price:19900, ok:true, hide:false, url:"https://link.coupang.com/a/i72EKeABP2", img:"ootd9y_n_7_7.jpg"}
+      ]}
+    ]
   }
 ];
