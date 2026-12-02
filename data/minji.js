@@ -599,5 +599,37 @@ const EPISODES = [
         {name:"블랙 통굽 앵클부츠", price:24760, ok:true, hide:false, url:"https://link.coupang.com/a/i77NOJHMC4", img:"ootd12m_n_5_3.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD13",
+    label: "OOTD 13",
+    pov: "소개팅 앞두고 다섯 벌 입어 보다 시간 다 간 나",
+    looks: [
+      { name: "아이보리 니트 회색 플리츠 룩", imgs: ["ootd13m_l1_1.jpg"], items: [
+        {name:"아이보리 케이블 크롭 니트", price:16000, ok:true, hide:false, url:"https://link.coupang.com/a/i9aKV6Vmcm", img:"ootd13m_n_1_1.jpg"},
+        {name:"연회색 플리츠 미니스커트", price:13310, ok:true, hide:false, url:"https://link.coupang.com/a/i9aKWcSlHw", img:"ootd13m_n_1_2.jpg"},
+        {name:"화이트 스니커즈", price:14500, ok:true, hide:false, url:"https://link.coupang.com/a/i9aKWillN6", img:"ootd13m_n_1_3.jpg"}
+      ]},
+      { name: "연청 셔츠 크림 미니 룩", imgs: ["ootd13m_l2_1.jpg"], items: [
+        {name:"연청 데님 크롭 셔츠", price:21550, ok:true, hide:false, url:"https://link.coupang.com/a/i9aKWoOVBA", img:"ootd13m_n_2_1.jpg"},
+        {name:"크림 H라인 미니스커트", price:18500, ok:true, hide:false, url:"https://link.coupang.com/a/i9aKWtDgBx", img:"ootd13m_n_2_2.jpg"},
+        {name:"브라운 로퍼", price:12580, ok:true, hide:false, url:"https://link.coupang.com/a/i9aKWA4Som", img:"ootd13m_n_2_3.jpg"}
+      ]},
+      { name: "코발트 니트 블랙 미니 룩", imgs: ["ootd13m_l3_1.jpg"], items: [
+        {name:"코발트 블루 크롭 니트", price:22090, ok:true, hide:false, url:"https://link.coupang.com/a/i9aKWGp3FA", img:"ootd13m_n_3_1.jpg"},
+        {name:"블랙 H라인 미니스커트", price:23900, ok:true, hide:false, url:"https://link.coupang.com/a/i9aKWKnBhk", img:"ootd13m_n_3_2.jpg"},
+        {name:"블랙 앵클부츠", price:24590, ok:true, hide:false, url:"https://link.coupang.com/a/i9aKWQTM2C", img:"ootd13m_n_3_3.jpg"}
+      ]},
+      { name: "카키 봄버 블랙 플리츠 룩", imgs: ["ootd13m_l4_1.jpg"], items: [
+        {name:"올리브 카키 크롭 블루종", price:19100, ok:true, hide:false, url:"https://link.coupang.com/a/i9aKWWmM9c", img:"ootd13m_n_4_1.jpg"},
+        {name:"블랙 플리츠 미니스커트", price:21220, ok:true, hide:false, url:"https://link.coupang.com/a/i9aKW2haGy", img:"ootd13m_n_4_2.jpg"},
+        {name:"브라운 롱부츠", price:25600, ok:true, hide:false, url:"https://link.coupang.com/a/i9aKW6NUyq", img:"ootd13m_n_4_3.jpg"}
+      ]},
+      { name: "블랙 원피스 화이트 퍼 룩", imgs: ["ootd13m_l5_1.jpg"], items: [
+        {name:"블랙 니트 미니 원피스", price:18500, ok:true, hide:false, url:"https://link.coupang.com/a/i9aKXc67O0", img:"ootd13m_n_5_1.jpg"},
+        {name:"화이트 크롭 퍼 재킷", price:29000, ok:true, hide:false, url:"https://link.coupang.com/a/i9aKXi1vmm", img:"ootd13m_n_5_2.jpg"},
+        {name:"블랙 메리제인 힐", price:17900, ok:true, hide:false, url:"https://link.coupang.com/a/i9aKXoYeSy", img:"ootd13m_n_5_3.jpg"}
+      ]}
+    ]
   }
 ];
