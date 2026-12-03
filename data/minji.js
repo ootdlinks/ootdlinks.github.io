@@ -677,5 +677,42 @@ const EPISODES = [
         {name:"레드 체크 머플러", price:25880, ok:true, hide:false, url:"https://link.coupang.com/a/jagsV6Vd6G", img:"ootd14m_n_5_7.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD15",
+    label: "OOTD 15",
+    pov: "카리나 산타복 따라 입었더니 연말 여신 된 나",
+    looks: [
+      { name: "레드 오프숄더 토끼 머리띠 룩", imgs: ["ootd15m_l1_1.jpg"], items: [
+        {name:"레드 오프숄더 니트 미니 원피스", price:20280, ok:true, hide:false, url:"https://link.coupang.com/a/jaR6iH1iRo", img:"ootd15m_n_1_1.jpg"},
+        {name:"레드 토끼 귀 산타 머리띠", price:11900, ok:true, hide:false, url:"https://link.coupang.com/a/jaQKlvz0mG", img:"ootd15m_n_1_2.jpg"},
+        {name:"레드 케이블 니트 암워머", price:4980, ok:true, hide:false, url:"https://link.coupang.com/a/jaQKlAMHf2", img:"ootd15m_n_1_3.jpg"},
+        {name:"블랙 앵클부츠", price:36720, ok:true, hide:false, url:"https://link.coupang.com/a/jaQKlHy82m", img:"ootd15m_n_1_4.jpg"}
+      ]},
+      { name: "벨벳 미니 퍼 볼레로 룩", imgs: ["ootd15m_l2_1.jpg"], items: [
+        {name:"레드 벨벳 파티 미니 원피스", price:34200, ok:true, hide:false, url:"https://link.coupang.com/a/jaQKlOA740", img:"ootd15m_n_2_1.jpg"},
+        {name:"화이트 퍼 볼레로", price:9900, ok:true, hide:false, url:"https://link.coupang.com/a/jaQKlVlaGi", img:"ootd15m_n_2_2.jpg"},
+        {name:"블랙 오버니삭스", price:6800, ok:true, hide:false, url:"https://link.coupang.com/a/jaQKmpMz7s", img:"ootd15m_n_2_3.jpg"},
+        {name:"블랙 니하이 롱부츠", price:47900, ok:true, hide:false, url:"https://link.coupang.com/a/jaQKmvgR8S", img:"ootd15m_n_2_4.jpg"},
+        {name:"산타 모자 헤어핀", price:4300, ok:true, hide:false, url:"https://link.coupang.com/a/jaQKmCcBj2", img:"ootd15m_n_2_5.jpg"}
+      ]},
+      { name: "레드 새틴 드레스 룩", imgs: ["ootd15m_l3_1.jpg"], items: [
+        {name:"레드 새틴 V넥 슬립 드레스", price:26510, ok:true, hide:false, url:"https://link.coupang.com/a/jaR6nth7ls", img:"ootd15m_n_3_1.jpg"},
+        {name:"아이보리 니하이 롱부츠", price:39670, ok:true, hide:false, url:"https://link.coupang.com/a/jaS0iJ49FA", img:"ootd15m_n_3_2.jpg"}
+      ]},
+      { name: "와인 벨벳 레드 미니 룩", imgs: ["ootd15m_l4_1.jpg"], items: [
+        {name:"와인 벨벳 목폴라 탑", price:16900, ok:true, hide:false, url:"https://link.coupang.com/a/jaQKpa9Yaa", img:"ootd15m_n_4_1.jpg"},
+        {name:"레드 미니 스커트(스커트 팬츠형)", price:23000, ok:true, hide:false, url:"https://link.coupang.com/a/jaSSEgsLEy", img:"ootd15m_n_4_2.jpg"},
+        {name:"화이트 페이크 퍼 목도리", price:14800, ok:true, hide:false, url:"https://link.coupang.com/a/jaQKpn595w", img:"ootd15m_n_4_3.jpg"},
+        {name:"레드 니삭스", price:9900, ok:true, hide:false, url:"https://link.coupang.com/a/jaQKptTuKq", img:"ootd15m_n_4_4.jpg"},
+        {name:"블랙 메리제인", price:17820, ok:true, hide:false, url:"https://link.coupang.com/a/jaQKpBloEm", img:"ootd15m_n_4_5.jpg"}
+      ]},
+      { name: "체크 케이프 레드 니트 룩", imgs: ["ootd15m_l5_1.jpg"], items: [
+        {name:"레드 체크 퍼 후드 케이프", price:39900, ok:true, hide:false, url:"https://link.coupang.com/a/jaR6FURZcq", img:"ootd15m_n_5_1.jpg"},
+        {name:"레드 니트 미니 원피스", price:19260, ok:true, hide:false, url:"https://link.coupang.com/a/jaQKpNkxj2", img:"ootd15m_n_5_2.jpg"},
+        {name:"블랙 삭스 앵클부츠", price:39800, ok:true, hide:false, url:"https://link.coupang.com/a/jaQKr8nyM0", img:"ootd15m_n_5_3.jpg"},
+        {name:"레드 리본 머리띠", price:12800, ok:true, hide:false, url:"https://link.coupang.com/a/jaQKsdZybk", img:"ootd15m_n_5_4.jpg"}
+      ]}
+    ]
   }
 ];
