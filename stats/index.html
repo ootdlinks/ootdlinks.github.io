@@ -74,10 +74,11 @@ td.nm small{display:block;color:var(--sub);font-size:11.5px}
   <div id="tk"></div>
   <div id="tkgo" style="margin:0 0 14px"><button type="button" class="more" style="margin:0;font-weight:700">💬 댓글 답글 복사하기</button></div>
   <div id="out"></div>
+  <div id="pu"></div>
 </div>
 <script>
 (function(){
-  var U='https://mmhwibktabalqtrvblyt.supabase.co', K='sb_publishable_u4HV1l7KkTm7qRGVg_0MsA_9GmAnbZW', CH='all', DV='20261204032100';
+  var U='https://mmhwibktabalqtrvblyt.supabase.co', K='sb_publishable_u4HV1l7KkTm7qRGVg_0MsA_9GmAnbZW', CH='all', DV='20261204032432';
   var CHN={minji:'민지',yaar:'야르',peachmilk:'하린',denimdaily:'지우'}, CHS=['minji','yaar','peachmilk','denimdaily'];
   try{ var sc=localStorage.getItem('ootd_stats_ch'); if(sc==='all'||CHN[sc]) CH=sc; }catch(e){}
   var $=function(id){return document.getElementById(id)};
@@ -273,9 +274,28 @@ td.nm small{display:block;color:var(--sub);font-size:11.5px}
           +(vs.length?vs.map(function(v){ return '<tr><td class="nm">'+esc(v.ep)+(v.verdict?'<div style="display:inline-block;margin:2px 0;padding:2px 8px;border-radius:10px;background:#fde8e8;color:#b42318;font-size:12px;font-weight:700">'+esc(v.verdict)+'</div>':'')+'<small>'+esc(v.posted||'')+' · '+esc(v.ch)+'</small></td><td><b>'+mv(v.views)+'</b>'+gain(v)+'<div style="height:6px;background:#eee;border-radius:3px;margin-top:4px;min-width:60px"><div style="height:6px;width:'+Math.max(3,Math.round(100*(+v.views)/mx))+'%;background:#111;border-radius:3px"></div></div></td><td>'+esc(v.music||'')+'</td><td>'+(v.dur?v.dur+'초':'-')+'</td><td>'+esc(v.looks)+'벌 · 다양성 '+esc(v.variety||'')+'<small>'+esc(v.looks_desc||'')+'</small></td><td>'+esc(v.pov||'')+'<small>'+esc(v.pov_type||'')+' · 작성 '+esc(v.author||'')+(v.cause?' · 원인: '+esc(v.cause):'')+(v.note?' · '+esc(v.note):'')+'</small></td></tr>'; }).join(''):'<tr><td colspan="6" class="hint">기록이 없어요.</td></tr>')
           +'</tbody></table></div></div>';
         if(G.length) h+='<div class="card"><h2>왜 터졌나 가설</h2><ul style="margin:0 0 0 18px;padding:0;line-height:1.9;font-size:14px">'+G.map(function(g){ return '<li><b>'+esc(g.h)+'</b> <small>['+esc(g.status)+']</small><br><span style="color:var(--sub)">'+esc(g.evidence)+'</span></li>'; }).join('')+'</ul></div>';
-        box.innerHTML=h; renderTalk(d.videos||[]);
+        box.innerHTML=h; renderTalk(d.videos||[]); renderPurchase(d.videos||[]);
       })
       .catch(function(e){ var tb=$('tk'); if(tb) tb.innerHTML='<div class="card"><h2>댓글</h2><p class="hint">아직 불러올 수 없어요. 새로고침을 눌러 주세요.</p></div>'; box.innerHTML='<div class="card"><h2>영상 분석</h2><p class="hint">아직 불러올 수 없어요. supabase/13_video_log.sql 을 실행하고 video_log.py 를 한 번 돌려 주세요. ('+e.message+')</p></div>'; });
+  }
+
+
+  // 쿠팡 구매 분석: 사람들이 우리 링크로 들어와 실제로 무엇을 샀는지(쿠팡 주문 보고서). 데이터는 purchase_report.py 가 만들고 video_log.py 가 같이 올린다.
+  function renderPurchase(all){
+    var box=$('pu'); if(!box) return; var P=null; all.forEach(function(v){ if(v._p) P=v._p; });
+    if(!P){ box.innerHTML=''; return; }
+    var w=function(n){ return (+n).toLocaleString('ko-KR'); }, T=P.totals||{};
+    var h='<div class="card"><h2>쿠팡 구매 분석</h2><p class="hint">링크를 누른 사람이 쿠팡에서 실제로 뭘 샀는지(쿠팡 주문 보고서, 최근 '+esc(P.days)+'일). 표본이 작아 방향 참고용이에요. 갱신 '+esc(P.updated)+'</p>'
+      +'<div class="kpis" style="display:flex;gap:10px;flex-wrap:wrap;margin:0 0 12px">'
+      +[['클릭',w(T.clicks)],['주문',w(T.orders)+'건'],['결제',w(T.gmv)+'원'],['수익',w(T.commission)+'원'],['주문/클릭',T.conv+'%']].map(function(x){ return '<div style="flex:1 1 90px;min-width:90px;padding:10px 12px;border:1px solid var(--line);border-radius:12px"><div style="font-size:12px;color:var(--sub,#666)">'+x[0]+'</div><div style="font-size:18px;font-weight:800">'+x[1]+'</div></div>'; }).join('')+'</div>'
+      +'<ul style="margin:0 0 14px 18px;padding:0;line-height:1.8;font-size:14px">'+(P.insights||[]).map(function(i){ return '<li>'+esc(i).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')+'</li>'; }).join('')+'</ul>'
+      +'<h3 style="font-size:15px;margin:10px 0 6px">상품 종류별: 링크 클릭 vs 실제 구매(패션)</h3><div class="scroll"><table><thead><tr><th>종류</th><th>클릭</th><th>클릭 비중</th><th>구매</th><th>구매 비중</th></tr></thead><tbody>'
+      +(P.types||[]).map(function(t){ return '<tr><td class="nm">'+esc(t.type)+'</td><td>'+w(t.clicks)+'</td><td>'+t.click_pct+'%</td><td>'+t.bought+'</td><td>'+t.buy_pct+'%</td></tr>'; }).join('')+'</tbody></table></div>'
+      +'<h3 style="font-size:15px;margin:14px 0 6px">구매 카테고리(수익순)</h3><div class="scroll"><table><thead><tr><th>카테고리</th><th>주문</th><th>결제</th><th>수익</th></tr></thead><tbody>'
+      +(P.by_category||[]).map(function(c){ return '<tr><td class="nm">'+esc(c.cat)+'</td><td>'+c.orders+'</td><td>'+w(c.gmv)+'원</td><td>'+w(c.commission)+'원</td></tr>'; }).join('')+'</tbody></table></div>'
+      +'<h3 style="font-size:15px;margin:14px 0 6px">많이 팔린 패션 상품</h3><div class="scroll"><table><thead><tr><th>날짜</th><th>상품</th><th>결제</th><th>수익</th></tr></thead><tbody>'
+      +(P.top_fashion||[]).map(function(t){ return '<tr><td>'+esc(t.day.slice(5))+'</td><td class="nm">'+esc(t.product)+'</td><td>'+w(t.gmv)+'원</td><td>'+w(t.commission)+'원</td></tr>'; }).join('')+'</tbody></table></div></div>';
+    box.innerHTML=h; box.style.display=(VIEW==='click')?'':'none';
   }
 
   // 댓글: 어느 편에나 복사해 쓰는 공용 답글(복사 버튼). 문구는 영상 분석 기록의 replies 칸에서 온다(공개 소스에는 넣지 않는다).
@@ -298,6 +318,7 @@ td.nm small{display:block;color:var(--sub);font-size:11.5px}
   function setView(v){
     VIEW=v; try{ localStorage.setItem('ootd_stats_view',v); history.replaceState(null,'','#'+v); }catch(e){}
     VIEWS.forEach(function(x){ var el=$(x[2]); if(el) el.style.display=(x[0]===v)?'':'none'; });
+    var pu=$('pu'); if(pu) pu.style.display=(v==='click')?'':'none';
     var tg=$('tkgo'); if(tg){ tg.style.display=(v==='click')?'':'none'; tg.firstChild.onclick=function(){ setView('talk'); window.scrollTo(0,0); }; }
     $('vtabs').innerHTML=VIEWS.map(function(x){ return '<button data-v="'+x[0]+'" class="'+(x[0]===v?'on':'')+'">'+x[1]+'</button>'; }).join('');
     [].forEach.call($('vtabs').querySelectorAll('button'),function(b){ b.onclick=function(){ setView(b.getAttribute('data-v')); window.scrollTo(0,0); }; });
