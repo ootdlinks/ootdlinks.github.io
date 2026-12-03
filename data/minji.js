@@ -714,5 +714,44 @@ const EPISODES = [
         {name:"레드 리본 머리띠", price:12800, ok:true, hide:false, url:"https://link.coupang.com/a/jaQKsdZybk", img:"ootd15m_n_5_4.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD16",
+    label: "OOTD 16",
+    pov: "지하철 시간은 다 됐는데 옷은 못 고른 나",
+    looks: [
+      { name: "브라운 블레이저 레이스 캐미 룩", imgs: ["ootd16m_l1_1.jpg"], items: [
+        {name:"카멜·브라운 블레이저", price:69920, ok:true, hide:false, url:"https://link.coupang.com/a/jaM1cNjXTU", img:"ootd16m_n_1_1.jpg"},
+        {name:"화이트 레이스 캐미솔", price:9900, ok:true, hide:false, url:"https://link.coupang.com/a/jaLiUZSS4W", img:"ootd16m_n_1_2.jpg"},
+        {name:"연청 플레어 청바지", price:22170, ok:true, hide:false, url:"https://link.coupang.com/a/jaLiU6FkRg", img:"ootd16m_n_1_3.jpg"},
+        {name:"블랙 로퍼", price:21900, ok:true, hide:false, url:"https://link.coupang.com/a/jaLiVdpILQ", img:"ootd16m_n_1_4.jpg"}
+      ]},
+      { name: "베이지 후드 니트 숏팬츠 룩", imgs: ["ootd16m_l2_1.jpg"], items: [
+        {name:"다크브라운 후드 니트", price:22750, ok:true, hide:false, url:"https://link.coupang.com/a/jaM3gzezng", img:"ootd16m_n_2_1.jpg"},
+        {name:"블랙 숏팬츠", price:17900, ok:true, hide:false, url:"https://link.coupang.com/a/jaLiVpoRrw", img:"ootd16m_n_2_2.jpg"},
+        {name:"블랙 레그워머", price:15900, ok:true, hide:false, url:"https://link.coupang.com/a/jaLiVvFXEa", img:"ootd16m_n_2_3.jpg"},
+        {name:"블랙 롱부츠", price:47920, ok:true, hide:false, url:"https://link.coupang.com/a/jaLiVCspqu", img:"ootd16m_n_2_4.jpg"}
+      ]},
+      { name: "크림 니트 와인 새틴 룩", imgs: ["ootd16m_l3_1.jpg"], items: [
+        {name:"그레이 셔츠", price:22800, ok:true, hide:false, url:"https://link.coupang.com/a/jaLiVIlZWS", img:"ootd16m_n_3_1.jpg"},
+        {name:"크림 니트", price:21900, ok:true, hide:false, url:"https://link.coupang.com/a/jaLiVN7S6m", img:"ootd16m_n_3_2.jpg"},
+        {name:"와인 새틴 롱스커트", price:19900, ok:true, hide:false, url:"https://link.coupang.com/a/jaM1jH9Seq", img:"ootd16m_n_3_3.jpg"},
+        {name:"니트 머플러", price:20500, ok:true, hide:false, url:"https://link.coupang.com/a/jaLiYiE1U4", img:"ootd16m_n_3_4.jpg"},
+        {name:"블랙 메리제인", price:36880, ok:true, hide:false, url:"https://link.coupang.com/a/jaLiYoYxiK", img:"ootd16m_n_3_5.jpg"}
+      ]},
+      { name: "카멜 롱코트 블랙 터틀 룩", imgs: ["ootd16m_l4_1.jpg"], items: [
+        {name:"카멜 더블 롱코트", price:28710, ok:true, hide:false, url:"https://link.coupang.com/a/jaLiYu9nDU", img:"ootd16m_n_4_1.jpg"},
+        {name:"블랙 터틀넥", price:24300, ok:true, hide:false, url:"https://link.coupang.com/a/jaLiYATGLs", img:"ootd16m_n_4_2.jpg"},
+        {name:"연청 스트레이트 데님", price:10900, ok:true, hide:false, url:"https://link.coupang.com/a/jaLiYFOMwK", img:"ootd16m_n_4_3.jpg"},
+        {name:"화이트 스니커즈", price:14990, ok:true, hide:false, url:"https://link.coupang.com/a/jaLiYLTIjI", img:"ootd16m_n_4_4.jpg"}
+      ]},
+      { name: "블랙 카디건 플리츠 미니 룩", imgs: ["ootd16m_l5_1.jpg"], items: [
+        {name:"블랙 니트 가디건", price:13980, ok:true, hide:false, url:"https://link.coupang.com/a/jaLiYQ8On6", img:"ootd16m_n_5_1.jpg"},
+        {name:"블랙 레이스 캐미솔", price:11100, ok:true, hide:false, url:"https://link.coupang.com/a/jaLiYWKNMq", img:"ootd16m_n_5_2.jpg"},
+        {name:"그레이 플리츠 미니스커트", price:27900, ok:true, hide:false, url:"https://link.coupang.com/a/jaLiY2wGVU", img:"ootd16m_n_5_3.jpg"},
+        {name:"블랙 오버니삭스(스타킹 대용)", price:6900, ok:true, hide:false, url:"https://link.coupang.com/a/jaLi1dl9Iy", img:"ootd16m_n_5_4.jpg"},
+        {name:"블랙 롱부츠", price:54900, ok:true, hide:false, url:"https://link.coupang.com/a/jaLi1i9uns", img:"ootd16m_n_5_5.jpg"}
+      ]}
+    ]
   }
 ];
