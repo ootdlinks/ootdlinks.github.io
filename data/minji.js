@@ -496,7 +496,7 @@ const EPISODES = [
       ]},
       { name: "아이보리 더플코트 레드 체크 룩", imgs: ["ootd9m_l4_1.jpg"], items: [
         {name:"아이보리 크롭 더플코트", price:34900, ok:true, hide:false, url:"https://link.coupang.com/a/jbGZXwA35M", img:"ootd9m_n_4_1.jpg"},
-        {name:"블랙 슬림 터틀넥", price:36800, ok:true, hide:false, url:"https://link.coupang.com/a/i4wQA1vApo", img:"ootd9m_n_4_2.jpg"},
+        {name:"블랙 슬림 터틀넥", price:36800, ok:true, hide:true, url:"https://link.coupang.com/a/i4wQA1vApo", img:"ootd9m_n_4_2.jpg"},
         {name:"레드 타탄 체크 미니스커트", price:26800, ok:true, hide:false, url:"https://link.coupang.com/a/jbGZXDNWHk", img:"ootd9m_n_4_3.jpg"},
         {name:"블랙 가죽 니하이 부츠", price:34120, ok:true, hide:false, url:"https://link.coupang.com/a/jbGZXJbf6y", img:"ootd9m_n_4_4.jpg"},
         {name:"블랙 숄더백", price:22900, ok:true, hide:false, url:"https://link.coupang.com/a/jbGZXPsKOG", img:"ootd9m_n_4_5.jpg"}

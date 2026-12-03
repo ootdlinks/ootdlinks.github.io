@@ -55,7 +55,7 @@ const EPISODES = [
       ]},
       { name: "버건디 벨벳 디너 룩", imgs: ["ootd2d_l2_1.jpg"], items: [
         {name:"버건디 브이넥 크롭 가디건", price:17310, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0ez3LX3", img:"ootd2d_n_2_1.jpg"},
-        {name:"블랙 골지 슬림핏 이너", price:26800, ok:true, hide:false, url:"https://link.coupang.com/a/iFo6ZPG03U", img:"ootd2d_n_2_2.jpg"},
+        {name:"블랙 골지 슬림핏 이너", price:26800, ok:true, hide:true, url:"https://link.coupang.com/a/iFo6ZPG03U", img:"ootd2d_n_2_2.jpg"},
         {name:"블랙 레더 하이웨이스트 미니스커트", price:19480, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0eHKcgu", img:"ootd2d_n_2_3.jpg"},
         {name:"블랙 골지 오버니삭스", price:9990, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0eNzBRc", img:"ootd2d_n_2_4.jpg"},
         {name:"블랙 5cm 앵클부츠", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0eSNiyi", img:"ootd2d_n_2_5.jpg"}
@@ -124,14 +124,14 @@ const EPISODES = [
       ]},
       { name: "벨티드 트렌치 플레어 미니 룩", imgs: ["ootd4y_l3_1.jpg"], items: [
         {name:"블랙 벨트 숏 트렌치", price:29360, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0pVbqWy", img:"ootd4y_n_3_1.jpg"},
-        {name:"크롭 기모 폴라티", price:35440, ok:true, hide:false, url:"https://link.coupang.com/a/iGDfCeiWHc", img:"ootd4y_n_3_2.jpg"},
+        {name:"크롭 기모 폴라티", price:35440, ok:true, hide:true, url:"https://link.coupang.com/a/iGDfCeiWHc", img:"ootd4y_n_3_2.jpg"},
         {name:"레이어드 플레어 미니스커트", price:18220, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0sDbD52", img:"ootd4y_n_3_3.jpg"},
         {name:"청키 플랫폼 페니 로퍼", price:37000, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0sJbxF6", img:"ootd4y_n_3_4.jpg"}
       ]},
       { name: "크롭 가디건 슬립 원피스 룩", imgs: ["ootd4y_l4_1.jpg"], items: [
         {name:"브이넥 숏 니트 가디건", price:15300, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0sNAXCu", img:"ootd4y_n_4_1.jpg"},
-        {name:"레이스 새틴 슬립 캐미솔", price:20580, ok:true, hide:false, url:"https://link.coupang.com/a/iGDfvPxfie", img:"ootd4y_n_4_2.jpg"},
-        {name:"벨트 버클 웨스턴 부츠", price:37410, ok:true, hide:false, url:"https://link.coupang.com/a/iGDfvUvCzQ", img:"ootd4y_n_4_3.jpg"}
+        {name:"레이스 새틴 슬립 캐미솔", price:20580, ok:true, hide:true, url:"https://link.coupang.com/a/iGDfvPxfie", img:"ootd4y_n_4_2.jpg"},
+        {name:"벨트 버클 웨스턴 부츠", price:37410, ok:true, hide:true, url:"https://link.coupang.com/a/iGDfvUvCzQ", img:"ootd4y_n_4_3.jpg"}
       ]}
     ]
   },
@@ -161,7 +161,7 @@ const EPISODES = [
       { name: "시어링 보머 카고 룩", imgs: ["ootd5y_l4_1.jpg"], items: [
         {name:"블랙 시어링 카라 가죽 보머", price:22400, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0wJxiHQ", img:"ootd5y_n_4_1.jpg"},
         {name:"블랙 하이넥 골지 니트", price:21730, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0wN3OIS", img:"ootd5y_n_4_2.jpg"},
-        {name:"블랙 기모 와이드 카고 팬츠", price:19500, ok:true, hide:false, url:"https://link.coupang.com/a/iJjghVLztA", img:"ootd5y_n_4_3.jpg"},
+        {name:"블랙 기모 와이드 카고 팬츠", price:19500, ok:true, hide:true, url:"https://link.coupang.com/a/iJjghVLztA", img:"ootd5y_n_4_3.jpg"},
         {name:"블랙 통굽 가죽 앵클부츠", price:22590, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0zDtU6K", img:"ootd5y_n_4_4.jpg"}
       ]}
     ]
@@ -177,7 +177,7 @@ const EPISODES = [
         {name:"블랙 더블버클 메리제인 로퍼", price:17640, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0zP91FI", img:"ootd6y_n_2_3.jpg"},
         {name:"브라운 모직 플리츠 미니스커트", price:13900, ok:true, hide:false, url:"https://link.coupang.com/a/iXvksM5Xyu", img:"ootd6y_n_2_4.jpg"},
         {name:"화이트 골지 오버니삭스", price:9990, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0eNzBRc", img:"ootd6y_n_2_5.jpg"},
-        {name:"블랙 슬림 목폴라 이너", price:21900, ok:true, hide:false, url:"https://link.coupang.com/a/iGiTLnXCSa", img:"ootd6y_n_2_6.jpg"}
+        {name:"블랙 슬림 목폴라 이너", price:21900, ok:true, hide:true, url:"https://link.coupang.com/a/iGiTLnXCSa", img:"ootd6y_n_2_6.jpg"}
       ]},
       { name: "올블랙 레더 라이더 룩", imgs: ["ootd6y_l1_1.jpg"], items: [
         {name:"블랙 체인 미니 크로스백", price:24350, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0zYueJw", img:"ootd6y_n_1_1.jpg"},
@@ -201,16 +201,16 @@ const EPISODES = [
         {name:"블랙 니트 레그워머", price:7900, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0pLedBA", img:"ootd6y_n_4_5.jpg"}
       ]},
       { name: "새틴 슬립 숏 가디건 데님 룩", imgs: ["ootd6y_l5_1.jpg"], items: [
-        {name:"블랙 웨스턴 버클 롱부츠", price:37410, ok:true, hide:false, url:"https://link.coupang.com/a/iGDfvUvCzQ", img:"ootd6y_n_5_1.jpg"},
+        {name:"블랙 웨스턴 버클 롱부츠", price:37410, ok:true, hide:true, url:"https://link.coupang.com/a/iGDfvUvCzQ", img:"ootd6y_n_5_1.jpg"},
         {name:"블랙 브이넥 슬림 숏 니트 가디건", price:15300, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0sNAXCu", img:"ootd6y_n_5_2.jpg"},
         {name:"라이트 와이드 데님 롱팬츠", price:17440, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0AjcXee", img:"ootd6y_n_5_3.jpg"},
         {name:"진주 목걸이", price:5400, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0CWB3Rs", img:"ootd6y_n_5_4.jpg"},
-        {name:"블랙 레이스 새틴 슬립 캐미솔", price:20580, ok:true, hide:false, url:"https://link.coupang.com/a/iGDfvPxfie", img:"ootd6y_n_5_5.jpg"}
+        {name:"블랙 레이스 새틴 슬립 캐미솔", price:20580, ok:true, hide:true, url:"https://link.coupang.com/a/iGDfvPxfie", img:"ootd6y_n_5_5.jpg"}
       ]},
       { name: "트위드 자켓 체크 플리츠 룩", imgs: ["ootd6y_l6_1.jpg"], items: [
-        {name:"프릴넥 리본 블라우스", price:29900, ok:true, hide:false, url:"https://link.coupang.com/a/iGiTDndBfg", img:"ootd6y_n_6_1.jpg"},
+        {name:"프릴넥 리본 블라우스", price:29900, ok:true, hide:true, url:"https://link.coupang.com/a/iGiTDndBfg", img:"ootd6y_n_6_1.jpg"},
         {name:"소프트 레더 메리제인 플랫", price:17900, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0C6EVLE", img:"ootd6y_n_6_2.jpg"},
-        {name:"체크 플리츠 미니스커트", price:23640, ok:true, hide:false, url:"https://link.coupang.com/a/iGiTFVszKK", img:"ootd6y_n_6_3.jpg"},
+        {name:"체크 플리츠 미니스커트", price:23640, ok:true, hide:true, url:"https://link.coupang.com/a/iGiTFVszKK", img:"ootd6y_n_6_3.jpg"},
         {name:"클래식 니삭스", price:4900, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0Dcl99E", img:"ootd6y_n_6_4.jpg"},
         {name:"트위드 금장 버튼 크롭 자켓", price:58800, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0DhCnue", img:"ootd6y_n_6_5.jpg"}
       ]},
@@ -222,7 +222,7 @@ const EPISODES = [
       ]},
       { name: "니트 바디콘 원피스 롱부츠 룩", imgs: ["ootd6y_l8_1.jpg"], items: [
         {name:"꽈배기 슬림 바디콘 니트 원피스(색상은 상품 페이지에서 확인)", price:28090, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0GuquTk", img:"ootd6y_n_8_1.jpg"},
-        {name:"벨트 버클 웨스턴 롱부츠", price:37410, ok:true, hide:false, url:"https://link.coupang.com/a/iGDfvUvCzQ", img:"ootd6y_n_8_2.jpg"},
+        {name:"벨트 버클 웨스턴 롱부츠", price:37410, ok:true, hide:true, url:"https://link.coupang.com/a/iGDfvUvCzQ", img:"ootd6y_n_8_2.jpg"},
         {name:"체인 미니 크로스백", price:24350, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0zYueJw", img:"ootd6y_n_8_3.jpg"}
       ]},
       { name: "슬림 가디건 부츠컷 데님 룩", imgs: ["ootd6y_l9_1.jpg"], items: [
@@ -298,7 +298,7 @@ const EPISODES = [
       { name: "그레이 베스트 플리츠 룩", imgs: ["ootd7y_l9_1.jpg"], items: [
         {name:"그레이 케이블 크롭 니트 베스트", price:12500, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0J5P32O", img:"ootd7y_n_9_1.jpg"},
         {name:"크림 골지 반폴라 니트", price:22900, ok:true, hide:false, url:"https://link.coupang.com/a/jbG0Kaw47g", img:"ootd7y_n_9_2.jpg"},
-        {name:"진그레이 체크 플리츠 미니스커트", price:23280, ok:true, hide:false, url:"https://link.coupang.com/a/iZeq0I3ENV", img:"ootd7y_n_9_3.jpg"},
+        {name:"진그레이 체크 플리츠 미니스커트", price:23280, ok:true, hide:true, url:"https://link.coupang.com/a/iZeq0I3ENV", img:"ootd7y_n_9_3.jpg"},
         {name:"블랙 에나멜 리본 메리제인 5.5cm", price:16900, ok:true, hide:false, url:"https://link.coupang.com/a/iXmNE1kDRI", img:"ootd7y_n_9_4.jpg"},
         {name:"블랙 퀼팅 체인 숄더백", price:20600, ok:true, hide:false, url:"https://link.coupang.com/a/iXmMoJDmdo", img:"ootd7y_n_9_5.jpg"}
       ]},
