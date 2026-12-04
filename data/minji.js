@@ -788,5 +788,42 @@ const EPISODES = [
         {name:"브라운 슬림핏 롱부츠", price:37900, ok:true, hide:false, url:"https://link.coupang.com/a/jcsyT3Fs9A", img:"ootd17m_n_5_4.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD18",
+    label: "OOTD 18",
+    pov: "친구는 후드 입고 나왔는데 나만 풀세팅일 때",
+    looks: [
+      { name: "와인 오프숄더 블랙 가죽 미니 룩", imgs: ["ootd18m_l1_1.jpg"], items: [
+        {name:"와인 레드 오프숄더 골지 티셔츠", price:24100, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt1LDrOe", img:"ootd18m_n_1_1.jpg"},
+        {name:"블랙 가죽 미니 스커트", price:22900, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt1QIKvQ", img:"ootd18m_n_1_2.jpg"},
+        {name:"골지 니삭스 3켤레", price:14900, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt1Xb4km", img:"ootd18m_n_1_3.jpg"},
+        {name:"블랙 더블 버클 라이더 롱부츠", price:33960, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt12DTYy", img:"ootd18m_n_1_4.jpg"}
+      ]},
+      { name: "아이보리 퍼 집업 블랙 플레어 원피스 룩", imgs: ["ootd18m_l2_1.jpg"], items: [
+        {name:"아이보리 퍼 집업 자켓", price:31800, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt18lmdo", img:"ootd18m_n_2_1.jpg"},
+        {name:"블랙 브이넥 골지 플레어 미니 원피스", price:19800, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt2dLId2", img:"ootd18m_n_2_2.jpg"},
+        {name:"웜 베이지 머플러", price:14900, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt2hDbG0", img:"ootd18m_n_2_3.jpg"},
+        {name:"블랙 스퀘어 앵클 삭스부츠", price:21900, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt2mNqc8", img:"ootd18m_n_2_4.jpg"}
+      ]},
+      { name: "그린 가디건 그레이 플리츠 룩", imgs: ["ootd18m_l3_1.jpg"], items: [
+        {name:"그린 퍼프숄더 니트 가디건", price:18900, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt2rmtVI", img:"ootd18m_n_3_1.jpg"},
+        {name:"그레이 모직 플리츠 스커트", price:27900, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt2w4q4q", img:"ootd18m_n_3_2.jpg"},
+        {name:"블랙 쿠션 통굽 페니로퍼", price:31400, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt4rTsdw", img:"ootd18m_n_3_3.jpg"},
+        {name:"화이트 니삭스", price:4410, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt4vDG5k", img:"ootd18m_n_3_4.jpg"}
+      ]},
+      { name: "초코브라운 폴라 레드 체크 미니 룩", imgs: ["ootd18m_l4_1.jpg"], items: [
+        {name:"초코브라운 반목폴라 골지 니트", price:22900, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt4zU9FQ", img:"ootd18m_n_4_1.jpg"},
+        {name:"레드 체크 주름 미니 스커트", price:17900, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt4G26sS", img:"ootd18m_n_4_2.jpg"},
+        {name:"블랙·그레이 스트라이프 니트 레그워머", price:5680, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt4LLnj2", img:"ootd18m_n_4_3.jpg"},
+        {name:"블랙 메리제인 플랫슈즈", price:26600, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt4RdcYe", img:"ootd18m_n_4_4.jpg"}
+      ]},
+      { name: "브라운 테디 자켓 블랙 오프숄더 룩", imgs: ["ootd18m_l5_1.jpg"], items: [
+        {name:"브라운 테디 퍼 카라 숏 자켓", price:24900, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt4VuFyK", img:"ootd18m_n_5_1.jpg"},
+        {name:"블랙 오프숄더 니트 미니 원피스", price:21450, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt40U1zo", img:"ootd18m_n_5_2.jpg"},
+        {name:"블랙 스티치 베레모", price:11400, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt45lHiu", img:"ootd18m_n_5_3.jpg"},
+        {name:"브라운 스퀘어 롱부츠", price:40920, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt5aekGy", img:"ootd18m_n_5_4.jpg"}
+      ]}
+    ]
   }
 ];
