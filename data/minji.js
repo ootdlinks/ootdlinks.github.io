@@ -753,5 +753,40 @@ const EPISODES = [
         {name:"블랙 롱부츠", price:54900, ok:true, hide:false, url:"https://link.coupang.com/a/jaLi1i9uns", img:"ootd16m_n_5_5.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD17",
+    label: "OOTD 17",
+    pov: "송년회는 청순, 회식은 악마, 소개팅은 풀세팅일 때",
+    looks: [
+      { name: "청순 오프숄더 원피스 룩", imgs: ["ootd17m_l1_1.jpg"], items: [
+        {name:"아이보리 오프숄더 니트 미니 원피스", price:21390, ok:true, hide:false, url:"https://link.coupang.com/a/jcsyQyG1qm", img:"ootd17m_n_1_1.jpg"},
+        {name:"살구핑크 니트 가디건", price:15900, ok:true, hide:false, url:"https://link.coupang.com/a/jcsyQGaq5Y", img:"ootd17m_n_1_2.jpg"},
+        {name:"화이트 메리제인 플랫슈즈", price:28900, ok:true, hide:false, url:"https://link.coupang.com/a/jcsyQNsabI", img:"ootd17m_n_1_3.jpg"}
+      ]},
+      { name: "블랙 블레이저 회식 룩", imgs: ["ootd17m_l2_1.jpg"], items: [
+        {name:"블랙 오버핏 싱글 블레이저", price:24200, ok:true, hide:false, url:"https://link.coupang.com/a/jcsyQTwEg0", img:"ootd17m_n_2_1.jpg"},
+        {name:"블랙 A라인 모직 미니스커트", price:19600, ok:true, hide:false, url:"https://link.coupang.com/a/jcsyQ0mhbg", img:"ootd17m_n_2_2.jpg"},
+        {name:"블랙 기모 보온 타이즈", price:7370, ok:true, hide:false, url:"https://link.coupang.com/a/jcKlYfkovY", img:"ootd17m_n_2_3.jpg"},
+        {name:"블랙 삭스 앵클부츠", price:39800, ok:true, hide:false, url:"https://link.coupang.com/a/jcsyQ7BGqi", img:"ootd17m_n_2_4.jpg"}
+      ]},
+      { name: "맨투맨 데님 집들이 룩", imgs: ["ootd17m_l3_1.jpg"], items: [
+        {name:"모카 오버핏 맨투맨", price:19900, ok:true, hide:false, url:"https://link.coupang.com/a/jcwvYJPAOa", img:"ootd17m_n_3_1.jpg"},
+        {name:"연청 데님 미니스커트", price:19600, ok:true, hide:false, url:"https://link.coupang.com/a/jcsyRhEyku", img:"ootd17m_n_3_2.jpg"},
+        {name:"화이트 스니커즈", price:14990, ok:true, hide:false, url:"https://link.coupang.com/a/jcsyRoLMmO", img:"ootd17m_n_3_3.jpg"}
+      ]},
+      { name: "레이스 프릴 블라우스 베스트 소개팅 룩", imgs: ["ootd17m_l4_1.jpg"], items: [
+        {name:"화이트 레이스 프릴넥 블라우스", price:14990, ok:true, hide:false, url:"https://link.coupang.com/a/jcEe7Gv5eS", img:"ootd17m_n_4_1.jpg"},
+        {name:"크림 브이넥 니트 조끼", price:11520, ok:true, hide:false, url:"https://link.coupang.com/a/jcsyTDzCYm", img:"ootd17m_n_4_2.jpg"},
+        {name:"진베이지 코듀로이 플리츠 미니스커트", price:18900, ok:true, hide:false, url:"https://link.coupang.com/a/jcsyTJdhIW", img:"ootd17m_n_4_3.jpg"},
+        {name:"브라운 투스트랩 통굽 메리제인", price:21900, ok:true, hide:false, url:"https://link.coupang.com/a/jcIRk144u4", img:"ootd17m_n_4_4.jpg"}
+      ]},
+      { name: "베이지 코트 데이트 룩", imgs: ["ootd17m_l5_1.jpg"], items: [
+        {name:"베이지 클래식 싱글 피코트", price:60300, ok:true, hide:false, url:"https://link.coupang.com/a/jcx6ZaP3pQ", img:"ootd17m_n_5_1.jpg"},
+        {name:"블랙 골지 터틀넥", price:7490, ok:true, hide:false, url:"https://link.coupang.com/a/jcsyTTCBfo", img:"ootd17m_n_5_2.jpg"},
+        {name:"그레이 체크 모직 A라인 미니스커트", price:17390, ok:true, hide:false, url:"https://link.coupang.com/a/jcHiXVXczI", img:"ootd17m_n_5_3.jpg"},
+        {name:"브라운 슬림핏 롱부츠", price:37900, ok:true, hide:false, url:"https://link.coupang.com/a/jcsyT3Fs9A", img:"ootd17m_n_5_4.jpg"}
+      ]}
+    ]
   }
 ];
