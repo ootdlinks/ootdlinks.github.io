@@ -825,5 +825,39 @@ const EPISODES = [
         {name:"브라운 스퀘어 롱부츠", price:40920, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt5aekGy", img:"ootd18m_n_5_4.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD19",
+    label: "OOTD 19",
+    pov: "약속 없는 주말인데 코디만 소개팅급일 때",
+    looks: [
+      { name: "차콜 리본 가디건 아이보리 플리츠 룩", imgs: ["ootd19m_l1_1.jpg"], items: [
+        {name:"메이킹유 리본 배색 니트 스웨터 WC2789벨즈가디건", price:26900, ok:true, hide:false, url:"https://link.coupang.com/a/jepEDB7JD2", img:"ootd19m_n_1_1.jpg"},
+        {name:"[Bahn] 제나 니트 플리츠 테니스 스커트", price:17800, ok:true, hide:false, url:"https://link.coupang.com/a/jepEDHKf4m", img:"ootd19m_n_1_2.jpg"},
+        {name:"화이트 니삭스", price:4410, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt4vDG5k", img:"ootd19m_n_1_3.jpg"},
+        {name:"블랙 메리제인 플랫슈즈", price:26600, ok:true, hide:false, url:"https://link.coupang.com/a/jdzt4RdcYe", img:"ootd19m_n_1_4.jpg"}
+      ]},
+      { name: "화이트 블라우스 브라운 조끼 룩", imgs: ["ootd19m_l2_1.jpg"], items: [
+        {name:"아베온 링클프리 실크 슬림핏 긴팔 블라우스", price:24800, ok:true, hide:false, url:"https://link.coupang.com/a/jepEDMSv24", img:"ootd19m_n_2_1.jpg"},
+        {name:"수수스 양털 후리스 브이넥 조끼", price:18900, ok:true, hide:false, url:"https://link.coupang.com/a/jepEDS9FrU", img:"ootd19m_n_2_2.jpg"},
+        {name:"투디 세미 A라인 울 모직 미니스커트", price:26380, ok:true, hide:false, url:"https://link.coupang.com/a/jepEDXAla0", img:"ootd19m_n_2_3.jpg"},
+        {name:"라블 쿠션 클래식 로퍼", price:35900, ok:true, hide:false, url:"https://link.coupang.com/a/jepED2sYy4", img:"ootd19m_n_2_4.jpg"}
+      ]},
+      { name: "아이보리 오프숄더 원피스 퍼 목도리 룩", imgs: ["ootd19m_l3_1.jpg"], items: [
+        {name:"구디프 셔링 오프숄더 슬림핏 미니 니트 원피스", price:22560, ok:true, hide:false, url:"https://link.coupang.com/a/jepED7BexM", img:"ootd19m_n_3_1.jpg"},
+        {name:"고급스러운 우아한 볼륨 퍼 목도리", price:14590, ok:true, hide:false, url:"https://link.coupang.com/a/jepEEdjbGu", img:"ootd19m_n_3_2.jpg"},
+        {name:"착한구두 샤르망 니하이 삭스 롱부츠", price:39670, ok:true, hide:false, url:"https://link.coupang.com/a/jepEEhaE9s", img:"ootd19m_n_3_3.jpg"}
+      ]},
+      { name: "화이트 셔츠 데님 남방 플리츠 룩", imgs: ["ootd19m_l4_1.jpg"], items: [
+        {name:"캐럿 여성 옥스퍼드 컴포트핏 셔츠", price:13900, ok:true, hide:false, url:"https://link.coupang.com/a/jepEEmkTFA", img:"ootd19m_n_4_1.jpg"},
+        {name:"NUNUHANA 루즈핏 데님 긴소매 남방", price:17580, ok:true, hide:false, url:"https://link.coupang.com/a/jepEGszkce", img:"ootd19m_n_4_2.jpg"},
+        {name:"유니크스퀘어 하이웨이스트 플리츠 스커트", price:6200, ok:true, hide:false, url:"https://link.coupang.com/a/jepEGzKegm", img:"ootd19m_n_4_3.jpg"}
+      ]},
+      { name: "아이보리 트위드 자켓 블랙 미니 룩", imgs: ["ootd19m_l5_1.jpg"], items: [
+        {name:"vosim 트위드 프린지 골드버튼 크롭 자켓 투피스 세트", price:33200, ok:true, hide:false, url:"https://link.coupang.com/a/jepEGFCSbc", img:"ootd19m_n_5_1.jpg"},
+        {name:"페이릿 앞트임 A라인 모직 미니 스커트", price:18800, ok:true, hide:false, url:"https://link.coupang.com/a/jepEGMezZc", img:"ootd19m_n_5_2.jpg"},
+        {name:"렌느 스퀘어 통굽 롱부츠(6cm)", price:31900, ok:true, hide:false, url:"https://link.coupang.com/a/jepEGSvJn2", img:"ootd19m_n_5_3.jpg"}
+      ]}
+    ]
   }
 ];
