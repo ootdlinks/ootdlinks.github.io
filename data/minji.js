@@ -859,5 +859,45 @@ const EPISODES = [
         {name:"렌느 스퀘어 통굽 롱부츠(6cm)", price:31900, ok:true, hide:false, url:"https://link.coupang.com/a/jepEGSvJn2", img:"ootd19m_n_5_3.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD20",
+    label: "OOTD 20",
+    pov: "편의점 가는 길인데 코디는 촬영장일 때",
+    looks: [
+      { name: "베이지 케이블 니트 연청 데님 미니 룩", imgs: ["ootd20m_l1_1.jpg"], items: [
+        {name:"Yellow Peach 여성 꽈배기 니트 케이블 라운드넥 가을 겨울 긴팔 스웨터", price:19800, ok:true, hide:false, url:"https://link.coupang.com/a/jfeU5jIXMO", img:"ootd20m_n_1_1.jpg"},
+        {name:"베럴이너 고탄력 스판 여성용 끈나시 4P", price:15900, ok:true, hide:false, url:"https://link.coupang.com/a/jfeU5uKNdQ", img:"ootd20m_n_1_2.jpg"},
+        {name:"제너럴아이디어 여성용 로우라이즈 컷팅 데님 미니스커트 WBE3L13504", price:33920, ok:true, hide:false, url:"https://link.coupang.com/a/jfeU5EJhpA", img:"ootd20m_n_1_3.jpg"},
+        {name:"시너싹스 여성용 클래식 무지 니삭스 2켤레", price:4410, ok:true, hide:false, url:"https://link.coupang.com/a/jfeVdaVxls", img:"ootd20m_n_1_4.jpg"},
+        {name:"빅고웰 플랫슈즈 메리제인플랫슈즈 여성플랫슈즈 여성단화", price:26900, ok:true, hide:false, url:"https://link.coupang.com/a/jfeU5ZrZUi", img:"ootd20m_n_1_5.jpg"}
+      ]},
+      { name: "레드 체크 셔츠 크림 플리츠 룩", imgs: ["ootd20m_l2_1.jpg"], items: [
+        {name:"앤드스타일 여성용 겉기모 빅체크 겨울 데일리 플란넬 셔츠 남방 264963", price:19890, ok:true, hide:false, url:"https://link.coupang.com/a/jfeU7SoJuS", img:"ootd20m_n_2_1.jpg"},
+        {name:"데이그린 여성 골지 나시 스판 민소매 나시티 3장 세트 DGT011", price:9890, ok:true, hide:false, url:"https://link.coupang.com/a/jfeU72iapE", img:"ootd20m_n_2_2.jpg"},
+        {name:"피어니스트 플리츠 심플 주름 밴딩 미니 스커트", price:19800, ok:true, hide:false, url:"https://link.coupang.com/a/jfeU8f0Ttc", img:"ootd20m_n_2_3.jpg"},
+        {name:"착한구두 피가로 첼시 부츠 BSLTR4c186", price:36900, ok:true, hide:false, url:"https://link.coupang.com/a/jfeU8lATf2", img:"ootd20m_n_2_4.jpg"}
+      ]},
+      { name: "커피 브라운 숏 자켓 블랙 미니 룩", imgs: ["ootd20m_l3_1.jpg"], items: [
+        {name:"NUNUHANA 여성 캐주얼 카라 남방 숏 자켓", price:14680, ok:true, hide:false, url:"https://link.coupang.com/a/jfeU8BApl6", img:"ootd20m_n_3_1.jpg"},
+        {name:"다예코 여성 슬림핏 골지 긴팔 목폴라 니트 티 1+1", price:19800, ok:true, hide:false, url:"https://link.coupang.com/a/jfeVaAgzIW", img:"ootd20m_n_3_2.jpg"},
+        {name:"가비진 여성용 도톰 A라인 모직 미니스커트 안감 속치마 데일리 겨울 치마", price:19600, ok:true, hide:false, url:"https://link.coupang.com/a/jfeVaEpEjY", img:"ootd20m_n_3_3.jpg"},
+        {name:"렌느 스퀘어 통굽 롱부츠(6cm)", price:31900, ok:true, hide:false, url:"https://link.coupang.com/a/jfeVaNshQy", img:"ootd20m_n_3_4.jpg"}
+      ]},
+      { name: "차콜 리본 가디건 그레이 플리츠 룩", imgs: ["ootd20m_l4_1.jpg"], items: [
+        {name:"메이킹유 리본 배색 니트 스웨터 WC2789벨즈가디건", price:26900, ok:true, hide:false, url:"https://link.coupang.com/a/jfeVaXuedg", img:"ootd20m_n_4_1.jpg"},
+        {name:"베럴이너 고탄력 스판 여성용 끈나시 4P", price:15900, ok:true, hide:false, url:"https://link.coupang.com/a/jfeU5uKNdQ", img:"ootd20m_n_4_2.jpg"},
+        {name:"아이캔심플 여성용 포근발랄 A라인 모직 플리츠 스커트", price:27900, ok:true, hide:false, url:"https://link.coupang.com/a/jfeVcVcGPY", img:"ootd20m_n_4_3.jpg"},
+        {name:"3켤레 세트 세로 스트라이프 두툼한 니트 레그워머(상품명은 화이트, 이 옵션은 블랙+그레이)", price:6280, ok:true, hide:false, url:"https://link.coupang.com/a/jfeVc4OwCG", img:"ootd20m_n_4_4.jpg"},
+        {name:"렌느 로퍼(12-05 확인분)", price:35900, ok:true, hide:false, url:"https://link.coupang.com/a/jepED2sYy4", img:"ootd20m_n_4_5.jpg"}
+      ]},
+      { name: "버건디 숏패딩 블랙 가죽 미니 룩", imgs: ["ootd20m_l5_1.jpg"], items: [
+        {name:"엘쏘 여성용 매트한 무광 크롭 숏 패딩 점퍼", price:22520, ok:true, hide:false, url:"https://link.coupang.com/a/jfeVdoIYmG", img:"ootd20m_n_5_1.jpg"},
+        {name:"더반디 여성 베이직 긴팔 라운드 니트", price:19800, ok:true, hide:false, url:"https://link.coupang.com/a/jfeVdyT0pw", img:"ootd20m_n_5_2.jpg"},
+        {name:"비비에모 마넬스 셔링 사선 가죽 미니 스커트 13340", price:22900, ok:true, hide:false, url:"https://link.coupang.com/a/jfeVfshL7A", img:"ootd20m_n_5_3.jpg"},
+        {name:"여성 롱부츠 더블 버클 스트랩 라이더 부츠 스퀘어토 청키힐", price:33960, ok:true, hide:false, url:"https://link.coupang.com/a/jfeVfCrSCW", img:"ootd20m_n_5_4.jpg"},
+        {name:"코코린느 클래식 스티치 베레모 모자", price:11400, ok:true, hide:false, url:"https://link.coupang.com/a/jfeVfNh5Km", img:"ootd20m_n_5_5.jpg"}
+      ]}
+    ]
   }
 ];
