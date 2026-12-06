@@ -899,5 +899,43 @@ const EPISODES = [
         {name:"코코린느 클래식 스티치 베레모 모자", price:11400, ok:true, hide:false, url:"https://link.coupang.com/a/jfeVfNh5Km", img:"ootd20m_n_5_5.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD21",
+    label: "OOTD 21",
+    pov: "한강 바람 때문에 패딩 입으라는데 코디가 더 중요할 때",
+    looks: [
+      { name: "아이보리 케이블 카디건 연청 와이드 데님 룩", imgs: ["ootd21m_l1_1.jpg"], items: [
+        {name:"조안스 여성 라운드넥 케이블 니트 가디건 뿔단추 디자인 가을겨울 데일리 따뜻한 아우터", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/jfNlUyJyOi", img:"ootd21m_n_1_1.jpg"},
+        {name:"베럴이너 고탄력 스판 여성용 끈나시 4P", price:15900, ok:true, hide:false, url:"https://link.coupang.com/a/jfNlUG55IO", img:"ootd21m_n_1_2.jpg"},
+        {name:"엘블로썸 여성 [숏,기본,롱] 스판 와이드 허리편한 히든밴드 청바지 3단기장", price:22800, ok:true, hide:false, url:"https://link.coupang.com/a/jfNlURSQFg", img:"ootd21m_n_1_3.jpg"},
+        {name:"슈리오 여성용 통굽 키높이 가죽 스니커즈 5cm", price:50900, ok:true, hide:false, url:"https://link.coupang.com/a/jfNlU2LAqa", img:"ootd21m_n_1_4.jpg"}
+      ]},
+      { name: "와인 레드 니트 네이비 플리츠 룩", imgs: ["ootd21m_l2_1.jpg"], items: [
+        {name:"더반디 여성 베이직 긴팔 라운드 니트", price:19800, ok:true, hide:false, url:"https://link.coupang.com/a/jfNlVbQKAe", img:"ootd21m_n_2_1.jpg"},
+        {name:"티엔시아 여성 베이직 카라 긴팔 블라우스 셔츠", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/jfNlW8IpOK", img:"ootd21m_n_2_2.jpg"},
+        {name:"큐니걸스 여성용 메리미2 플리츠 미니 스커트", price:13380, ok:true, hide:false, url:"https://link.coupang.com/a/jfNlXjKffM", img:"ootd21m_n_2_3.jpg"},
+        {name:"시너싹스 여성용 클래식 무지 니삭스 2켤레", price:4410, ok:true, hide:false, url:"https://link.coupang.com/a/jfNlXtGcN2", img:"ootd21m_n_2_4.jpg"},
+        {name:"라블 여성용 착화감 좋은 쿠션 클래식 로퍼", price:35900, ok:true, hide:false, url:"https://link.coupang.com/a/jfNlXE78O4", img:"ootd21m_n_2_5.jpg"}
+      ]},
+      { name: "올리브 카키 워크 자켓 블랙 슬랙스 룩", imgs: ["ootd21m_l3_1.jpg"], items: [
+        {name:"비바프 퍼티그 올리브 자켓", price:52000, ok:true, hide:false, url:"https://link.coupang.com/a/jfNlXQfW4y", img:"ootd21m_n_3_1.jpg"},
+        {name:"허블리 여성 베이직 면 스판 무지 라운드넥 긴팔 티셔츠 LT", price:10000, ok:true, hide:false, url:"https://link.coupang.com/a/jfNlZ8pw3U", img:"ootd21m_n_3_2.jpg"},
+        {name:"여성 겨울 기모 스판 모엔 핀턱 와이드 슬랙스 빅사이즈여성의류 데일리 오피스룩 팬츠 하객룩 유니폼 모직 여성 겨울바지", price:39800, ok:true, hide:false, url:"https://link.coupang.com/a/jfNl0jOWrs", img:"ootd21m_n_3_3.jpg"},
+        {name:"착한구두 피가로 첼시 부츠 BSLTR4c186", price:36900, ok:true, hide:false, url:"https://link.coupang.com/a/jfNl0vi3MG", img:"ootd21m_n_3_4.jpg"}
+      ]},
+      { name: "핑크 앙고라 카디건 그레이 스웨트 팬츠 룩", imgs: ["ootd21m_l4_1.jpg"], items: [
+        {name:"우니크 여성 보송보송 앙고라 라운드넥 니트 가디건", price:18800, ok:true, hide:false, url:"https://link.coupang.com/a/jfNl03sUcS", img:"ootd21m_n_4_1.jpg"},
+        {name:"허블리 1+1 여성 기모 라운드 긴팔 티셔츠", price:14580, ok:true, hide:false, url:"https://link.coupang.com/a/jfNl0928nk", img:"ootd21m_n_4_2.jpg"},
+        {name:"잇진 여성 3단기장 숏/기본/롱 빅사이즈 겨울 융털기모 사이드 폴딩 벌룬 와이드 트레이닝 팬츠 츄리닝 바지", price:15920, ok:true, hide:false, url:"https://link.coupang.com/a/jfNl3b1zW0", img:"ootd21m_n_4_3.jpg"},
+        {name:"디아망 노엘 여성 가벼운 숏 양털부츠 겨울 방한 어그부츠", price:12900, ok:true, hide:false, url:"https://link.coupang.com/a/jfNl3nE8hE", img:"ootd21m_n_4_4.jpg"}
+      ]},
+      { name: "카멜 더블 코트 블랙 울 미니 룩", imgs: ["ootd21m_l5_1.jpg"], items: [
+        {name:"더시럽 여성용 프 트렌치 정장 모직 데일리 보온 코트 B", price:17550, ok:true, hide:false, url:"https://link.coupang.com/a/jfNl3GCNO0", img:"ootd21m_n_5_1.jpg"},
+        {name:"다예코 여성 슬림핏 골지 긴팔 목폴라 니트 티 1+1", price:19800, ok:true, hide:false, url:"https://link.coupang.com/a/jfNl3LM2k8", img:"ootd21m_n_5_2.jpg"},
+        {name:"가비진 여성용 도톰 A라인 모직 미니스커트 안감 속치마 데일리 겨울 치마", price:19600, ok:true, hide:false, url:"https://link.coupang.com/a/jfNl3XcrIG", img:"ootd21m_n_5_3.jpg"},
+        {name:"렌느 스퀘어 통굽 롱부츠(6cm)", price:31900, ok:true, hide:false, url:"https://link.coupang.com/a/jfNl5WhrOK", img:"ootd21m_n_5_4.jpg"}
+      ]}
+    ]
   }
 ];
