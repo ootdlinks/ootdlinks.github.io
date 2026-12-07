@@ -937,5 +937,45 @@ const EPISODES = [
         {name:"렌느 스퀘어 통굽 롱부츠(6cm)", price:31900, ok:true, hide:false, url:"https://link.coupang.com/a/jfNl5WhrOK", img:"ootd21m_n_5_4.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD22",
+    label: "OOTD 22",
+    pov: "공강 시간에 은행나무길 걷는데 코디는 레드카펫일 때",
+    looks: [
+      { name: "아이보리 니트 베스트 화이트 셔츠 룩", imgs: ["ootd22m_l1_1.jpg"], items: [
+        {name:"소니오 여성용 클래식 꽈배기 니트 조끼", price:17800, ok:true, hide:false, url:"https://link.coupang.com/a/jgVm4Hw6vI", img:"ootd22m_n_1_1.jpg"},
+        {name:"티엔시아 여성 베이직 카라 긴팔 블라우스 셔츠", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/jgVm4Q11Wu", img:"ootd22m_n_1_2.jpg"},
+        {name:"여성 메이라드 브라운 카멜 울 플리츠 스커트 가을 겨울 하이웨이스트 힙라인 미니스커트", price:32120, ok:true, hide:false, url:"https://link.coupang.com/a/jgVm41zIom", img:"ootd22m_n_1_3.jpg"},
+        {name:"더트렌드데일리 국산 노디자인 니삭스 무릅양말  5개 세트", price:2290, ok:true, hide:false, url:"https://link.coupang.com/a/jgVm5gkQ9I", img:"ootd22m_n_1_4.jpg"},
+        {name:"JLVJ 여성 메리제인슈즈 통굽 펌프스 여성 단화 발편한 여성구두", price:38980, ok:true, hide:false, url:"https://link.coupang.com/a/jgVm5kPUBg", img:"ootd22m_n_1_5.jpg"}
+      ]},
+      { name: "아이보리 양털 라이더 인디고 데님 룩", imgs: ["ootd22m_l2_1.jpg"], items: [
+        {name:"Timepure 여성 오버핏 캐주얼 양털 라이더 자켓 겨울 가죽 플리스 일체형 재킷 패션 양털 후드집업", price:28880, ok:true, hide:false, url:"https://link.coupang.com/a/jgVm7EyVem", img:"ootd22m_n_2_1.jpg"},
+        {name:"허블리 여성 베이직 면 스판 무지 라운드넥 긴팔 티셔츠 LT", price:10000, ok:true, hide:false, url:"https://link.coupang.com/a/jgVm7QfVJY", img:"ootd22m_n_2_2.jpg"},
+        {name:"버커루 여성용 슬림 스트레이트 M L톤 청바지", price:22630, ok:true, hide:false, url:"https://link.coupang.com/a/jgVm7ZQPZc", img:"ootd22m_n_2_3.jpg"},
+        {name:"(국내매장판)정품 컨버스 척테일러 올스타 클래식 화이트 하이+고무끈", price:75000, ok:true, hide:false, url:"https://link.coupang.com/a/jgVm8aG26C", img:"ootd22m_n_2_4.jpg"}
+      ]},
+      { name: "레드 타탄 체크 미니 크림 가디건 룩", imgs: ["ootd22m_l3_1.jpg"], items: [
+        {name:"[Bahn,3컬러] 레트로 타탄 체크 미니 스커트", price:15800, ok:true, hide:false, url:"https://link.coupang.com/a/jgVm8khXlQ", img:"ootd22m_n_3_1.jpg"},
+        {name:"다예코 여성 슬림핏 골지 긴팔 목폴라 니트 티 1+1", price:19800, ok:true, hide:false, url:"https://link.coupang.com/a/jgVnaxrFlY", img:"ootd22m_n_3_2.jpg"},
+        {name:"여성 골드버튼 라운드넥 니트 가디건 긴팔", price:18200, ok:true, hide:false, url:"https://link.coupang.com/a/jgVnaIszfw", img:"ootd22m_n_3_3.jpg"},
+        {name:"AJZ 여성 가을 겨울 3단 버클 미들부츠 빈티지 라운드토 낮은굽 바이커 부츠", price:30220, ok:true, hide:false, url:"https://link.coupang.com/a/jgVnaT2Fpc", img:"ootd22m_n_3_4.jpg"},
+        {name:"시너싹스 여성용 클래식 무지 니삭스 2켤레", price:4410, ok:true, hide:false, url:"https://link.coupang.com/a/jgVm5cbMyG", img:"ootd22m_n_3_5.jpg"}
+      ]},
+      { name: "커피 브라운 골덴 자켓 카키 카고 룩", imgs: ["ootd22m_l4_1.jpg"], items: [
+        {name:"와스프세라트 여성용 골덴 카라 자켓 기모 안감 버튼 여밈 긴팔 디자인 배색 털안감 루즈핏 가을 겨울 데일리 캐주얼 아우터 RU0773", price:19000, ok:true, hide:false, url:"https://link.coupang.com/a/jgVna3EvbU", img:"ootd22m_n_4_1.jpg"},
+        {name:"허블리 1+1 여성 기모 라운드 긴팔 티셔츠", price:14580, ok:true, hide:false, url:"https://link.coupang.com/a/jgVnbdCZnE", img:"ootd22m_n_4_2.jpg"},
+        {name:"라라온 여성용 숏/기본/롱 기모안감 카고 와이드 팬츠 26TSP4570", price:15900, ok:true, hide:false, url:"https://link.coupang.com/a/jgVndiBMMS", img:"ootd22m_n_4_3.jpg"},
+        {name:"ANYOU 여성 데일리 스니커즈 운동화 가벼운 런닝화 캐주얼 패션 통굽 발편한", price:23600, ok:true, hide:false, url:"https://link.coupang.com/a/jgVndsLTie", img:"ootd22m_n_4_4.jpg"}
+      ]},
+      { name: "카키 후드 트렌치 블랙 울 미니 룩", imgs: ["ootd22m_l5_1.jpg"], items: [
+        {name:"봄 가을 여성 베이직 후드 집업 트렌치 얇은 롱 아우터 캐주얼 엘레강스 간절기용 아우터 포켓 빅사이즈", price:35900, ok:true, hide:false, url:"https://link.coupang.com/a/jgVndB5cpo", img:"ootd22m_n_5_1.jpg"},
+        {name:"티데일리 여성용 보카시 울 소프트 오버핏 라운드넥 니트", price:21900, ok:true, hide:false, url:"https://link.coupang.com/a/jgVndMVpwO", img:"ootd22m_n_5_2.jpg"},
+        {name:"가비진 여성용 도톰 A라인 모직 미니스커트 안감 속치마 데일리 겨울 치마", price:19600, ok:true, hide:false, url:"https://link.coupang.com/a/jgVndWNUT6", img:"ootd22m_n_5_3.jpg"},
+        {name:"메이프린 포근한 니트 목도리 머플러", price:6900, ok:true, hide:false, url:"https://link.coupang.com/a/jgVnga51qu", img:"ootd22m_n_5_4.jpg"},
+        {name:"렌느 스퀘어 통굽 롱부츠(6cm)", price:31900, ok:true, hide:false, url:"https://link.coupang.com/a/jgVngljz6O", img:"ootd22m_n_5_5.jpg"}
+      ]}
+    ]
   }
 ];
