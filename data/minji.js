@@ -977,5 +977,45 @@ const EPISODES = [
         {name:"렌느 스퀘어 통굽 롱부츠(6cm)", price:31900, ok:true, hide:false, url:"https://link.coupang.com/a/jgVngljz6O", img:"ootd22m_n_5_5.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD23",
+    label: "OOTD 23",
+    pov: "월급날 쇼핑하러 나왔는데 이미 풀세팅일 때",
+    looks: [
+      { name: "아이보리 니트 블루 셔츠 연청 데님 미니 룩", imgs: ["ootd23m_l1_1.jpg"], items: [
+        {name:"Y.EDEN 멜로우 포근 라운드 니트", price:16900, ok:true, hide:false, url:"https://link.coupang.com/a/jiCUN2Zwbc", img:"ootd23m_n_1_1.jpg"},
+        {name:"[1+1] 여성 슬림핏 스판 셔츠 구김없는 블라우스 화이트 블랙 하늘색 핑크 와이셔츠", price:24800, ok:true, hide:false, url:"https://link.coupang.com/a/jiCUQPzDgq", img:"ootd23m_n_1_2.jpg"},
+        {name:"[추천]브러쉬 워싱 컷 A라인 데님 미니 스커트", price:15700, ok:true, hide:false, url:"https://link.coupang.com/a/jiCUTRt5m8", img:"ootd23m_n_1_3.jpg"},
+        {name:"온더프 니트 골지 발토시 레그워머", price:6900, ok:true, hide:false, url:"https://link.coupang.com/a/jiCUWWNI2C", img:"ootd23m_n_1_4.jpg"},
+        {name:"라블 여성용 착화감 좋은 쿠션 클래식 로퍼", price:35900, ok:true, hide:false, url:"https://link.coupang.com/a/jiyR4fh1MG", img:"ootd23m_n_1_5.jpg"}
+      ]},
+      { name: "그레이 울 숄카라 코트 아이보리 터틀 룩", imgs: ["ootd23m_l2_1.jpg"], items: [
+        {name:"루어스룸 핸드메이드 마노아 울 후드 숄카라 루즈핏 벨티드 하프 코트 울소재 오버핏코트 겨울코트 겨울 아우터 하객룩 출근룩 데일리코트", price:69900, ok:true, hide:false, url:"https://link.coupang.com/a/jiCUZ5Nh7I", img:"ootd23m_n_2_1.jpg"},
+        {name:"다예코 여성 슬림핏 골지 긴팔 목폴라 니트 티 1+1", price:19600, ok:true, hide:false, url:"https://link.coupang.com/a/jiCU2P9wfk", img:"ootd23m_n_2_2.jpg"},
+        {name:"여성 겨울 기모 스판 모엔 핀턱 와이드 슬랙스 빅사이즈여성의류 데일리 오피스룩 팬츠 하객룩 유니폼 모직 여성 겨울바지", price:39800, ok:true, hide:false, url:"https://link.coupang.com/a/jiyR6xw6KG", img:"ootd23m_n_2_3.jpg"},
+        {name:"착한구두 피가로 첼시 부츠 BSLTR4c186", price:36900, ok:true, hide:false, url:"https://link.coupang.com/a/jiyR6Hqad2", img:"ootd23m_n_2_4.jpg"}
+      ]},
+      { name: "레드 니트 후드 집업 블랙 테니스 스커트 룩", imgs: ["ootd23m_l3_1.jpg"], items: [
+        {name:"와스프세라트 여성 가을겨울 니트 후드 집업 가디건 숏기장 긴팔 지퍼 여밈 루즈핏 데일리 캐주얼 DE0472", price:21400, ok:true, hide:false, url:"https://link.coupang.com/a/jiCU5oUGxE", img:"ootd23m_n_3_1.jpg"},
+        {name:"허블리 여성 베이직 면 스판 무지 라운드넥 긴팔 티셔츠 LT", price:10000, ok:true, hide:false, url:"https://link.coupang.com/a/jiyR65x4hw", img:"ootd23m_n_3_2.jpg"},
+        {name:"하이틴 플리츠 테니스 미니 스커트 주름 치마", price:18840, ok:true, hide:false, url:"https://link.coupang.com/a/jiyR9dofiC", img:"ootd23m_n_3_3.jpg"},
+        {name:"시너싹스 여성용 클래식 무지 니삭스 2켤레", price:4410, ok:true, hide:false, url:"https://link.coupang.com/a/jiCU7ZaBEa", img:"ootd23m_n_3_4.jpg"},
+        {name:"슈리오 여성용 통굽 키높이 가죽 스니커즈 5cm", price:50900, ok:true, hide:false, url:"https://link.coupang.com/a/jiyR9riAFM", img:"ootd23m_n_3_5.jpg"}
+      ]},
+      { name: "네이비 블레이저 베이지 치노 룩", imgs: ["ootd23m_l4_1.jpg"], items: [
+        {name:"YOUKEYI 여성 오버사이즈 봄 가을 캐주얼 더블 버튼 블레이저 정장재킷", price:20580, ok:true, hide:false, url:"https://link.coupang.com/a/jiyR9IcdOv", img:"ootd23m_n_4_1.jpg"},
+        {name:"티엔시아 여성 베이직 카라 긴팔 블라우스 셔츠", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/jiyR9N0u4W", img:"ootd23m_n_4_2.jpg"},
+        {name:"포플러앤씨 여성용 비토미나 와이드 밴딩 팬츠 P26FP070955", price:24100, ok:true, hide:false, url:"https://link.coupang.com/a/jiySbRsotU", img:"ootd23m_n_4_3.jpg"},
+        {name:"디아쿠아 티파 부드럽고 발편한 4.5cm 청키 키높이 로퍼", price:21900, ok:true, hide:false, url:"https://link.coupang.com/a/jiySb1xEu4", img:"ootd23m_n_4_4.jpg"},
+        {name:"울 니트 여성 베레모 빵모자 화가모자", price:10090, ok:true, hide:false, url:"https://link.coupang.com/a/jiyScdNjaK", img:"ootd23m_n_4_5.jpg"}
+      ]},
+      { name: "블랙 숏 패딩 핑크 니트 룩", imgs: ["ootd23m_l5_1.jpg"], items: [
+        {name:"숏패딩 여성 여학생 루즈핏", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/jiyScoisY8", img:"ootd23m_n_5_1.jpg"},
+        {name:"소프트터치 여성 라운드넥 긴팔 니트 데일리 비스코스 니트", price:16830, ok:true, hide:false, url:"https://link.coupang.com/a/jiySczTYv6", img:"ootd23m_n_5_2.jpg"},
+        {name:"여성 회색 울 혼방 반신형 가을 겨울 하이웨이스트 롱 스커트 버클리 스타일 플리츠 중기장", price:32390, ok:true, hide:false, url:"https://link.coupang.com/a/jiySeNQase", img:"ootd23m_n_5_3.jpg"},
+        {name:"지존보 여성 레이스업 통굽 숏부츠 가을겨울 데일리 캐주얼 워커화", price:23600, ok:true, hide:false, url:"https://link.coupang.com/a/jiySeX6Dds", img:"ootd23m_n_5_4.jpg"}
+      ]}
+    ]
   }
 ];
