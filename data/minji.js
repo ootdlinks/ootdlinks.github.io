@@ -1017,5 +1017,41 @@ const EPISODES = [
         {name:"지존보 여성 레이스업 통굽 숏부츠 가을겨울 데일리 캐주얼 워커화", price:23600, ok:true, hide:false, url:"https://link.coupang.com/a/jiySeX6Dds", img:"ootd23m_n_5_4.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD24",
+    label: "OOTD 24",
+    pov: "낙엽 보러 산책 나왔는데 내 코디가 더 가을일 때",
+    looks: [
+      { name: "화이트 케이블 니트 연청 와이드 데님 룩", imgs: ["ootd24m_l1_1.jpg"], items: [
+        {name:"ZOMVIA 여성 가을겨울 라운드넥 케이블 루즈핏 니트 베이스", price:17120, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFnwXJoy", img:"ootd24m_n_1_1.jpg"},
+        {name:"루엘릭 여성 허리밴딩 스판 슬림 청바지 와이드 데님 팬츠", price:30800, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFnHKuk0", img:"ootd24m_n_1_2.jpg"},
+        {name:"슈리오 여성용 통굽 키높이 가죽 스니커즈 5cm", price:50900, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFnS3xsG", img:"ootd24m_n_1_3.jpg"}
+      ]},
+      { name: "블랙 롱 울 코트 브라운 체크 미니 룩", imgs: ["ootd24m_l2_1.jpg"], items: [
+        {name:"타니즈 카넬 더블버튼 로브 울 롱코트", price:39510, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFn4JZSe", img:"ootd24m_n_2_1.jpg"},
+        {name:"다예코 여성 슬림핏 골지 긴팔 목폴라 니트 티 1+1", price:19800, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFofOlWK", img:"ootd24m_n_2_2.jpg"},
+        {name:"지존보 여성 A라인 체크무늬 플리츠 미니 스커트 봄가을 데일리 캐주얼 스쿨룩 유니폼 하의", price:23640, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFqmFqUu", img:"ootd24m_n_2_3.jpg"},
+        {name:"렌느 스퀘어 통굽 롱부츠(6cm)", price:31900, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFwPZkKO", img:"ootd24m_n_2_4.jpg"}
+      ]},
+      { name: "레드 니트 가디건 블랙 울 미니 룩", imgs: ["ootd24m_l3_1.jpg"], items: [
+        {name:"미사813 여성 부드러운 모달 라운드넥 니트 가디건 베이직 무지 긴팔 스웨터", price:19900, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFqHXlFk", img:"ootd24m_n_3_1.jpg"},
+        {name:"허블리 여성 베이직 면 스판 무지 라운드넥 긴팔 티셔츠 LT", price:10000, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFqTQskm", img:"ootd24m_n_3_2.jpg"},
+        {name:"가비진 여성용 도톰 A라인 모직 미니스커트 안감 속치마 데일리 겨울 치마", price:19600, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFq4DdgO", img:"ootd24m_n_3_3.jpg"},
+        {name:"시너싹스 여성용 클래식 무지 니삭스 2켤레", price:4410, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFtdSwE0", img:"ootd24m_n_3_4.jpg"},
+        {name:"라블 여성용 착화감 좋은 쿠션 클래식 로퍼", price:35900, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFto62tE", img:"ootd24m_n_3_5.jpg"}
+      ]},
+      { name: "아이보리 양털 후리스 커피 코듀로이 미니 룩", imgs: ["ootd24m_l4_1.jpg"], items: [
+        {name:"남녀공용 인조양털 집업 후리스 플리스 루즈핏 뽀글이 빅사이즈 ~2XL까지", price:29800, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFtAdrlQ", img:"ootd24m_n_4_1.jpg"},
+        {name:"페이퍼먼츠 모이르 코듀로이 옆 트임 미니스커트 15179", price:22780, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFtLWogK", img:"ootd24m_n_4_2.jpg"},
+        {name:"착한구두 피가로 첼시 부츠 BSLTR4c186", price:36900, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFtZqPQG", img:"ootd24m_n_4_3.jpg"}
+      ]},
+      { name: "블랙 라이더 자켓 베이지 플리츠 미니 룩", imgs: ["ootd24m_l5_1.jpg"], items: [
+        {name:"여성 라이더 가죽 자켓 슬림핏 바이커 숏재킷 pok94iXd", price:32650, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFwezbFc", img:"ootd24m_n_5_1.jpg"},
+        {name:"허블리 1+1 여성 기모 라운드 긴팔 티셔츠", price:14580, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFwkMjIW", img:"ootd24m_n_5_2.jpg"},
+        {name:"여성 모직 플리츠 소재의 가을 겨울 하이웨이스트 슬림핏 스커트 그레이 힙라인 미니스커트", price:31410, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFwwOUzA", img:"ootd24m_n_5_3.jpg"},
+        {name:"타니즈 루리 절개가죽 둥근코 미들힐 롱부츠 ( 4.5cm )", price:23900, ok:true, hide:false, url:"https://link.coupang.com/a/jjkFwKkdqK", img:"ootd24m_n_5_4.jpg"}
+      ]}
+    ]
   }
 ];
