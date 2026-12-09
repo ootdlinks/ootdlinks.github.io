@@ -1127,5 +1127,49 @@ const EPISODES = [
         {name:"렌느 스퀘어 통굽 롱부츠(6cm)", price:31900, ok:true, hide:false, url:"https://link.coupang.com/a/jkOXDo24v6", img:"ootd26m_n_5_4.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD27",
+    label: "OOTD 27",
+    pov: "바닷가 바람 때문에 겹겹이 입었는데 코디는 더 예쁠 때",
+    looks: [
+      { name: "아이보리 니트 베스트 그레이 플리츠 룩", imgs: ["ootd27m_l1_1.jpg"], items: [
+        {name:"아이캔심플 여성용 포근발랄 A라인 모직 플리츠 스커트", price:27900, ok:true, hide:false, url:"https://link.coupang.com/a/jlahYUlp80", img:"ootd27m_n_1_1.jpg"},
+        {name:"라블 여성용 착화감 좋은 쿠션 클래식 로퍼", price:35900, ok:true, hide:false, url:"https://link.coupang.com/a/jlah11cVum", img:"ootd27m_n_1_2.jpg"},
+        {name:"티엔시아 여성 베이직 카라 긴팔 블라우스 셔츠", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/jlah48FuaO", img:"ootd27m_n_1_3.jpg"},
+        {name:"더트렌드데일리 국산 노디자인 니삭스 무릅양말  5개 세트", price:2290, ok:true, hide:false, url:"https://link.coupang.com/a/jlah8BvxU4", img:"ootd27m_n_1_4.jpg"},
+        {name:"소니오 여성용 클래식 꽈배기 니트 조끼", price:17800, ok:true, hide:false, url:"https://link.coupang.com/a/jlaibNFQqG", img:"ootd27m_n_1_5.jpg"}
+      ]},
+      { name: "레드 가디건 블랙 레더 미니 룩", imgs: ["ootd27m_l2_1.jpg"], items: [
+        {name:"코코린느 클래식 스티치 베레모 모자", price:11400, ok:true, hide:false, url:"https://link.coupang.com/a/jlaie1QlIy", img:"ootd27m_n_2_1.jpg"},
+        {name:"비비에모 마넬스 셔링 사선 가죽 미니 스커트 13340", price:22900, ok:true, hide:false, url:"https://link.coupang.com/a/jlaihVbxkW", img:"ootd27m_n_2_2.jpg"},
+        {name:"렌느 스퀘어 통굽 롱부츠(6cm)", price:31900, ok:true, hide:false, url:"https://link.coupang.com/a/jlaik5see4", img:"ootd27m_n_2_3.jpg"},
+        {name:"미사813 여성 부드러운 모달 라운드넥 니트 가디건 베이직 무지 긴팔 스웨터", price:19900, ok:true, hide:false, url:"https://link.coupang.com/a/jlaiozsYea", img:"ootd27m_n_2_4.jpg"},
+        {name:"벨에라 빅사이즈 여성 소프트 하이넥 터틀넥 목폴라 스웨터 긴팔 니트", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/jlairQ6NSm", img:"ootd27m_n_2_5.jpg"}
+      ]},
+      { name: "오프숄더 니트 레드 타탄 미니 룩", imgs: ["ootd27m_l3_1.jpg"], items: [
+        {name:"시너싹스 여성용 클래식 무지 니삭스 2켤레", price:4410, ok:true, hide:false, url:"https://link.coupang.com/a/jlaivA0484", img:"ootd27m_n_3_1.jpg"},
+        {name:"시크블랙 여성용 수사그 쫀쫀 슬림 레이스 캡내장 끈나시 cpns1282k64", price:19900, ok:true, hide:false, url:"https://link.coupang.com/a/jlaizJqrUi", img:"ootd27m_n_3_2.jpg"},
+        {name:"빅고웰 플랫슈즈 메리제인플랫슈즈 여성플랫슈즈 여성단화", price:26900, ok:true, hide:false, url:"https://link.coupang.com/a/jlaiCoUAJU", img:"ootd27m_n_3_3.jpg"},
+        {name:"릴리제인 여성용 스퀘어넥 오프숄더 골지 니트", price:14700, ok:true, hide:false, url:"https://link.coupang.com/a/jlaiE75wgm", img:"ootd27m_n_3_4.jpg"},
+        {name:"레드 타탄 체크 플리츠 미니 스커트", price:56630, ok:true, hide:false, url:"https://link.coupang.com/a/jlaiIpwkdF", img:"ootd27m_n_3_5.jpg"}
+      ]},
+      { name: "카멜 토글 숏코트 핑크 니트 룩", imgs: ["ootd27m_l4_1.jpg"], items: [
+        {name:"올리 레이나 스퀘어 롱 부츠 6.5cm", price:59000, ok:true, hide:false, url:"https://link.coupang.com/a/jlaiLp24oC", img:"ootd27m_n_4_1.jpg"},
+        {name:"AOKADA 여성 토글버튼 울 숏코트 빅카라 롤업 커프스 루즈핏 히든 여밈 클래식 더플 재킷", price:39310, ok:true, hide:false, url:"https://link.coupang.com/a/jlaiORUTmK", img:"ootd27m_n_4_2.jpg"},
+        {name:"온더프 니트 골지 발토시 레그워머", price:6900, ok:true, hide:false, url:"https://link.coupang.com/a/jlaiSItn0S", img:"ootd27m_n_4_3.jpg"},
+        {name:"소프트터치 여성 라운드넥 긴팔 니트 데일리 비스코스 니트", price:16830, ok:true, hide:false, url:"https://link.coupang.com/a/jlaiWXBxAG", img:"ootd27m_n_4_4.jpg"},
+        {name:"티엔시아 여성 베이직 카라 긴팔 블라우스 셔츠", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/jlai0aFV4S", img:"ootd27m_n_4_5.jpg"},
+        {name:"루에브 하이웨이스트 플리츠 미니 스커트", price:23000, ok:true, hide:false, url:"https://link.coupang.com/a/jlai3I8FP2", img:"ootd27m_n_4_6.jpg"}
+      ]},
+      { name: "블랙 라이더 니트 베스트 데님 미니 룩", imgs: ["ootd27m_l5_1.jpg"], items: [
+        {name:"[추천]브러쉬 워싱 컷 A라인 데님 미니 스커트", price:15700, ok:true, hide:false, url:"https://link.coupang.com/a/jlajb95nJQ", img:"ootd27m_n_5_1.jpg"},
+        {name:"Jerac 봄가을 여성 버튼 니트 베스트 브이넥 니트 조끼 레이어드 데일리룩 오피스룩", price:14340, ok:true, hide:false, url:"https://link.coupang.com/a/jlajfD2O8y", img:"ootd27m_n_5_2.jpg"},
+        {name:"온더프 니트 골지 발토시 레그워머", price:6900, ok:true, hide:false, url:"https://link.coupang.com/a/jlajjcSKkK", img:"ootd27m_n_5_3.jpg"},
+        {name:"여성 라이더 가죽 자켓 슬림핏 바이커 숏재킷 pok94iXd", price:32650, ok:true, hide:false, url:"https://link.coupang.com/a/jlajn2Ss6m", img:"ootd27m_n_5_4.jpg"},
+        {name:"허블리 여성 베이직 면 스판 무지 라운드넥 긴팔 티셔츠 LT", price:10000, ok:true, hide:false, url:"https://link.coupang.com/a/jlajrE7zRk", img:"ootd27m_n_5_5.jpg"},
+        {name:"지존보 여성 레이스업 통굽 숏부츠 가을겨울 데일리 캐주얼 워커화", price:23600, ok:true, hide:false, url:"https://link.coupang.com/a/jlajuZcmia", img:"ootd27m_n_5_6.jpg"}
+      ]}
+    ]
   }
 ];
