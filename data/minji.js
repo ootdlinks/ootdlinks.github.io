@@ -1213,5 +1213,49 @@ const EPISODES = [
         {name:"렌느 스퀘어 통굽 롱부츠(6cm)", price:31900, ok:true, hide:false, url:"https://link.coupang.com/a/jlaymtp2ia", img:"ootd29m_n_5_4.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD28",
+    label: "OOTD 28",
+    pov: "철길 산책 나왔는데 겹쳐 입은 옷이 한 겹 두 겹 세 겹일 때",
+    looks: [
+      { name: "터틀넥 스트라이프 셔츠 니트 베스트 플리츠 룩", imgs: ["ootd28m_l1_1.jpg"], items: [
+        {name:"제르논 반목폴라 골지 니트 긴팔", price:22900, ok:true, hide:false, url:"https://link.coupang.com/a/jlcz348tOe", img:"ootd28m_n_1_1.jpg"},
+        {name:"피어니스트 여성용 카라넥 스트라이프 오버핏 셔츠", price:11150, ok:true, hide:false, url:"https://link.coupang.com/a/jlcz7ocJKm", img:"ootd28m_n_1_2.jpg"},
+        {name:"여성 니트 베스트 [1016]", price:8810, ok:true, hide:false, url:"https://link.coupang.com/a/jlcAaBozCu", img:"ootd28m_n_1_3.jpg"},
+        {name:"티류으스 여성 가을 겨울 플리츠 스커트 하이웨이스트 슬림핏 A라인 미니", price:11470, ok:true, hide:false, url:"https://link.coupang.com/a/jlcAdrTLWe", img:"ootd28m_n_1_4.jpg"},
+        {name:"구냥씩 여성용 무지 반장목 니삭스", price:5000, ok:true, hide:false, url:"https://link.coupang.com/a/jlcAgSvkmy", img:"ootd28m_n_1_5.jpg"},
+        {name:"지고다그 여성 겨울 로퍼 도톰한 털 안감 라운드토 리본 장식 단화", price:36000, ok:true, hide:false, url:"https://link.coupang.com/a/jlcAjMStY4", img:"ootd28m_n_1_6.jpg"}
+      ]},
+      { name: "블랙 이너 오프숄더 니트 레더 미니 룩", imgs: ["ootd28m_l2_1.jpg"], items: [
+        {name:"에버라스트 여성 목폴라 터틀넥 폴라티", price:17800, ok:true, hide:false, url:"https://link.coupang.com/a/jlcAmMlZi8", img:"ootd28m_n_2_1.jpg"},
+        {name:"릴리제인 여성용 스퀘어넥 오프숄더 골지 니트", price:14700, ok:true, hide:false, url:"https://link.coupang.com/a/jlcAqeWJDU", img:"ootd28m_n_2_2.jpg"},
+        {name:"블랙 밀착 PU 가죽 하프스커트 여성 하이웨이스트 슬림핏 미니 스커트", price:42000, ok:true, hide:false, url:"https://link.coupang.com/a/jlcAtB86vs", img:"ootd28m_n_2_3.jpg"},
+        {name:"노베루아 여성 레그워머 니트 방한 롱 다리토시", price:5500, ok:true, hide:false, url:"https://link.coupang.com/a/jlcAwcTEqW", img:"ootd28m_n_2_4.jpg"},
+        {name:"착한구두 노엘 미들힐 앵클 삭스부츠 BSLTS4a999c1", price:43900, ok:true, hide:false, url:"https://link.coupang.com/a/jlcAznymZg", img:"ootd28m_n_2_5.jpg"}
+      ]},
+      { name: "터틀넥 케이블 가디건 헤링본 코트 룩", imgs: ["ootd28m_l3_1.jpg"], items: [
+        {name:"에버라스트 여성 목폴라 터틀넥 폴라티", price:17800, ok:true, hide:false, url:"https://link.coupang.com/a/jlcABPpLzM", img:"ootd28m_n_3_1.jpg"},
+        {name:"조안스 여성 라운드넥 케이블 니트 가디건 뿔단추", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/jlcAFhrjEq", img:"ootd28m_n_3_2.jpg"},
+        {name:"삼제태전 여성 헤링본 모직코트 겨울 더블버튼 숏코트 키작녀 하프 코트", price:32880, ok:true, hide:false, url:"https://link.coupang.com/a/jlcAHw5XEa", img:"ootd28m_n_3_3.jpg"},
+        {name:"티류으스 여성 가을 겨울 블랙 플리츠 스커트 하이웨이스트 슬림핏 A라인 미니", price:11470, ok:true, hide:false, url:"https://link.coupang.com/a/jlcALDXsJw", img:"ootd28m_n_3_4.jpg"},
+        {name:"어바웃슈 여성용 스웨이드 니하이 부츠 워커스타일 롱부츠 TSP1321", price:24900, ok:true, hide:false, url:"https://link.coupang.com/a/jlcAOJVSX6", img:"ootd28m_n_3_5.jpg"}
+      ]},
+      { name: "프릴 블라우스 니트 베스트 체크 미니 룩", imgs: ["ootd28m_l4_1.jpg"], items: [
+        {name:"(도도한걸)카라프릴블라우스 여성 레이스 블라우스 긴팔", price:15900, ok:true, hide:false, url:"https://link.coupang.com/a/jlcASctkIu", img:"ootd28m_n_4_1.jpg"},
+        {name:"마이보조개 포근한 여성 브이넥 니트 조끼", price:13320, ok:true, hide:false, url:"https://link.coupang.com/a/jlcAUTUnJY", img:"ootd28m_n_4_2.jpg"},
+        {name:"닷이프 여성용 루아 체크 미니 스커트 P25FW1-A2274", price:27240, ok:true, hide:false, url:"https://link.coupang.com/a/jlcAXXGAnc", img:"ootd28m_n_4_3.jpg"},
+        {name:"무이무이 남녀공용 부드러운 양모 목도리", price:29600, ok:true, hide:false, url:"https://link.coupang.com/a/jlcA1jUhO0", img:"ootd28m_n_4_4.jpg"},
+        {name:"핵폭신 레그워머 여성 발토시 다리 니트 골지 종아리", price:9800, ok:true, hide:false, url:"https://link.coupang.com/a/jlcA3AE2Cq", img:"ootd28m_n_4_5.jpg"},
+        {name:"슈즈앤 여성용 둥근코 메리제인 플랫슈즈 sn298", price:20330, ok:true, hide:false, url:"https://link.coupang.com/a/jlcA6g2gyO", img:"ootd28m_n_4_6.jpg"}
+      ]},
+      { name: "터틀넥 니트 원피스 퍼 후리스 룩", imgs: ["ootd28m_l5_1.jpg"], items: [
+        {name:"에버라스트 여성 목폴라 터틀넥 폴라티", price:17800, ok:true, hide:false, url:"https://link.coupang.com/a/jlcA9iZ1fU", img:"ootd28m_n_5_1.jpg"},
+        {name:"포플러앤씨 여성용 니벨라노 니트 미니 원피스 P26FOPS072005", price:28900, ok:true, hide:false, url:"https://link.coupang.com/a/jlcBcMFRwy", img:"ootd28m_n_5_2.jpg"},
+        {name:"피어니스트 크롭 뽀글이 후리스 점퍼", price:10000, ok:true, hide:false, url:"https://link.coupang.com/a/jlcBgLCSGG", img:"ootd28m_n_5_3.jpg"},
+        {name:"라핑 울 꼭지 베레모 무지 겨울 여성 빵모자", price:9900, ok:true, hide:false, url:"https://link.coupang.com/a/jlcBjKHluK", img:"ootd28m_n_5_4.jpg"},
+        {name:"착한구두 샤르망 니하이 삭스 롱부츠 BLSDS4b96140", price:56900, ok:true, hide:false, url:"https://link.coupang.com/a/jlcBmVpmDs", img:"ootd28m_n_5_5.jpg"}
+      ]}
+    ]
   }
 ];
