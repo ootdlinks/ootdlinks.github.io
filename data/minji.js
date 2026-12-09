@@ -1171,5 +1171,47 @@ const EPISODES = [
         {name:"지존보 여성 레이스업 통굽 숏부츠 가을겨울 데일리 캐주얼 워커화", price:23600, ok:true, hide:false, url:"https://link.coupang.com/a/jlajuZcmia", img:"ootd27m_n_5_6.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD29",
+    label: "OOTD 29",
+    pov: "미술관 갔는데 작품보다 내 겹쳐 입기가 눈에 띌 때",
+    looks: [
+      { name: "아이보리 니트 조끼 화이트 셔츠 그레이 플리츠 룩", imgs: ["ootd29m_l1_1.jpg"], items: [
+        {name:"소니오 여성용 클래식 꽈배기 니트 조끼", price:17800, ok:true, hide:false, url:"https://link.coupang.com/a/jlaxjUushM", img:"ootd29m_n_1_1.jpg"},
+        {name:"티엔시아 여성 베이직 카라 긴팔 블라우스 셔츠", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/jlaxmRRkjs", img:"ootd29m_n_1_2.jpg"},
+        {name:"아이캔심플 여성용 포근발랄 A라인 모직 플리츠 스커트", price:27900, ok:true, hide:false, url:"https://link.coupang.com/a/jlaxo3ig4O", img:"ootd29m_n_1_3.jpg"},
+        {name:"시너싹스 여성용 클래식 무지 니삭스 2켤레", price:4410, ok:true, hide:false, url:"https://link.coupang.com/a/jlaxrllz8C", img:"ootd29m_n_1_4.jpg"},
+        {name:"빅고웰 플랫슈즈 메리제인플랫슈즈 여성플랫슈즈 여성단화", price:26900, ok:true, hide:false, url:"https://link.coupang.com/a/jlaxtNMaZg", img:"ootd29m_n_1_5.jpg"}
+      ]},
+      { name: "카멜 짧은 코트 커피 체크 미니 룩", imgs: ["ootd29m_l2_1.jpg"], items: [
+        {name:"더시럽 여성용 프 트렌치 정장 모직 데일리 보온 코트 B", price:17550, ok:true, hide:false, url:"https://link.coupang.com/a/jlaxwibXKm", img:"ootd29m_n_2_1.jpg"},
+        {name:"피스위딘 따갑지 않고 부드러운 여성 골지 목폴라 터틀넥", price:22900, ok:true, hide:false, url:"https://link.coupang.com/a/jlaxBp17Zs", img:"ootd29m_n_2_2.jpg"},
+        {name:"지존보 여성 A라인 체크무늬 플리츠 미니 스커트 봄가을 데일리 캐주얼 스쿨룩 유니폼 하의", price:23640, ok:true, hide:false, url:"https://link.coupang.com/a/jlaxGjZdIa", img:"ootd29m_n_2_3.jpg"},
+        {name:"메이프린 포근한 니트 목도리 머플러", price:6900, ok:true, hide:false, url:"https://link.coupang.com/a/jlaxINekeq", img:"ootd29m_n_2_4.jpg"},
+        {name:"렌느 스퀘어 통굽 롱부츠(6cm)", price:31900, ok:true, hide:false, url:"https://link.coupang.com/a/jlaxLnpFTM", img:"ootd29m_n_2_5.jpg"}
+      ]},
+      { name: "블랙 레더 라이더 그레이 니트 블랙 미니 룩", imgs: ["ootd29m_l3_1.jpg"], items: [
+        {name:"여성 라이더 가죽 자켓 슬림핏 바이커 숏재킷 pok94iXd", price:32650, ok:true, hide:false, url:"https://link.coupang.com/a/jlaxNJvvz2", img:"ootd29m_n_3_1.jpg"},
+        {name:"EKEDO 여성 후드 반집업 크롭핏 긴팔 골지시보리 베이직 풀오버 니트", price:19160, ok:true, hide:false, url:"https://link.coupang.com/a/jlaxQg5auq", img:"ootd29m_n_3_2.jpg"},
+        {name:"이푼아이 H라인 스판 기본 미니 스커트", price:23900, ok:true, hide:false, url:"https://link.coupang.com/a/jlaxSWhIbY", img:"ootd29m_n_3_3.jpg"},
+        {name:"베이스알파에센셜 여성용 엑스트라히트 기모 보온 타이즈", price:7370, ok:true, hide:false, url:"https://link.coupang.com/a/jlaxVyZajk", img:"ootd29m_n_3_4.jpg"},
+        {name:"착한구두 피가로 첼시 부츠 BSLTR4c186", price:36900, ok:true, hide:false, url:"https://link.coupang.com/a/jlaxXNY1JY", img:"ootd29m_n_3_5.jpg"}
+      ]},
+      { name: "버건디 꽈배기 가디건 네이비 플리츠 룩", imgs: ["ootd29m_l4_1.jpg"], items: [
+        {name:"해피유통 여성 꽈배기 니트 가디건 숏 크롭 라운드넥 도톰 긴팔 가을 겨울 아우터", price:22500, ok:true, hide:false, url:"https://link.coupang.com/a/jlaxZ5WKuO", img:"ootd29m_n_4_1.jpg"},
+        {name:"데일로엔 여성 긴팔 셔츠 레이스 프릴 넥 봄 가을 데일리 블라우스", price:14990, ok:true, hide:false, url:"https://link.coupang.com/a/jlax2lBouy", img:"ootd29m_n_4_2.jpg"},
+        {name:"울 니트 여성 베레모 빵모자 화가모자", price:10090, ok:true, hide:false, url:"https://link.coupang.com/a/jlax4R8fbE", img:"ootd29m_n_4_3.jpg"},
+        {name:"큐니걸스 여성용 메리미2 플리츠 미니 스커트", price:13380, ok:true, hide:false, url:"https://link.coupang.com/a/jlax68NpF6", img:"ootd29m_n_4_4.jpg"},
+        {name:"시너싹스 여성용 클래식 무지 니삭스 2켤레", price:4410, ok:true, hide:false, url:"https://link.coupang.com/a/jlax9pVlUy", img:"ootd29m_n_4_5.jpg"},
+        {name:"디아쿠아 티파 부드럽고 발편한 4.5cm 청키 키높이 로퍼", price:21900, ok:true, hide:false, url:"https://link.coupang.com/a/jlaybNfap2", img:"ootd29m_n_4_6.jpg"}
+      ]},
+      { name: "아이보리 양털 라이더 블랙 플레어 원피스 룩", imgs: ["ootd29m_l5_1.jpg"], items: [
+        {name:"Timepure 여성 오버핏 캐주얼 양털 라이더 자켓 겨울 가죽 플리스 일체형 재킷 패션 양털 후드집업", price:28880, ok:true, hide:false, url:"https://link.coupang.com/a/jlayeqpdCK", img:"ootd29m_n_5_1.jpg"},
+        {name:"ELLE PARIS 여성용 데일리 긴팔 터틀넥 골지 티셔츠", price:7490, ok:true, hide:false, url:"https://link.coupang.com/a/jlayhhuC4q", img:"ootd29m_n_5_2.jpg"},
+        {name:"cammello 브이넥 슬림핏 골지 플레어 미니원피스 긴팔 A라인", price:19800, ok:true, hide:false, url:"https://link.coupang.com/a/jlayjHYjJc", img:"ootd29m_n_5_3.jpg"},
+        {name:"렌느 스퀘어 통굽 롱부츠(6cm)", price:31900, ok:true, hide:false, url:"https://link.coupang.com/a/jlaymtp2ia", img:"ootd29m_n_5_4.jpg"}
+      ]}
+    ]
   }
 ];
