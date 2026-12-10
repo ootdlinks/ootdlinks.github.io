@@ -1299,5 +1299,47 @@ const EPISODES = [
         {name:"POMTOR 여성 구두 통굽 로퍼 메리제인슈즈 여성하이힐", price:32580, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pZ89OBE", img:"ootd30m_n_5_6.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD31",
+    label: "OOTD 31",
+    pov: "기차 출발 10분 전인데 코디가 안 끝난 나",
+    looks: [
+      { name: "화이트 레이어드 이너 크림 오프숄더 니트 연청 데님 미니 룩", imgs: ["ootd31m_l1_1.jpg"], items: [
+        {name:"자칠 레이스 얇은 이너티 고급 레이스 미들터틀넥 긴팔 이너 2P", price:31000, ok:true, hide:false, url:"https://link.coupang.com/a/jnAkSLA3pc", img:"ootd31m_n_1_1.jpg"},
+        {name:"티티웍스 여성 홀터넥 오프숄더 골지 슬림 크롭 니트", price:29900, ok:true, hide:false, url:"https://link.coupang.com/a/jnAkSVYP5U", img:"ootd31m_n_1_2.jpg"},
+        {name:"제너럴아이디어 여성용 로우라이즈 컷팅 데님 미니스커트 WBE3L13504", price:42240, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrzsMf9w", img:"ootd31m_n_1_3.jpg"},
+        {name:"코지라벨 여성용 다리가 얇아보이는 베이직 오버니삭스", price:8000, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrzwy87g", img:"ootd31m_n_1_4.jpg"},
+        {name:"와폰 여성용 클래식 페니 라운드 통굽 로퍼 ZTC251", price:15500, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrEN4oxg", img:"ootd31m_n_1_5.jpg"}
+      ]},
+      { name: "블랙 하프넥 화이트 트위드 크롭 자켓 블랙 플리츠 미니 룩", imgs: ["ootd31m_l2_1.jpg"], items: [
+        {name:"여성 겨울 가을 캐시미어 라이크 하프넥 라운드 긴팔티", price:23500, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrBznZzE", img:"ootd31m_n_2_1.jpg"},
+        {name:"cammello 여성 파스텔 트위드 자켓 봄가을 부클 텍스쳐 자켓", price:32900, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrBKO4js", img:"ootd31m_n_2_2.jpg"},
+        {name:"BiYiou 가을 여성 골지 플리츠 니트 스커트 미니 A라인 캐주얼 데일리룩 캠퍼스룩", price:21500, ok:true, hide:false, url:"https://link.coupang.com/a/jnAkSQGyTA", img:"ootd31m_n_2_3.jpg"},
+        {name:"슈디 여성용 미들힐 소가죽 앵클부츠", price:59800, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrCckS4W", img:"ootd31m_n_2_4.jpg"}
+      ]},
+      { name: "레이스 이너 카멜 꽈배기 니트 베스트 브라운 체크 플리츠 룩", imgs: ["ootd31m_l3_1.jpg"], items: [
+        {name:"라라티나 여성용 재스터 브이넥 레이스 골지 이너 브라패드포함 끈나시", price:12330, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrCnAJ0C", img:"ootd31m_n_3_1.jpg"},
+        {name:"소니오 여성용 클래식 꽈배기 니트 조끼", price:43200, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrEbKxYy", img:"ootd31m_n_3_2.jpg"},
+        {name:"여성용 하이웨이스트 체크 플리츠 스커트 가을 겨울 시즌 심플 슬림핏 A라인 미니스커트", price:23600, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrEoBCmG", img:"ootd31m_n_3_3.jpg"},
+        {name:"시너싹스 여성용 클래식 링글 니삭스 2켤레", price:9800, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrHgQrcq", img:"ootd31m_n_3_4.jpg"},
+        {name:"와폰 여성용 클래식 페니 라운드 통굽 로퍼 ZTC251", price:15500, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrEN4oxg", img:"ootd31m_n_3_5.jpg"}
+      ]},
+      { name: "화이트 칼라 셔츠 레드 꽈배기 크롭 가디건 레더 미니 룩", imgs: ["ootd31m_l4_1.jpg"], items: [
+        {name:"루나걸 심플 베이직 셔츠", price:39500, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrETZIGa", img:"ootd31m_n_4_1.jpg"},
+        {name:"플랜와이 여성 크롭 꽈배기 라운드 니트 가디건 PFS1", price:20900, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrGRcrdI", img:"ootd31m_n_4_2.jpg"},
+        {name:"어썸풀 여성용 알파테온 플리츠 레더 스커트 A26SPSK123002", price:43400, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrG0nHEG", img:"ootd31m_n_4_3.jpg"},
+        {name:"시너싹스 여성용 클래식 링글 니삭스 2켤레", price:9800, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrHgQrcq", img:"ootd31m_n_4_4.jpg"},
+        {name:"디아망 보테 다리 길어보이는 키높이 메리제인 통굽 플랫폼 힐", price:49900, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrHlTmQ8", img:"ootd31m_n_4_5.jpg"}
+      ]},
+      { name: "하이넥 연그레이 니트 블랙 퍼 점퍼 네이비 플리츠 룩", imgs: ["ootd31m_l5_1.jpg"], items: [
+        {name:"[1+1 2장]스타일아유 봄 가을 겨울 여성 고급 비스코사 레이온 원단 하이넥 이너티 슬림 긴팔 티셔츠 자체 제작 [TS2045]", price:16900, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrHysP7c", img:"ootd31m_n_5_1.jpg"},
+        {name:"로하담 여성 포근한 데일리 겨울 라운드넥 니트 가디건", price:30000, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrJycFYy", img:"ootd31m_n_5_2.jpg"},
+        {name:"휠렉스 여성 페이크퍼 자켓 와이드 카라 벨트 숏코트 겨울 인조밍크 아우터 DJ104", price:43000, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrJIBJv2", img:"ootd31m_n_5_3.jpg"},
+        {name:"티류으스 여성 가을겨울 울혼방 하이웨이스트 플리츠 스커트 신축성 허리라인 슬림핏 보온 두께 Lyw", price:36200, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrJUhxq8", img:"ootd31m_n_5_4.jpg"},
+        {name:"온더프 니트 골지 발토시 레그워머", price:39900, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrJ2SCSi", img:"ootd31m_n_5_5.jpg"},
+        {name:"여성 사계절 베이직 로우탑 통굽 키높이 통기성 미끄럼방지 데일리 캐주얼 스니커즈", price:53000, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrJ8xkCO", img:"ootd31m_n_5_6.jpg"}
+      ]}
+    ]
   }
 ];
