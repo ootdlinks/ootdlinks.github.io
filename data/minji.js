@@ -1257,5 +1257,47 @@ const EPISODES = [
         {name:"착한구두 샤르망 니하이 삭스 롱부츠 BLSDS4b96140", price:56900, ok:true, hide:false, url:"https://link.coupang.com/a/jlcBmVpmDs", img:"ootd28m_n_5_5.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD30",
+    label: "OOTD 30",
+    pov: "패딩 입으라는데 코디가 먼저인 나",
+    looks: [
+      { name: "블랙 니트 그레이 베스트 레드 체크 미니 룩", imgs: ["ootd30m_l1_1.jpg"], items: [
+        {name:"Y.EDEN 구름 포근 반목 니트", price:21900, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pNjmqQe", img:"ootd30m_n_1_1.jpg"},
+        {name:"애니파니 데일리 베이직 브이넥 니트 조끼 베스트", price:16900, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pNthTuC", img:"ootd30m_n_1_2.jpg"},
+        {name:"포플러앤씨 비스포 체크 스커트", price:26800, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pNEwuDA", img:"ootd30m_n_1_3.jpg"},
+        {name:"위더스 여성용 심플무드핏 니삭스 3켤레 세트 S13", price:5990, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pNOzOfs", img:"ootd30m_n_1_4.jpg"},
+        {name:"디아망 비주 리본 에나멜 태슬 3cm 로퍼", price:18900, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pOhfNhQ", img:"ootd30m_n_1_5.jpg"}
+      ]},
+      { name: "레이스 블라우스 크림 크롭 가디건 레더 미니 룩", imgs: ["ootd30m_l2_1.jpg"], items: [
+        {name:"나바바 NB395 샤비 하프하이넥 레이스 블라우스", price:25400, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pQs6hs4", img:"ootd30m_n_2_1.jpg"},
+        {name:"네모엔룩 캔디퍼프숄더 여성용 도톰 긴팔 라운드넥 골드버튼 세미 크롭 니트 가디건", price:18900, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pQE8N3t", img:"ootd30m_n_2_2.jpg"},
+        {name:"어썸풀 여성용 알파테온 플리츠 레더 스커트 A26SPSK123002", price:28900, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pQWskZo", img:"ootd30m_n_2_3.jpg"},
+        {name:"온더프 니트 골지 발토시 레그워머", price:6900, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pQ8PjAy", img:"ootd30m_n_2_4.jpg"},
+        {name:"착한구두 여성용 치버 퍼안감 메리제인 플랫 슈즈 WTACR4g154", price:24900, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pRqOU0q", img:"ootd30m_n_2_5.jpg"}
+      ]},
+      { name: "하이넥 케이블 니트 코듀로이 재킷 브라운 미니 룩", imgs: ["ootd30m_l3_1.jpg"], items: [
+        {name:"Toruva 여성 골지 니트 티셔츠 하이넥 손가락 구멍 긴팔 슬림핏 가을 겨울 이너", price:14450, ok:true, hide:false, url:"https://link.coupang.com/a/jm4QDjO8l2", img:"ootd30m_n_3_1.jpg"},
+        {name:"Yellow Peach 여성 꽈배기 니트 케이블 라운드넥 가을 겨울 긴팔 스웨터", price:16830, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pTKkALs", img:"ootd30m_n_3_2.jpg"},
+        {name:"페이준 여성 빈티지 코듀로이 숏 재킷 도트 프린트 두꺼운 루즈핏 아우터 313LN1252", price:20840, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pTQ9rIO", img:"ootd30m_n_3_3.jpg"},
+        {name:"cammello 여성 코듀로이 플리츠 미니스커트 가을 겨울 골덴 치마", price:18900, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pT7j6iG", img:"ootd30m_n_3_4.jpg"},
+        {name:"어바웃슈 여성용 스웨이드 니하이 부츠 워커스타일 롱부츠 TSP1321", price:24900, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pUbY2rk", img:"ootd30m_n_3_5.jpg"}
+      ]},
+      { name: "칼라 셔츠 버건디 니트 원피스 머플러 룩", imgs: ["ootd30m_l4_1.jpg"], items: [
+        {name:"조이메리 여성 링클프리 구김없는 긴팔 셔츠 14컬러 프라하 블라우스", price:19800, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pWe2suq", img:"ootd30m_n_4_1.jpg"},
+        {name:"포플러앤씨 여성용 케르티나 하프넥 니트 원피스 P26WOPS101627", price:47900, ok:true, hide:false, url:"https://link.coupang.com/a/jm4QDpEQ7U", img:"ootd30m_n_4_2.jpg"},
+        {name:"[엠플레이그라운드] 캐시라이크 베이직 머플러 남여공용 소프트 겨울 목도리", price:9900, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pWArfs4", img:"ootd30m_n_4_3.jpg"},
+        {name:"착한구두 보던 미들힐 통굽 앵클부츠 레더", price:36720, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pWMwD0e", img:"ootd30m_n_4_4.jpg"}
+      ]},
+      { name: "핑크 니트 퍼 재킷 화이트 플리츠 룩", imgs: ["ootd30m_l5_1.jpg"], items: [
+        {name:"와스프세라트 1+1 여성 가을겨울 기모 레이스 자카드 반폴라 긴팔 슬림핏 이너웨어 플라워 패턴 부드러운 보온 안감 니트 레이어드 출근룩 VJ0715", price:24900, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pWYy9wy", img:"ootd30m_n_5_1.jpg"},
+        {name:"소프트터치 여성 라운드넥 긴팔 니트 데일리 비스코스 니트", price:16830, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pZmkOey", img:"ootd30m_n_5_2.jpg"},
+        {name:"라뷰드 페이크 퍼 부클 카라 숏자켓", price:24500, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pZt0sz6", img:"ootd30m_n_5_3.jpg"},
+        {name:"페이퍼먼츠 류벤 플리츠 A라인 미니 스커트 롱 11292", price:20770, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pZM06sC", img:"ootd30m_n_5_4.jpg"},
+        {name:"코지라벨 여성용 스커트에 잘어울리는 베이직 니삭스", price:3400, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pZQZX7k", img:"ootd30m_n_5_5.jpg"},
+        {name:"POMTOR 여성 구두 통굽 로퍼 메리제인슈즈 여성하이힐", price:32580, ok:true, hide:false, url:"https://link.coupang.com/a/jm3pZ89OBE", img:"ootd30m_n_5_6.jpg"}
+      ]}
+    ]
   }
 ];
