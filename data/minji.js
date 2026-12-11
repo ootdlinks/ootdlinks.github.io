@@ -1341,5 +1341,46 @@ const EPISODES = [
         {name:"여성 사계절 베이직 로우탑 통굽 키높이 통기성 미끄럼방지 데일리 캐주얼 스니커즈", price:53000, ok:true, hide:false, url:"https://link.coupang.com/a/jnyrJ8xkCO", img:"ootd31m_n_5_6.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD32",
+    label: "OOTD 32",
+    pov: "돌다리 건너다 코디 다섯 번 바꾼 나",
+    looks: [
+      { name: "화이트 빅카라 블라우스 핑크 크롭 가디건 크림 플리츠 미니 룩", imgs: ["ootd32m_l1_1.jpg"], items: [
+        {name:"더플로우 패션 세련된 심플 빅카라 블라우스", price:7500, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RpNT0bk", img:"ootd32m_n_1_1.jpg"},
+        {name:"쉐르비 지퍼 숏 크롭 라운드넥 가을 겨울 간절기 긴팔 니트 가디건", price:27000, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RpSvqWO", img:"ootd32m_n_1_2.jpg"},
+        {name:"여성용 캐치 플리츠 주름 테니스 스커트 CH-2319917", price:6970, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RvgCzTx", img:"ootd32m_n_1_3.jpg"},
+        {name:"더시럽 여성용 메쉬 얇은 레이스 발목 양말 3켤레", price:7500, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RqdNlHE", img:"ootd32m_n_1_4.jpg"},
+        {name:"디아쿠아 유나 심플 스퀘어 3cm 키높이 메리제인 펌프스", price:21900, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RqnbnQy", img:"ootd32m_n_1_5.jpg"}
+      ]},
+      { name: "화이트 티 연청 크롭 데님 재킷 블랙 A라인 미니 룩", imgs: ["ootd32m_l2_1.jpg"], items: [
+        {name:"허블리 여성 베이직 면 스판 무지 라운드넥 긴팔 티셔츠 LT", price:9800, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RsgYUPl", img:"ootd32m_n_2_1.jpg"},
+        {name:"피어니스트 여성용 플로럴 크롭 라이트데님 자켓 R", price:29510, ok:true, hide:false, url:"https://link.coupang.com/a/jn6Rssu52i", img:"ootd32m_n_2_2.jpg"},
+        {name:"이푼아이 플레어 스판 A라인 미니 스커트 13COLOR", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RsCbH2W", img:"ootd32m_n_2_3.jpg"},
+        {name:"[프리스킨] 유발 기모 레깅스 FST3702", price:4900, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RxOka5I", img:"ootd32m_n_2_4.jpg"},
+        {name:"디와이 발편한 여성 키높이 스판 통굽 앵클부츠 9cm", price:42800, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RsThuxg", img:"ootd32m_n_2_5.jpg"}
+      ]},
+      { name: "크림 터틀넥 브라운 스웨이드 크롭 자켓 카키베이지 테니스 미니 룩", imgs: ["ootd32m_l3_1.jpg"], items: [
+        {name:"제르논 반목폴라 골지 니트 긴팔", price:22900, ok:true, hide:false, url:"https://link.coupang.com/a/jn6Rs3X9cO", img:"ootd32m_n_3_1.jpg"},
+        {name:"예쁨시전 뽀글이 안감 기모 스웨이드 크롭 무스탕 자켓", price:40410, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RuZ9QlM", img:"ootd32m_n_3_2.jpg"},
+        {name:"피핀 여성용 더블 플리츠 미니스커트 #53175", price:19080, ok:true, hide:false, url:"https://link.coupang.com/a/jn6Rva6PiC", img:"ootd32m_n_3_3.jpg"},
+        {name:"타니즈 데어 버클 투웨이 통굽 여성 롱 부츠", price:38900, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RvmhhD2", img:"ootd32m_n_3_4.jpg"}
+      ]},
+      { name: "화이트 카라 이너 딥그린 꽈배기 가디건 하운드투스 미니 룩", imgs: ["ootd32m_l4_1.jpg"], items: [
+        {name:"에르모소 남녀공용 레이어드 이너 페이크 셔츠 카라 2P 세트 공갈 넥케이프 넥카라 블라우스 HA-Z072", price:15500, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RvwXWjA", img:"ootd32m_n_4_1.jpg"},
+        {name:"제니트 여성 기본핏 라운드넥 세로 꽈배기 데일리 니트 가디건 아유꽈가디건", price:19000, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RxvZCLc", img:"ootd32m_n_4_2.jpg"},
+        {name:"하운드 체크 스커트 미니 A라인 허리 밴딩으로 편함 mod*781lZ", price:10590, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RxBVVDM", img:"ootd32m_n_4_3.jpg"},
+        {name:"[프리스킨] 유발 기모 레깅스 FST3702", price:4900, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RxOka5I", img:"ootd32m_n_4_4.jpg"},
+        {name:"착한구두 여성용 샌더슨 페니 레더 로퍼 LFLTR3e851", price:38410, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RxTykyy", img:"ootd32m_n_4_5.jpg"}
+      ]},
+      { name: "블랙 홀터 이너 아이보리 뽀글이 자켓 블랙 울 미니 룩", imgs: ["ootd32m_l5_1.jpg"], items: [
+        {name:"비키 여성용 홀터끈 보트넥 긴소매 니트 스웨터 TIUCC2913", price:25020, ok:true, hide:false, url:"https://link.coupang.com/a/jn6Rx46LlY", img:"ootd32m_n_5_1.jpg"},
+        {name:"여성 스트랩 리본 카라 뽀글이 자켓 크롭 양털 페이크퍼 겨울 숏 점퍼", price:45000, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RyhSIcS", img:"ootd32m_n_5_2.jpg"},
+        {name:"어썸풀 여성용 데라모 모직 스커트 A24WSK093029", price:21500, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RAk7700", img:"ootd32m_n_5_3.jpg"},
+        {name:"온더프 니트 골지 발토시 레그워머", price:6900, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RAvyaia", img:"ootd32m_n_5_4.jpg"},
+        {name:"큐엔유 여성 트렌드 통굽 키높이 운동화 (굽6cm)", price:27070, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RAEpz0C", img:"ootd32m_n_5_5.jpg"}
+      ]}
+    ]
   }
 ];
