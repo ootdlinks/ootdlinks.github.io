@@ -1303,7 +1303,7 @@ const EPISODES = [
   {
     tab: "OOTD31",
     label: "OOTD 31",
-    pov: "기차 출발 10분 전인데 코디가 안 끝난 나",
+    pov: "기차역에서 누가 내 코디 예쁘게 찍어주면 좋겠다",
     looks: [
       { name: "화이트 레이어드 이너 크림 오프숄더 니트 연청 데님 미니 룩", imgs: ["ootd31m_l1_1.jpg"], items: [
         {name:"자칠 레이스 얇은 이너티 고급 레이스 미들터틀넥 긴팔 이너 2P", price:31000, ok:true, hide:false, url:"https://link.coupang.com/a/jnAkSLA3pc", img:"ootd31m_n_1_1.jpg"},
@@ -1345,7 +1345,7 @@ const EPISODES = [
   {
     tab: "OOTD32",
     label: "OOTD 32",
-    pov: "돌다리 건너다 코디 다섯 번 바꾼 나",
+    pov: "엄마한테 감기 걸린다고 등짝 맞아도 미니스커트는 포기 못함",
     looks: [
       { name: "화이트 빅카라 블라우스 핑크 크롭 가디건 크림 플리츠 미니 룩", imgs: ["ootd32m_l1_1.jpg"], items: [
         {name:"더플로우 패션 세련된 심플 빅카라 블라우스", price:7500, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RpNT0bk", img:"ootd32m_n_1_1.jpg"},
