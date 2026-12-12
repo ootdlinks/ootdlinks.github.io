@@ -1382,5 +1382,44 @@ const EPISODES = [
         {name:"큐엔유 여성 트렌드 통굽 키높이 운동화 (굽6cm)", price:27070, ok:true, hide:false, url:"https://link.coupang.com/a/jn6RAEpz0C", img:"ootd32m_n_5_5.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD33",
+    label: "OOTD 33",
+    pov: "연말 모임 인생샷 건지러 갔다가 코디만 풀세팅일 때",
+    looks: [
+      { name: "블랙 벨벳 원피스 아이보리 퍼 볼레로 메리제인 룩", imgs: ["ootd33m_l1_1.jpg"], items: [
+        {name:"비비에모 샤벳 진주 블링 벨벳 햅번 원피스 11033", price:35900, ok:true, hide:false, url:"https://link.coupang.com/a/jqzd8XwaKO", img:"ootd33m_n_1_1.jpg"},
+        {name:"릴리드레스 퍼 가디건 볼레로 LABL01", price:20400, ok:true, hide:false, url:"https://link.coupang.com/a/jqzd88vph6", img:"ootd33m_n_1_2.jpg"},
+        {name:"디멜디 여성용 싸이하이 레이스 무릎 양말", price:11430, ok:true, hide:false, url:"https://link.coupang.com/a/jqzd9g6uJg", img:"ootd33m_n_1_3.jpg"},
+        {name:"디아망 보테 다리 길어보이는 키높이 메리제인 통굽 플랫폼 힐", price:19900, ok:true, hide:false, url:"https://link.coupang.com/a/jqzeblzpwO", img:"ootd33m_n_1_4.jpg"}
+      ]},
+      { name: "와인 오프숄더 니트 원피스 블랙 라이더 롱부츠 룩", imgs: ["ootd33m_l2_1.jpg"], items: [
+        {name:"구디프 여성용 슬림핏 미니 파티 데이트 오프숄더 니트 원피스", price:17830, ok:true, hide:false, url:"https://link.coupang.com/a/jqzd5FZMuy", img:"ootd33m_n_2_1.jpg"},
+        {name:"[프리스킨] 유발 기모 레깅스 FST3702", price:4900, ok:true, hide:false, url:"https://link.coupang.com/a/jqzd5PD8UK", img:"ootd33m_n_2_2.jpg"},
+        {name:"지고다그 여성 가을 겨울 기모 유무 선택 레더 자켓 스탠드카라 디자인 버튼 여밈 포켓 장식 슬림핏 크롭 숏기장 캐주얼 라이더 아우터 BY0008", price:25500, ok:true, hide:false, url:"https://link.coupang.com/a/jqzd5U1fxc", img:"ootd33m_n_2_3.jpg"},
+        {name:"타니즈 루리 절개가죽 둥근코 미들힐 롱부츠 ( 4.5cm )", price:30000, ok:true, hide:false, url:"https://link.coupang.com/a/jqzd56g6sS", img:"ootd33m_n_2_4.jpg"}
+      ]},
+      { name: "크림 케이블 터틀넥 카멜 롱스커트 체크 머플러 룩", imgs: ["ootd33m_l3_1.jpg"], items: [
+        {name:"레몬소울 여성용 헤클리 꽈배기 폴라 니트 티셔츠", price:24140, ok:true, hide:false, url:"https://link.coupang.com/a/jqzd6gSmya", img:"ootd33m_n_3_1.jpg"},
+        {name:"페이퍼먼츠 여성스러운 겨울 모직 A라인 플레어 롱 스커트 00840", price:41750, ok:true, hide:false, url:"https://link.coupang.com/a/jqzd6sHpJY", img:"ootd33m_n_3_2.jpg"},
+        {name:"슈디 여성용 미들힐 소가죽 앵클부츠", price:26660, ok:true, hide:false, url:"https://link.coupang.com/a/jqzd8DEfEi", img:"ootd33m_n_3_3.jpg"},
+        {name:"위더스 빅사이즈 도톰이 롱체크 머플러", price:10900, ok:true, hide:false, url:"https://link.coupang.com/a/jqzd8N4hVs", img:"ootd33m_n_3_4.jpg"}
+      ]},
+      { name: "화이트 레이스 이너 라벤더 모헤어 가디건 크림 새틴 미니 룩", imgs: ["ootd33m_l4_1.jpg"], items: [
+        {name:"라라티나 여성용 재스터 브이넥 레이스 골지 이너 브라패드포함 끈나시", price:12330, ok:true, hide:false, url:"https://link.coupang.com/a/jqzd2Os64y", img:"ootd33m_n_4_1.jpg"},
+        {name:"라벤더 퍼플 모헤어 숏 가디건 여성 V넥 펀칭 니트 재킷", price:31500, ok:true, hide:false, url:"https://link.coupang.com/a/jqzd2YML1M", img:"ootd33m_n_4_2.jpg"},
+        {name:"부루앤쥬디 글로우 새틴 미니스커트  BOSHMNE01B", price:29400, ok:true, hide:false, url:"https://link.coupang.com/a/jqzd29ANO0", img:"ootd33m_n_4_3.jpg"},
+        {name:"온더프 니트 골지 발토시 레그워머", price:39900, ok:true, hide:false, url:"https://link.coupang.com/a/jqzd3oP1jg", img:"ootd33m_n_4_4.jpg"},
+        {name:"708090 여성용 뒷지퍼 굽높은 숏부츠", price:36900, ok:true, hide:false, url:"https://link.coupang.com/a/jqzd3ub9b2", img:"ootd33m_n_4_5.jpg"}
+      ]},
+      { name: "화이트 셔츠 네이비 베스트 플리츠 미니 오버니 룩", imgs: ["ootd33m_l5_1.jpg"], items: [
+        {name:"루나걸 심플 베이직 셔츠", price:39500, ok:true, hide:false, url:"https://link.coupang.com/a/jqzebvS4t2", img:"ootd33m_n_5_1.jpg"},
+        {name:"턴키 니트 솔리드 조끼 FT-1215", price:25800, ok:true, hide:false, url:"https://link.coupang.com/a/jqzebIQwb6", img:"ootd33m_n_5_2.jpg"},
+        {name:"큐니걸스 여성용 메리미2 플리츠 미니 스커트", price:40800, ok:true, hide:false, url:"https://link.coupang.com/a/jqzeb0tTQy", img:"ootd33m_n_5_3.jpg"},
+        {name:"코지라벨 여성용 다리가 얇아보이는 베이직 오버니삭스", price:8000, ok:true, hide:false, url:"https://link.coupang.com/a/jqzeb5yqBg", img:"ootd33m_n_5_4.jpg"},
+        {name:"러블리디 루비 청키 스쿨룩 페니 로퍼", price:29900, ok:true, hide:false, url:"https://link.coupang.com/a/jqzed5A8rs", img:"ootd33m_n_5_5.jpg"}
+      ]}
+    ]
   }
 ];
