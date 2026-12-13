@@ -1421,5 +1421,42 @@ const EPISODES = [
         {name:"러블리디 루비 청키 스쿨룩 페니 로퍼", price:29900, ok:true, hide:false, url:"https://link.coupang.com/a/jqzed5A8rs", img:"ootd33m_n_5_5.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD34",
+    label: "OOTD 34",
+    pov: "서순라길 간다니까 코디부터 풀세팅한 나",
+    looks: [
+      { name: "베이지 숏 트렌치 브라운 터틀 블랙 미니 롱부츠 룩", imgs: ["ootd34m_l1_1.jpg"], items: [
+        {name:"제르논 반목폴라 골지 니트 긴팔", price:23000, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpvGfAm4", img:"ootd34m_n_1_1.jpg"},
+        {name:"AJZ 여성 더블 브레스티드 트렌치코트 아우터 고급스러움 크롭트렌치 재킷", price:29840, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpvY3j08", img:"ootd34m_n_1_2.jpg"},
+        {name:"Makone 여성 가을 겨울 H라인 모직 힙업 미니스커트", price:24900, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpv4WGGG", img:"ootd34m_n_1_3.jpg"},
+        {name:"[프리스킨] 유발 기모 레깅스 FST3702", price:4900, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpwhthZY", img:"ootd34m_n_1_4.jpg"},
+        {name:"착한구두 조이슨 삭스 롱부츠 BLLTS4d248", price:50900, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpwpe2Cq", img:"ootd34m_n_1_5.jpg"}
+      ]},
+      { name: "브라운 퍼 재킷 코듀로이 미니 브라운 롱부츠 룩", imgs: ["ootd34m_l2_1.jpg"], items: [
+        {name:"데일리앤 뮤즐리 여성 골지 목폴라", price:22610, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpwBCOey", img:"ootd34m_n_2_1.jpg"},
+        {name:"라오진 여성 겨울 인조밍크털 숏 아우터 노카라 보온 퍼 코트", price:41000, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpza67Km", img:"ootd34m_n_2_2.jpg"},
+        {name:"COSYEVNO 여성 미니 스커트 가을 겨울 빈티지 골덴 A라인 스커트 SS1730", price:25800, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpzihi3M", img:"ootd34m_n_2_3.jpg"},
+        {name:"스타일닥터 여성용 스판 가죽 롱부츠", price:52890, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpztURoq", img:"ootd34m_n_2_4.jpg"}
+      ]},
+      { name: "차콜 숏코트 아가일 체크 미니 롱부츠 룩", imgs: ["ootd34m_l3_1.jpg"], items: [
+        {name:"ANYOU 여자 무봉제 니트 스웨터 골지 목폴라티", price:9990, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpzFlrem", img:"ootd34m_n_3_1.jpg"},
+        {name:"ZAJA 여성 모직 코트 겨울 카라 숏코트 캐주얼 아우터", price:57420, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpzSz0eG", img:"ootd34m_n_3_2.jpg"},
+        {name:"샐리 배색 체크 울 블렌드 미니 스커트 I6C-CSK013", price:19400, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpChDmZU", img:"ootd34m_n_3_3.jpg"},
+        {name:"착한구두 레이크 베이직 롱부츠 BLSDR4e251", price:54900, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpwu7ZIq", img:"ootd34m_n_3_4.jpg"}
+      ]},
+      { name: "그레이 퍼 가디건 핑크 터틀 레더 미니 룩", imgs: ["ootd34m_l4_1.jpg"], items: [
+        {name:"라라티나 여성용 주노아 베이직 슬림 골지 긴목폴라 니트 이너 긴팔티", price:14990, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpCuCHU4", img:"ootd34m_n_4_1.jpg"},
+        {name:"데일로엔 여성 보송 퍼 브이넥 버튼 루즈핏 겨울 니트 가디건", price:15120, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpCFG3ZA", img:"ootd34m_n_4_2.jpg"},
+        {name:"비키(VIKI) 여성용 페이크 레더 미니 스커트 THSZI2306", price:21100, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpCQPC7U", img:"ootd34m_n_4_3.jpg"},
+        {name:"지시크릿 스웨이드 롱부츠", price:14800, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpC1kMWi", img:"ootd34m_n_4_4.jpg"}
+      ]},
+      { name: "블랙 케이프 니트 니트 미니원피스 롱부츠 룩", imgs: ["ootd34m_l5_1.jpg"], items: [
+        {name:"나인웨스트 여성용 하이넥 케이프 니트 NIDCNT018", price:19730, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpFiG1Iq", img:"ootd34m_n_5_1.jpg"},
+        {name:"심플 넥 트임 골지 니트 원피스", price:27900, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpFuGNOu", img:"ootd34m_n_5_2.jpg"},
+        {name:"착한구두 조이슨 삭스 롱부츠 BLLTS4d249", price:62900, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpFHBv6i", img:"ootd34m_n_5_3.jpg"}
+      ]}
+    ]
   }
 ];
