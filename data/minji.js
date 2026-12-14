@@ -1458,5 +1458,46 @@ const EPISODES = [
         {name:"착한구두 조이슨 삭스 롱부츠 BLLTS4d249", price:62900, ok:true, hide:false, url:"https://link.coupang.com/a/jrDpFHBv6i", img:"ootd34m_n_5_3.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD35",
+    label: "OOTD 35",
+    pov: "꽃 사러 나왔는데 꽃보다 코디에 진심인 나",
+    looks: [
+      { name: "화이트 레이스 이너 스카이블루 오프숄더 니트 플리츠 미니 룩", imgs: ["ootd35m_l1_1.jpg"], items: [
+        {name:"자칠 레이스 얇은 이너티 고급 레이스 미들터틀넥 긴팔 이너 2P", price:20500, ok:true, hide:false, url:"https://link.coupang.com/a/js4StmOPIa", img:"ootd35m_n_1_1.jpg"},
+        {name:"메이킹유 스웨터 오프숄더 무지 여친룩 여리핏 JY12996라이린니트", price:13900, ok:true, hide:false, url:"https://link.coupang.com/a/js4SqnNXBA", img:"ootd35m_n_1_2.jpg"},
+        {name:"에이투도어 A라인 모직 플리츠 주름 미니 스커트", price:13530, ok:true, hide:false, url:"https://link.coupang.com/a/js4SqEBzNI", img:"ootd35m_n_1_3.jpg"},
+        {name:"코지라벨 여성용 다리가 얇아보이는 베이직 오버니삭스", price:3400, ok:true, hide:false, url:"https://link.coupang.com/a/js4SxdA4NU", img:"ootd35m_n_1_4.jpg"},
+        {name:"착한구두 시앤 V컷 메리제인 플랫슈즈 PMLTS3f197", price:26930, ok:true, hide:false, url:"https://link.coupang.com/a/js4SqXk6nY", img:"ootd35m_n_1_5.jpg"}
+      ]},
+      { name: "레드 트위드 크롭 자켓 블랙 트위드 미니 앵클부츠 룩", imgs: ["ootd35m_l2_1.jpg"], items: [
+        {name:"자칠 레이스 얇은 이너티 고급 레이스 미들터틀넥 긴팔 이너 2P", price:20500, ok:true, hide:false, url:"https://link.coupang.com/a/js4StmOPIa", img:"ootd35m_n_2_1.jpg"},
+        {name:"해피유통 여성 가을 겨울 클래식 트위드 자켓 금장 버튼 장식 크롭 스타일 아우터 lmy", price:23310, ok:true, hide:false, url:"https://link.coupang.com/a/js4StxKIsS", img:"ootd35m_n_2_2.jpg"},
+        {name:"[데이트룩]모직펄미니스커트/펄스커트, 트위드스커트, A라인스커트, 반짝이스커트", price:18900, ok:true, hide:false, url:"https://link.coupang.com/a/js4StHxycS", img:"ootd35m_n_2_3.jpg"},
+        {name:"[프리스킨] 유발 기모 레깅스 FST3702", price:4900, ok:true, hide:false, url:"https://link.coupang.com/a/js4StTwim4", img:"ootd35m_n_2_4.jpg"},
+        {name:"착한구두 조이슨 앵클 삭스부츠 BSLTS4c206", price:47120, ok:true, hide:false, url:"https://link.coupang.com/a/js4StZqhoW", img:"ootd35m_n_2_5.jpg"}
+      ]},
+      { name: "아이보리 폴라 베이지 더플 숏코트 네이비 플리츠 룩", imgs: ["ootd35m_l3_1.jpg"], items: [
+        {name:"화지나무 여자 목폴라 긴팔티 폴라 골지 오버핏 니트티", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/js4SubL9NY", img:"ootd35m_n_3_1.jpg"},
+        {name:"숏떡볶이 코트 하프 더플 카멜색 아이보리 스모크그레이커피 S", price:54300, ok:true, hide:false, url:"https://link.coupang.com/a/js4SwOHUs0", img:"ootd35m_n_3_2.jpg"},
+        {name:"큐니걸스 여성용 메리미2 플리츠 미니 스커트", price:13380, ok:true, hide:false, url:"https://link.coupang.com/a/js4SwXDWOO", img:"ootd35m_n_3_3.jpg"},
+        {name:"여성 골지 니삭스 롱양말 무릎양말 장목 양말 데일리 패션삭스", price:7800, ok:true, hide:false, url:"https://link.coupang.com/a/js4Sw8zPzw", img:"ootd35m_n_3_4.jpg"},
+        {name:"착한구두 여성용 샌더슨 페니 로퍼 LFSDR3g140", price:40900, ok:true, hide:false, url:"https://link.coupang.com/a/js4Sxju3PM", img:"ootd35m_n_3_5.jpg"}
+      ]},
+      { name: "화이트 셔츠 네이비 크롭 가디건 그레이 플리츠 룩", imgs: ["ootd35m_l4_1.jpg"], items: [
+        {name:"릴리제인 여성용 카라넥 히든 단추 기본 셔츠 블라우스", price:16700, ok:true, hide:false, url:"https://link.coupang.com/a/js4SxuIxIy", img:"ootd35m_n_4_1.jpg"},
+        {name:"타니즈 여성용 코렌 브이넥 팬던트 긴팔 크롭 가디건", price:18610, ok:true, hide:false, url:"https://link.coupang.com/a/js4Sz21bbM", img:"ootd35m_n_4_2.jpg"},
+        {name:"아이캔심플 여성용 포근발랄 A라인 모직 플리츠 스커트", price:27900, ok:true, hide:false, url:"https://link.coupang.com/a/js4SAd8OMC", img:"ootd35m_n_4_3.jpg"},
+        {name:"시너싹스 여성용 클래식 무지 니하이 삭스 2켤레", price:5900, ok:true, hide:false, url:"https://link.coupang.com/a/js4SAoDYA0", img:"ootd35m_n_4_4.jpg"},
+        {name:"라블 여성용 착화감 좋은 쿠션 클래식 로퍼", price:35900, ok:true, hide:false, url:"https://link.coupang.com/a/js4SACSaGG", img:"ootd35m_n_4_5.jpg"}
+      ]},
+      { name: "블랙 오프숄더 아이보리 퍼 코트 레더 미니 롱부츠 룩", imgs: ["ootd35m_l5_1.jpg"], items: [
+        {name:"비비에모 여성용 드레시 오프숄더 니트 티셔츠 06033", price:18440, ok:true, hide:false, url:"https://link.coupang.com/a/js4SAHkdEW", img:"ootd35m_n_5_1.jpg"},
+        {name:"루키업 여성 페이크퍼 자켓 겨울 숏 퍼코트 하이넥 에코퍼 털자켓 3컬러", price:36800, ok:true, hide:false, url:"https://link.coupang.com/a/js4SDnKGZw", img:"ootd35m_n_5_2.jpg"},
+        {name:"비키(VIKI) 여성용 페이크 레더 미니 스커트 THSZI2306", price:21100, ok:true, hide:false, url:"https://link.coupang.com/a/js4SDAe2Im", img:"ootd35m_n_5_3.jpg"},
+        {name:"착한구두 조이슨 삭스 롱부츠 BLLTS4d248", price:50900, ok:true, hide:false, url:"https://link.coupang.com/a/js4SDKZx4m", img:"ootd35m_n_5_4.jpg"}
+      ]}
+    ]
   }
 ];
