@@ -1499,5 +1499,43 @@ const EPISODES = [
         {name:"착한구두 조이슨 삭스 롱부츠 BLLTS4d248", price:50900, ok:true, hide:false, url:"https://link.coupang.com/a/js4SDKZx4m", img:"ootd35m_n_5_4.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD36",
+    label: "OOTD 36",
+    pov: "송년회에서 주인공 할 거냐는 말 듣는 코디",
+    looks: [
+      { name: "와인 니트 미니원피스 아이보리 퍼 자켓 롱부츠 룩", imgs: ["ootd36m_l1_1.jpg"], items: [
+        {name:"글램디브 에칸비 니트 골지 셔링 미니원피스 AG1261", price:37300, ok:true, hide:false, url:"https://link.coupang.com/a/jtAPZlfgRw", img:"ootd36m_n_1_1.jpg"},
+        {name:"루키업 여성 페이크퍼 자켓 겨울 숏 퍼코트 하이넥 에코퍼 털자켓 3컬러", price:36800, ok:true, hide:false, url:"https://link.coupang.com/a/jtAPZvqzXo", img:"ootd36m_n_1_2.jpg"},
+        {name:"착한구두 조이슨 삭스 롱부츠 BLLTS4d248", price:50900, ok:true, hide:false, url:"https://link.coupang.com/a/jtAPZE4WnA", img:"ootd36m_n_1_3.jpg"}
+      ]},
+      { name: "화이트 레이스 이너 블랙 오프숄더 새틴 롱스커트 룩", imgs: ["ootd36m_l2_1.jpg"], items: [
+        {name:"자칠 레이스 얇은 이너티 고급 레이스 미들터틀넥 긴팔 이너 2P", price:20500, ok:true, hide:false, url:"https://link.coupang.com/a/jtAP9FTVq8", img:"ootd36m_n_2_1.jpg"},
+        {name:"비비에모 여성용 드레시 오프숄더 니트 티셔츠 06033", price:18440, ok:true, hide:false, url:"https://link.coupang.com/a/jtAPZY5V6a", img:"ootd36m_n_2_2.jpg"},
+        {name:"린다샵 헤이니 허리 뒷밴딩 새틴 플레어 롱 스커트 cpsk5768k38", price:21610, ok:true, hide:false, url:"https://link.coupang.com/a/jtAP2DkRnU", img:"ootd36m_n_2_3.jpg"},
+        {name:"착한구두 시앤 V컷 메리제인 플랫슈즈 PMLTS3f197", price:26930, ok:true, hide:false, url:"https://link.coupang.com/a/jtAP2NWQdU", img:"ootd36m_n_2_4.jpg"}
+      ]},
+      { name: "크림 꽈배기 니트 네이비 더플 데님 미니 룩", imgs: ["ootd36m_l3_1.jpg"], items: [
+        {name:"cammello 루즈핏 케이블 크롭 니트 베이직 긴팔 스웨터", price:18900, ok:true, hide:false, url:"https://link.coupang.com/a/jtAP2ZrjWu", img:"ootd36m_n_3_1.jpg"},
+        {name:"ZAJA 여성 떡볶이 모직코트 루즈핏 후드 빅포켓 하프 코트 겨울 아우터 꾸안꾸룩", price:65530, ok:true, hide:false, url:"https://link.coupang.com/a/jtAP3dnUT6", img:"ootd36m_n_3_2.jpg"},
+        {name:"허얇골넓 골반패드 데님 스커트 4COLOR", price:23500, ok:true, hide:false, url:"https://link.coupang.com/a/jtAP3o1teK", img:"ootd36m_n_3_3.jpg"},
+        {name:"여성 골지 니삭스 롱양말 무릎양말 장목 양말 데일리 패션삭스", price:7800, ok:true, hide:false, url:"https://link.coupang.com/a/jtAP53t2zI", img:"ootd36m_n_3_4.jpg"},
+        {name:"착한구두 여성용 샌더슨 페니 로퍼 LFSDR3g140", price:40900, ok:true, hide:false, url:"https://link.coupang.com/a/jtAP6dywDY", img:"ootd36m_n_3_5.jpg"}
+      ]},
+      { name: "프릴 블라우스 그레이 가디건 블랙 플리츠 룩", imgs: ["ootd36m_l4_1.jpg"], items: [
+        {name:"PETITBATH여성 심플 블라우스 프릴넥 퍼프 소매 데일리 스타일WZS60301", price:24020, ok:true, hide:false, url:"https://link.coupang.com/a/jtAP6nU9Wm", img:"ootd36m_n_4_1.jpg"},
+        {name:"타니즈 마이엔 여성 팬던트 크롭 니트 긴팔 가디건", price:22010, ok:true, hide:false, url:"https://link.coupang.com/a/jtAP6xZD0C", img:"ootd36m_n_4_2.jpg"},
+        {name:"여성용 캐치 플리츠 주름 테니스 스커트 CH-2319917", price:6970, ok:true, hide:false, url:"https://link.coupang.com/a/jtAP6JuFPg", img:"ootd36m_n_4_3.jpg"},
+        {name:"[프리스킨] 유발 기모 레깅스 FST3702", price:4900, ok:true, hide:false, url:"https://link.coupang.com/a/jtAP9gsQKW", img:"ootd36m_n_4_4.jpg"},
+        {name:"착한구두 조이슨 앵클 삭스부츠 BSLTS4c206", price:47120, ok:true, hide:false, url:"https://link.coupang.com/a/jtAP9j2Oqa", img:"ootd36m_n_4_5.jpg"}
+      ]},
+      { name: "베이지 트위드 셋업 화이트 앵클부츠 룩", imgs: ["ootd36m_l5_1.jpg"], items: [
+        {name:"앤드스타일 여성용 린부클 트위드 크롭 자켓 261687", price:38800, ok:true, hide:false, url:"https://link.coupang.com/a/jtAP9uGrym", img:"ootd36m_n_5_1.jpg"},
+        {name:"자칠 레이스 얇은 이너티 고급 레이스 미들터틀넥 긴팔 이너 2P", price:20500, ok:true, hide:false, url:"https://link.coupang.com/a/jtAP9FTVq8", img:"ootd36m_n_5_2.jpg"},
+        {name:"플랜데이 여성용 여성스러운 트위드 A라인 미디움 스커트", price:32870, ok:true, hide:false, url:"https://link.coupang.com/a/jtAP9Qxyzk", img:"ootd36m_n_5_3.jpg"},
+        {name:"단골언니 모어댄 쫀쫀핏 스판 앵클부츠 7cm", price:37800, ok:true, hide:false, url:"https://link.coupang.com/a/jtAP91trj2", img:"ootd36m_n_5_4.jpg"}
+      ]}
+    ]
   }
 ];
