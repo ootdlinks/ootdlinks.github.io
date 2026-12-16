@@ -1799,5 +1799,37 @@ const EPISODES = [
         {name:"티류으스 여성 가을 겨울 블랙 플리츠 스커트 하이웨이스트 슬림핏 A라인 미니 Lyw", price:12690, ok:true, hide:false, url:"https://link.coupang.com/a/jxBhnVcjZc", img:"ootd43_n_5_3.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD44",
+    label: "OOTD 44",
+    pov: "서울인데 뉴욕 골목 한가운데서 뉴요커인 척 서 있는 나",
+    looks: [
+      { name: "화이트 셔츠 크림 니트 조끼 레드 타탄 미니 로퍼 룩", imgs: ["ootd44_l1_1.jpg"], items: [
+        {name:"바바 여성 브이넥 반버튼 루즈핏 니트 조끼", price:30000, ok:true, hide:false, url:"https://link.coupang.com/a/jxydP9ojS0", img:"ootd44_n_1_1.jpg"},
+        {name:"레드 타탄 체크 플리츠 미니 스커트", price:56630, ok:true, hide:false, url:"https://link.coupang.com/a/jxydQm3jIy", img:"ootd44_n_1_2.jpg"},
+        {name:"디아망 리엘 클래식 페니 3.5cm 로퍼", price:19900, ok:true, hide:false, url:"https://link.coupang.com/a/jxydQrg244", img:"ootd44_n_1_3.jpg"}
+      ]},
+      { name: "화이트 골지 블랙 라이더 자켓 그레이 플리츠 미니 워커 룩", imgs: ["ootd44_l2_1.jpg"], items: [
+        {name:"ELLE PARIS 여성용 데일리 긴팔 터틀넥 골지 티셔츠", price:7490, ok:true, hide:false, url:"https://link.coupang.com/a/jxydTwvtS0", img:"ootd44_n_2_1.jpg"},
+        {name:"디얼제이 여성용 아방핏 무지 심플 데일리 크롭 투웨이 집업 지퍼 가죽 숏자켓", price:20400, ok:true, hide:false, url:"https://link.coupang.com/a/jxydTJVPRA", img:"ootd44_n_2_2.jpg"},
+        {name:"여성 플리츠 반신형 가을 겨울 하이웨이스트 중기장 스커트 버클리 회색 울 미니스커트", price:31370, ok:true, hide:false, url:"https://link.coupang.com/a/jxydTVzoce", img:"ootd44_n_2_3.jpg"}
+      ]},
+      { name: "그레이 후드 연청 데님 자켓 블랙 A라인 미니 스니커즈 룩", imgs: ["ootd44_l3_1.jpg"], items: [
+        {name:"버튼 크롭 청자켓 데님 트러커 점퍼 워싱 캐주얼 스타일링 아우터", price:37500, ok:true, hide:false, url:"https://link.coupang.com/a/jxydW8KADY", img:"ootd44_n_3_1.jpg"},
+        {name:"다미타니 밴딩 캉캉 미니 스커트 A라인 플레어 치마 OCZ1076", price:18900, ok:true, hide:false, url:"https://link.coupang.com/a/jxydXk2x6i", img:"ootd44_n_3_2.jpg"},
+        {name:"SNRD 캔버스 스니커즈 SN152", price:15900, ok:true, hide:false, url:"https://link.coupang.com/a/jxydXwATzo", img:"ootd44_n_3_3.jpg"}
+      ]},
+      { name: "아이보리 케이블 니트 원피스 카멜 더블 코트 브라운 롱부츠 룩", imgs: ["ootd44_l4_1.jpg"], items: [
+        {name:"페이퍼먼츠 여성용 라운드넥 슬림핏 꽈배기 미니 니트 원피스 03543", price:15560, ok:true, hide:false, url:"https://link.coupang.com/a/jxydXSr0Am", img:"ootd44_n_4_1.jpg"},
+        {name:"ELFREN 여성 울 캐시미어 혼방 더블 하프코트", price:43900, ok:true, hide:false, url:"https://link.coupang.com/a/jxyd0JYLkG", img:"ootd44_n_4_2.jpg"},
+        {name:"타니즈 데어 버클 투웨이 통굽 여성 롱 부츠", price:38900, ok:true, hide:false, url:"https://link.coupang.com/a/jxyd0SgL0e", img:"ootd44_n_4_3.jpg"}
+      ]},
+      { name: "핑크 케이블 니트 블랙 숏패딩 화이트 미니 스웨이드 부츠 룩", imgs: ["ootd44_l5_1.jpg"], items: [
+        {name:"ELLE PARIS 베이직 꽈배기 니트 스웨터", price:17900, ok:true, hide:false, url:"https://link.coupang.com/a/jxyd04Y4Xs", img:"ootd44_n_5_1.jpg"},
+        {name:"아방핏 크롭 볼륨 하이넥 숏패딩", price:29900, ok:true, hide:false, url:"https://link.coupang.com/a/jxyd1iLXSC", img:"ootd44_n_5_2.jpg"},
+        {name:"[Bahn,3컬러] 어반 울 A라인 오피스룩 미니 스커트", price:24800, ok:true, hide:false, url:"https://link.coupang.com/a/jxyd1pW8ZM", img:"ootd44_n_5_3.jpg"}
+      ]}
+    ]
   }
 ];
