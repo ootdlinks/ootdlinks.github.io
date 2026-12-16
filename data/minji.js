@@ -1726,5 +1726,46 @@ const EPISODES = [
         {name:"브라운 청키 로퍼", price:49000, ok:true, hide:false, url:"https://link.coupang.com/a/jvQtC8wJ6y", img:"ootd41m_n_5_4.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD42",
+    label: "OOTD 42",
+    pov: "해 지는 낙산 성곽길에서 바람에 머리만 날리는 나",
+    looks: [
+      { name: "화이트 이너 크림 니트 연그레이 롱가디건 브라운 레더 미니 룩", imgs: ["ootd42_l1_1.jpg"], items: [
+        {name:"모던바이브 여성 반목티 반목 폴라 긴팔 티셔츠 2종세트", price:29900, ok:true, hide:false, url:"https://link.coupang.com/a/jxykNsARMW", img:"ootd42_n_1_1.jpg"},
+        {name:"허블리 여성 부드러운 베이직 라운드넥 긴팔 니트티", price:28900, ok:true, hide:false, url:"https://link.coupang.com/a/jxykNC0OJM", img:"ootd42_n_1_2.jpg"},
+        {name:"기획생산 여성 캐시미어 울 반목 니트 집업 가디건 2L-JGC 1001W", price:26300, ok:true, hide:false, url:"https://link.coupang.com/a/jxykNQ0mYu", img:"ootd42_n_1_3.jpg"},
+        {name:"엘쏘 여성용 에이치 라인 슬림 인조 레더 미니 스커트", price:21300, ok:true, hide:false, url:"https://link.coupang.com/a/jxykN1Zwbs", img:"ootd42_n_1_4.jpg"},
+        {name:"여성 롱부츠 가을 겨울 더블 버클 스트랩 라이더 부츠 스퀘어토 청키힐 빈티지 데일리", price:20000, ok:true, hide:false, url:"https://link.coupang.com/a/jxykOehtDM", img:"ootd42_n_1_5.jpg"}
+      ]},
+      { name: "화이트 셔츠 머스타드 조끼 레드 타탄 미니 룩", imgs: ["ootd42_l2_1.jpg"], items: [
+        {name:"릴리제인 여성용 카라넥 히든 단추 기본 셔츠 블라우스", price:26000, ok:true, hide:false, url:"https://link.coupang.com/a/jxykQNkJX2", img:"ootd42_n_2_1.jpg"},
+        {name:"메이킹유 브이넥 투버튼 앞트임 7990헤니아니트조끼", price:15470, ok:true, hide:false, url:"https://link.coupang.com/a/jxykQ1OhBk", img:"ootd42_n_2_2.jpg"},
+        {name:"[Bahn,3컬러] 레트로 타탄 체크 미니 스커트", price:19800, ok:true, hide:false, url:"https://link.coupang.com/a/jxykQ61yIS", img:"ootd42_n_2_3.jpg"},
+        {name:"시너싹스 여성용 클래식 무지 니삭스 2켤레", price:9800, ok:true, hide:false, url:"https://link.coupang.com/a/jxykXio8FE", img:"ootd42_n_2_4.jpg"},
+        {name:"디아망 리엘 클래식 페니 3.5cm 로퍼", price:39900, ok:true, hide:false, url:"https://link.coupang.com/a/jxykRqkhzg", img:"ootd42_n_2_5.jpg"}
+      ]},
+      { name: "화이트 하이넥 블랙 벨벳 원피스 연청 크롭 자켓 룩", imgs: ["ootd42_l3_1.jpg"], items: [
+        {name:"니드오브 여성 부드러운 목폴라티 얇은 이너 목티 긴팔 2종세트", price:15900, ok:true, hide:false, url:"https://link.coupang.com/a/jxykTVARIy", img:"ootd42_n_3_1.jpg"},
+        {name:"천하오 여성 가을겨울 블랙 벨벳 허리밴딩 원피스 X965", price:48000, ok:true, hide:false, url:"https://link.coupang.com/a/jxykT2iJ3I", img:"ootd42_n_3_2.jpg"},
+        {name:"자칠 가을 여성용 데님 자켓 한스타일 루즈핏 크롭 데님 자켓", price:39800, ok:true, hide:false, url:"https://link.coupang.com/a/jxykT9ApXg", img:"ootd42_n_3_3.jpg"},
+        {name:"착한구두 피가로 첼시 부츠 BSLTR4c186", price:44900, ok:true, hide:false, url:"https://link.coupang.com/a/jxykUeTAyW", img:"ootd42_n_3_4.jpg"}
+      ]},
+      { name: "레드 꽈배기 크롭 가디건 차콜 플리츠 미니 룩", imgs: ["ootd42_l4_1.jpg"], items: [
+        {name:"이너핏웨어 [1+1] 여성 데일리 폴라티 터틀넥 반폴라 긴팔 이너 티셔츠 2매 세트", price:39800, ok:true, hide:false, url:"https://link.coupang.com/a/jxykUldYhU", img:"ootd42_n_4_1.jpg"},
+        {name:"플랜와이 여성 크롭 꽈배기 라운드 니트 가디건 PFS1", price:20900, ok:true, hide:false, url:"https://link.coupang.com/a/jxykWVewMK", img:"ootd42_n_4_2.jpg"},
+        {name:"페이퍼먼츠 류벤 플리츠 A라인 미니 스커트 11292", price:19780, ok:true, hide:false, url:"https://link.coupang.com/a/jxykW6n5IO", img:"ootd42_n_4_3.jpg"},
+        {name:"코지라벨 여성용 다리가 얇아보이는 베이직 오버니삭스", price:8000, ok:true, hide:false, url:"https://link.coupang.com/a/jxykXfKQ0W", img:"ootd42_n_4_4.jpg"},
+        {name:"디아망 보테 다리 길어보이는 키높이 메리제인 통굽 플랫폼 힐", price:49900, ok:true, hide:false, url:"https://link.coupang.com/a/jxykXm3dw4", img:"ootd42_n_4_5.jpg"}
+      ]},
+      { name: "화이트 프릴 블라우스 샌드 트렌치 블랙 미니 룩", imgs: ["ootd42_l5_1.jpg"], items: [
+        {name:"포플러앤씨 캘런 프릴 블라우스", price:23900, ok:true, hide:false, url:"https://link.coupang.com/a/jxykZopqfc", img:"ootd42_n_5_1.jpg"},
+        {name:"아이캔심플 여성용 베이직 미디 트렌치 코트 가을 아우터", price:22900, ok:true, hide:false, url:"https://link.coupang.com/a/jxyk1wlfPw", img:"ootd42_n_5_2.jpg"},
+        {name:"티류으스 여성 가을 겨울 블랙 플리츠 스커트 하이웨이스트 슬림핏 A라인 미니 Lyw", price:12690, ok:true, hide:false, url:"https://link.coupang.com/a/jxyk1J1DYi", img:"ootd42_n_5_3.jpg"},
+        {name:"구냥씩 여성용 무지 반장목 니삭스", price:5000, ok:true, hide:false, url:"https://link.coupang.com/a/jxyk1RULIq", img:"ootd42_n_5_4.jpg"},
+        {name:"여성 키높이 뮬 통굽 단화 캐주얼 슬립온 스니커즈 데일리 플랫폼", price:30740, ok:true, hide:false, url:"https://link.coupang.com/a/jxyk10jham", img:"ootd42_n_5_5.jpg"}
+      ]}
+    ]
   }
 ];
