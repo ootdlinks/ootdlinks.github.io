@@ -1767,5 +1767,37 @@ const EPISODES = [
         {name:"여성 키높이 뮬 통굽 단화 캐주얼 슬립온 스니커즈 데일리 플랫폼", price:30740, ok:true, hide:false, url:"https://link.coupang.com/a/jxyk10jham", img:"ootd42_n_5_5.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD43",
+    label: "OOTD 43",
+    pov: "DDP 서울라이트 가는 길에 추워도 미니는 못 포기한 나",
+    looks: [
+      { name: "베이지 케이프 니트 베이지 플리츠 아이보리 앵클부츠 룩", imgs: ["ootd43_l1_1.jpg"], items: [
+        {name:"여성 챠챠 데일리 케이프 레이어드 폴라 하이넥 니트 스웨터", price:19200, ok:true, hide:false, url:"https://link.coupang.com/a/jxycEsSmQK", img:"ootd43_n_1_1.jpg"},
+        {name:"[Bahn,4컬러] 제나 니트 플리츠 테니스 스커트", price:23800, ok:true, hide:false, url:"https://link.coupang.com/a/jxycEPe2ea", img:"ootd43_n_1_2.jpg"},
+        {name:"어바웃슈 여성용 스퀘어 토 앵클부츠 TSP1136", price:24900, ok:true, hide:false, url:"https://link.coupang.com/a/jxycEVamm4", img:"ootd43_n_1_3.jpg"}
+      ]},
+      { name: "블루 노르딕 가디건 블랙 플리츠 롱부츠 룩", imgs: ["ootd43_l2_1.jpg"], items: [
+        {name:"가디건 가을 파란색 간절기 니트 코발트블루 노르딕 가디건 TS708", price:38900, ok:true, hide:false, url:"https://link.coupang.com/a/jxycFczMM8", img:"ootd43_n_2_1.jpg"},
+        {name:"BiYiou 가을 여성 골지 플리츠 니트 스커트 미니 A라인 캐주얼 데일리룩 캠퍼스룩", price:21500, ok:true, hide:false, url:"https://link.coupang.com/a/jxBhnxVdjU", img:"ootd43_n_2_2.jpg"},
+        {name:"besteffie 여성 가을 겨울 심플 스타일 슬림라인 레더 롱 부츠 기모안감 데일리", price:35100, ok:true, hide:false, url:"https://link.coupang.com/a/jxycIJEtjg", img:"ootd43_n_2_3.jpg"}
+      ]},
+      { name: "연청 크롭 트러커 라이트퍼플 니트 아이보리 미니 룩", imgs: ["ootd43_l3_1.jpg"], items: [
+        {name:"버튼 크롭 청자켓 데님 트러커 점퍼 워싱 캐주얼 스타일링 아우터", price:41700, ok:true, hide:false, url:"https://link.coupang.com/a/jxycIWLFbU", img:"ootd43_n_3_1.jpg"},
+        {name:"핑크셀럽 여성용 베이직 보들 라운드 니트 티셔츠", price:21800, ok:true, hide:false, url:"https://link.coupang.com/a/jxBhnDyWkK", img:"ootd43_n_3_2.jpg"},
+        {name:"[Bahn,3컬러] 어반 울 A라인 오피스룩 미니 스커트", price:30800, ok:true, hide:false, url:"https://link.coupang.com/a/jxBhnIcpTU", img:"ootd43_n_3_3.jpg"}
+      ]},
+      { name: "블랙 벨벳 원피스 밀크베이지 퍼 자켓 메리제인 룩", imgs: ["ootd43_l4_1.jpg"], items: [
+        {name:"천하오 여성 가을겨울 블랙 벨벳 허리밴딩 원피스 X965", price:48000, ok:true, hide:false, url:"https://link.coupang.com/a/jxycMYQgMK", img:"ootd43_n_4_1.jpg"},
+        {name:"CHENDA 여성 겨울 부드러운 퍼 숏자켓 고급진 퍼코트", price:125620, ok:true, hide:false, url:"https://link.coupang.com/a/jxycM7xWkC", img:"ootd43_n_4_2.jpg"},
+        {name:"ZeroBaby 여성 통굽 마리제인 로퍼 키높이 메리제인 여성 로퍼", price:49800, ok:true, hide:false, url:"https://link.coupang.com/a/jxycQxiHmK", img:"ootd43_n_4_3.jpg"}
+      ]},
+      { name: "그레이 숏코트 버건디 터틀 블랙 플리츠 미니 룩", imgs: ["ootd43_l5_1.jpg"], items: [
+        {name:"비아이와이 여성 봄겨울 럭셔리 모직 숏코트 DH1225", price:45000, ok:true, hide:false, url:"https://link.coupang.com/a/jxBhnNpG1s", img:"ootd43_n_5_1.jpg"},
+        {name:"여유있게 66 size까지 입는 부드러운 기모 겨울 자가드 여성 반목폴라", price:10900, ok:true, hide:false, url:"https://link.coupang.com/a/jxycQL55Iy", img:"ootd43_n_5_2.jpg"},
+        {name:"티류으스 여성 가을 겨울 블랙 플리츠 스커트 하이웨이스트 슬림핏 A라인 미니 Lyw", price:12690, ok:true, hide:false, url:"https://link.coupang.com/a/jxBhnVcjZc", img:"ootd43_n_5_3.jpg"}
+      ]}
+    ]
   }
 ];
