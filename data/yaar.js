@@ -528,5 +528,57 @@ const EPISODES = [
         {name:"[핑크] 블랙 스판 니하이 롱부츠", price:47900, ok:true, hide:false, url:"https://link.coupang.com/a/jeZWGm0yXI", img:"ootd11y_n_7_6.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD12",
+    label: "OOTD 12",
+    pov: "호수 산책하다 친구랑 해 질 때까지 사진 찍는 우리",
+    looks: [
+      { name: "크림 케이블 니트와 핑크 가디건 룩", imgs: ["ootd12y_l1_1.jpg"], items: [
+        {name:"[흑발] cammello 루즈핏 케이블 크롭 니트 베이직 긴팔 스웨터", price:23900, ok:true, hide:false, url:"https://link.coupang.com/a/jvPsVAUSHc", img:"ootd12y_n_1_1.jpg"},
+        {name:"[흑발] 샤일리 모직 체크 A라인 하이웨이스트 미니 스커트", price:15800, ok:true, hide:false, url:"https://link.coupang.com/a/jvPsVK7Bam", img:"ootd12y_n_1_2.jpg"},
+        {name:"[흑발] 착한구두 조이슨 삭스 롱부츠 BLLTS4d248", price:61900, ok:true, hide:true, url:"https://link.coupang.com/a/jvPsVVDBbU", img:"ootd12y_n_1_3.jpg"},
+        {name:"[핑크] 릴리제인 여성용 데일리 간절기 부드러운 니트 기본 가디건", price:24000, ok:true, hide:false, url:"https://link.coupang.com/a/jvPsV6pvVc", img:"ootd12y_n_1_4.jpg"},
+        {name:"[핑크] 하이어리 A라인 플리츠 미니 테니스 스커트", price:17670, ok:true, hide:true, url:"https://link.coupang.com/a/jvPs2g2Nga", img:"ootd12y_n_1_5.jpg"},
+        {name:"[핑크] 벨레페 여성용 쇼미앵클 앵클부츠 5cm", price:26410, ok:true, hide:false, url:"https://link.coupang.com/a/jvPsYK46W4", img:"ootd12y_n_1_6.jpg"}
+      ]},
+      { name: "와인 가디건과 레드 부클 룩", imgs: ["ootd12y_l2_1.jpg"], items: [
+        {name:"[흑발] 스카이코코 여성 도톰니트 아우터 뽀글펜던트크롭가디건", price:26800, ok:true, hide:false, url:"https://link.coupang.com/a/jvPsYWN64a", img:"ootd12y_n_2_1.jpg"},
+        {name:"[흑발] 시크블랙 에민리 여리핏 쉬폰 레이어드 새틴 미니스커트 cpsk7778k63", price:28400, ok:true, hide:true, url:"https://link.coupang.com/a/jvPsY8mdCm", img:"ootd12y_n_2_2.jpg"},
+        {name:"[흑발] 디아망 레이 발편한 키높이 청키 통굽 로퍼 5cm", price:38900, ok:true, hide:false, url:"https://link.coupang.com/a/jvPsZjv1tk", img:"ootd12y_n_2_3.jpg"},
+        {name:"[핑크] 뜨개진 여성용 울 숄더퍼프 부클 라운드 크롭 니트 위시아 가디건", price:17110, ok:true, hide:false, url:"https://link.coupang.com/a/jvPsZudkDk", img:"ootd12y_n_2_4.jpg"},
+        {name:"[핑크] 페이퍼먼츠 스완 A라인 플리츠 미니 스커트 11294", price:15900, ok:true, hide:false, url:"https://link.coupang.com/a/jvPtb0gEfI", img:"ootd12y_n_2_5.jpg"},
+        {name:"[핑크] 타니즈 가이트 기모안감 버클 스웨이드 앵클부츠 3.5cm", price:34900, ok:true, hide:false, url:"https://link.coupang.com/a/jvPs9llHGe", img:"ootd12y_n_2_6.jpg"}
+      ]},
+      { name: "데님 크롭 자켓과 블루 니트 룩", imgs: ["ootd12y_l3_1.jpg"], items: [
+        {name:"[흑발] 자칠 가을 여성용 데님 자켓 한스타일 루즈핏 크롭 데님 자켓", price:39800, ok:true, hide:false, url:"https://link.coupang.com/a/jvPs2BcjuK", img:"ootd12y_n_3_1.jpg"},
+        {name:"[흑발] 아소트 여성 소프트 반목티 반목폴라 얇은 긴팔티 봄가을", price:8890, ok:true, hide:false, url:"https://link.coupang.com/a/jvPs2MQH2y", img:"ootd12y_n_3_2.jpg"},
+        {name:"[흑발] 바나나2 국내제작 스판 쫀쫀 슬림핏 베이직 H라인 미니스커트 3color", price:15310, ok:true, hide:false, url:"https://link.coupang.com/a/jvPtfmRzgG", img:"ootd12y_n_3_3.jpg"},
+        {name:"[흑발] 타니즈 데어 버클 투웨이 통굽 여성 롱 부츠", price:38900, ok:true, hide:false, url:"https://link.coupang.com/a/jvPs23qiJ2", img:"ootd12y_n_3_4.jpg"},
+        {name:"[핑크] 소프트터치 여성 라운드넥 긴팔 니트 데일리 비스코스 니트", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/jvPs5zZ1nU", img:"ootd12y_n_3_5.jpg"},
+        {name:"[핑크] cheibear 여성 하이웨이스트 신축성 미니 데님 스커트 H라인 펜슬 워싱 포켓 클래식 데일리 주말룩 청치마", price:37840, ok:true, hide:false, url:"https://link.coupang.com/a/jvPs5LKqSi", img:"ootd12y_n_3_6.jpg"},
+        {name:"[핑크] 루엔티 따뜻한데 라인까지 커버되는 니트 레그워머", price:6500, ok:true, hide:false, url:"https://link.coupang.com/a/jvPs5Xixqu", img:"ootd12y_n_3_7.jpg"},
+        {name:"[핑크] SNRD 캔버스 스니커즈 SN152", price:49900, ok:true, hide:false, url:"https://link.coupang.com/a/jvPs59chvU", img:"ootd12y_n_3_8.jpg"}
+      ]},
+      { name: "베이지 크롭 자켓과 아이보리 자켓 룩", imgs: ["ootd12y_l4_1.jpg"], items: [
+        {name:"[흑발] ZAJA 여성 가을겨울 스탠드카라 캐주얼 크롭 루즈핏 모직 자켓 데일리", price:99000, ok:true, hide:false, url:"https://link.coupang.com/a/jvPs6kxovk", img:"ootd12y_n_4_1.jpg"},
+        {name:"[흑발] 제르논 반목폴라 골지 니트 긴팔", price:40000, ok:true, hide:false, url:"https://link.coupang.com/a/jvPs8UmoWO", img:"ootd12y_n_4_2.jpg"},
+        {name:"[흑발] 닷이프 A라인 하이웨이스트 핀턱 플리츠 미니 스커트", price:20920, ok:true, hide:false, url:"https://link.coupang.com/a/jvPs86gIcm", img:"ootd12y_n_4_3.jpg"},
+        {name:"[흑발] 플로우폼 여성용 스퀘어토 슬림핏 미들힐 앵클부츠", price:39900, ok:true, hide:false, url:"https://link.coupang.com/a/jvPs9hU6Ka", img:"ootd12y_n_4_4.jpg"},
+        {name:"[핑크] 가을 가디건 퍼 자켓 여성 모던 프리미엄 버튼 포켓 간절기 아우터 데일리 오버핏 루즈핏 숏 코트 감성", price:59800, ok:true, hide:false, url:"https://link.coupang.com/a/jvPs9qgkFM", img:"ootd12y_n_4_5.jpg"},
+        {name:"[핑크] BiYiou 가을 여성 골지 플리츠 니트 스커트 미니 A라인 캐주얼 데일리룩 캠퍼스룩", price:21500, ok:true, hide:false, url:"https://link.coupang.com/a/jvPs9zPfjw", img:"ootd12y_n_4_6.jpg"},
+        {name:"[핑크] 어바웃슈 여성용 스웨이드 니하이 부츠 워커스타일 롱부츠 TSP1321", price:16910, ok:true, hide:true, url:"https://link.coupang.com/a/jvPtb7BX2W", img:"ootd12y_n_4_7.jpg"}
+      ]},
+      { name: "블랙 새틴 베스트와 트위드 리본 룩", imgs: ["ootd12y_l5_1.jpg"], items: [
+        {name:"[흑발] 여성 새틴 셔츠 긴팔 정장사의  블라우스 정장 오피스룩", price:25000, ok:true, hide:false, url:"https://link.coupang.com/a/jvPtcipzcy", img:"ootd12y_n_5_1.jpg"},
+        {name:"[흑발] 바바 브이넥 버튼 니트조끼 레이어드 니트베스트", price:28900, ok:true, hide:false, url:"https://link.coupang.com/a/jvPtcsChFI", img:"ootd12y_n_5_2.jpg"},
+        {name:"[흑발] 비키(VIKI) 여성용 페이크 레더 미니 스커트 THSZI2306", price:37500, ok:true, hide:false, url:"https://link.coupang.com/a/jvPtcC9G4y", img:"ootd12y_n_5_3.jpg"},
+        {name:"[흑발] 여성용 스판 레더 가보시 통굽 오버니 롱부츠 스퀘어토 싸이하이 부츠 블랙ZCBV", price:34000, ok:true, hide:false, url:"https://link.coupang.com/a/jvPtcN1TNs", img:"ootd12y_n_5_4.jpg"},
+        {name:"[핑크] Manatsulife 여성 리본 넥타이 새틴 블라우스", price:35000, ok:true, hide:false, url:"https://link.coupang.com/a/jvPte2H216", img:"ootd12y_n_5_5.jpg"},
+        {name:"[핑크] 패션고리 여성 라운드 데일리 기본 트위드 자켓 H1029", price:42000, ok:true, hide:false, url:"https://link.coupang.com/a/jvPtfdvEbI", img:"ootd12y_n_5_6.jpg"},
+        {name:"[핑크] 바나나2 국내제작 스판 쫀쫀 슬림핏 베이직 H라인 미니스커트 3color", price:25600, ok:true, hide:false, url:"https://link.coupang.com/a/jvPtfmRzgG", img:"ootd12y_n_5_7.jpg"},
+        {name:"[핑크] 착한구두 시앤 V컷 메리제인 플랫슈즈 PMLTS3f197", price:30900, ok:true, hide:false, url:"https://link.coupang.com/a/jvPtfyNyWy", img:"ootd12y_n_5_8.jpg"}
+      ]}
+    ]
   }
 ];
