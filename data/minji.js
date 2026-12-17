@@ -1831,5 +1831,43 @@ const EPISODES = [
         {name:"[Bahn,3컬러] 어반 울 A라인 오피스룩 미니 스커트", price:24800, ok:true, hide:false, url:"https://link.coupang.com/a/jxyd1pW8ZM", img:"ootd44_n_5_3.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD45",
+    label: "OOTD 45",
+    pov: "별마당 트리 앞 데이트인데 패딩 벗어도 되나?",
+    looks: [
+      { name: "화이트 리본 블라우스 블랙 가디건 그레이 미니 메리제인 룩", imgs: ["ootd45_l1_1.jpg"], items: [
+        {name:"포플러앤씨 여성용 리슈라미 플리츠 리본 블라우스 P26FBL061916", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/jy9IPfZATA", img:"ootd45_n_1_1.jpg"},
+        {name:"여성 골드버튼 라운드넥 니트 가디건 긴팔", price:18200, ok:true, hide:false, url:"https://link.coupang.com/a/jy9IPpcD9g", img:"ootd45_n_1_2.jpg"},
+        {name:"예쁜핏 여성 겨울 클레어 헤링본 기모 치마바지 미니스커트 랩/베이직 2디자인 55~100 빅사이즈", price:36800, ok:true, hide:false, url:"https://link.coupang.com/a/jy9IPz5TR6", img:"ootd45_n_1_3.jpg"},
+        {name:"아피나르_라운드토 골든 메리제인 플랫 슈즈", price:14990, ok:true, hide:false, url:"https://link.coupang.com/a/jy9IPOk3Do", img:"ootd45_n_1_4.jpg"},
+        {name:"시너싹스 여성용 클래식 무지 니삭스 2켤레", price:4900, ok:true, hide:false, url:"https://link.coupang.com/a/jy9IPRYC4a", img:"ootd45_n_1_5.jpg"}
+      ]},
+      { name: "아이보리 케이프 니트 블랙 A라인 미니 블랙 롱부츠 룩", imgs: ["ootd45_l2_1.jpg"], items: [
+        {name:"위시드 여성용 베이직 하이넥 슬림 니트 WICDNT013", price:12470, ok:true, hide:false, url:"https://link.coupang.com/a/jy9ISzFLr2", img:"ootd45_n_2_1.jpg"},
+        {name:"여성 챠챠 데일리 케이프 레이어드 폴라 하이넥 니트 스웨터", price:19200, ok:true, hide:false, url:"https://link.coupang.com/a/jy9ISMJjq0", img:"ootd45_n_2_2.jpg"},
+        {name:"다미타니 밴딩 캉캉 미니 스커트 A라인 플레어 치마 OCZ1076", price:18900, ok:true, hide:false, url:"https://link.coupang.com/a/jy9ISRCh8m", img:"ootd45_n_2_3.jpg"},
+        {name:"여성용 스판 레더 가보시 통굽 오버니 롱부츠 스퀘어토 싸이하이 부츠 블랙ZCBV", price:34000, ok:true, hide:false, url:"https://link.coupang.com/a/jy9IS0DEOa", img:"ootd45_n_2_4.jpg"}
+      ]},
+      { name: "차콜 니트 미니 원피스 아이보리 보아 숏자켓 스니커즈 룩", imgs: ["ootd45_l3_1.jpg"], items: [
+        {name:"피어니스트 퍼프소매 니트 골지 미니원피스", price:12300, ok:true, hide:false, url:"https://link.coupang.com/a/jy9ITaDpQG", img:"ootd45_n_3_1.jpg"},
+        {name:"스토리원 여성 양털안감 플리스 자켓 점퍼 후리스 WM-FWOT022", price:9970, ok:true, hide:false, url:"https://link.coupang.com/a/jy9IVIoAGi", img:"ootd45_n_3_2.jpg"},
+        {name:"SNRD 캔버스 스니커즈 SN152", price:15900, ok:true, hide:false, url:"https://link.coupang.com/a/jy9IVT5Wvc", img:"ootd45_n_3_3.jpg"},
+        {name:"레이스장식 니삭스 여성용 편안한 일상복 캐주얼 양말 실내외 활동복 그레이 블랙", price:14520, ok:true, hide:false, url:"https://link.coupang.com/a/jy9IV6wuJM", img:"ootd45_n_3_4.jpg"}
+      ]},
+      { name: "크림 케이블 니트 블랙 퀼팅 자켓 블랙 미니 앵클부츠 룩", imgs: ["ootd45_l4_1.jpg"], items: [
+        {name:"[엔젤디] 여성 꽈배기 케이블 볼륨 소매 니트", price:13570, ok:true, hide:false, url:"https://link.coupang.com/a/jy9IWhWfqC", img:"ootd45_n_4_1.jpg"},
+        {name:"와스프세라트 여성용 퀼팅 자켓 라운드넥 숏기장 다이아 누빔 패턴 앞지퍼 여밈 양쪽 포켓 긴팔 가을 겨울 데일리 캐주얼 아우터 RU0781", price:21000, ok:true, hide:false, url:"https://link.coupang.com/a/jy9IWsFcSO", img:"ootd45_n_4_2.jpg"},
+        {name:"어썸풀 여성용 텐헬 코듀로이 스커트 A24FSK080209", price:14300, ok:true, hide:false, url:"https://link.coupang.com/a/jy9IY6hayi", img:"ootd45_n_4_3.jpg"},
+        {name:"슈즈앤 폭스나인 여성용 포인트 장식 앵클부츠 sn547", price:15900, ok:true, hide:false, url:"https://link.coupang.com/a/jy9IZfLOV2", img:"ootd45_n_4_4.jpg"}
+      ]},
+      { name: "아이보리 터틀 카멜 숏코트 브라운 스웨이드 미니 룩", imgs: ["ootd45_l5_1.jpg"], items: [
+        {name:"ELLE PARIS 여성용 데일리 긴팔 터틀넥 골지 티셔츠", price:7490, ok:true, hide:false, url:"https://link.coupang.com/a/jy9IZkKIbA", img:"ootd45_n_5_1.jpg"},
+        {name:"신상 여성 숏코트 테일러드카라 블랙 브라운 카멜 캐주얼 오버핏 허리조임 가을겨울 데일리 출근룩", price:27870, ok:true, hide:false, url:"https://link.coupang.com/a/jy9IZvFmdE", img:"ootd45_n_5_2.jpg"},
+        {name:"스웨이드 H라인 미니스커트 짧은 치마 몸매 보정 여리핏 러블리룩 가을 겨울 치마", price:18600, ok:true, hide:false, url:"https://link.coupang.com/a/jy9IZJoBe8", img:"ootd45_n_5_3.jpg"},
+        {name:"페이퍼플레인 방한화 겨울신발 앵클 털 숏부츠 PP1546", price:17280, ok:true, hide:false, url:"https://link.coupang.com/a/jy9I2h7Adg", img:"ootd45_n_5_4.jpg"}
+      ]}
+    ]
   }
 ];
