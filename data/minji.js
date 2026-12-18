@@ -1869,5 +1869,39 @@ const EPISODES = [
         {name:"페이퍼플레인 방한화 겨울신발 앵클 털 숏부츠 PP1546", price:17280, ok:true, hide:false, url:"https://link.coupang.com/a/jy9I2h7Adg", img:"ootd45_n_5_4.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD46",
+    label: "OOTD 46",
+    pov: "성수 데이트인데 붉은 벽돌 앞에서 포즈만 열 번 잡음",
+    looks: [
+      { name: "아이보리 하이넥 블랙 레더 크롭 자켓 체크 미니 앵클부츠 룩", imgs: ["ootd46_l1_1.jpg"], items: [
+        {name:"핑크셀럽 여성용 비스코스 포근 목 폴라 니트 티셔츠", price:17900, ok:true, hide:false, url:"https://link.coupang.com/a/jAN1gKMyVU", img:"ootd46_n_1_1.jpg"},
+        {name:"디얼제이 여성용 아방핏 무지 심플 데일리 크롭 투웨이 집업 지퍼 가죽 숏자켓", price:20400, ok:true, hide:false, url:"https://link.coupang.com/a/jAN1gVvwn6", img:"ootd46_n_1_2.jpg"},
+        {name:"샤일리 모직 체크 A라인 하이웨이스트 미니 스커트", price:15800, ok:true, hide:false, url:"https://link.coupang.com/a/jAN1hbWc8a", img:"ootd46_n_1_3.jpg"},
+        {name:"슈즈앤 폭스나인 여성용 포인트 장식 앵클부츠 sn547", price:15990, ok:true, hide:false, url:"https://link.coupang.com/a/jAN1hmfB6q", img:"ootd46_n_1_4.jpg"}
+      ]},
+      { name: "화이트 셔츠 그레이 베스트 카멜 롱코트 블랙 미니 로퍼 룩", imgs: ["ootd46_l2_1.jpg"], items: [
+        {name:"핫스윗 히든버튼 화이트 셔츠 가슴벌어짐 방지 긴팔 블라우스(귀걸이+헤어밴드 포함)", price:16500, ok:true, hide:false, url:"https://link.coupang.com/a/jAN1hqpKLs", img:"ootd46_n_2_1.jpg"},
+        {name:"바바 여성 브이넥 케이블 니트조끼 레이어드 베스트", price:12800, ok:true, hide:false, url:"https://link.coupang.com/a/jAN1ka0FWe", img:"ootd46_n_2_2.jpg"},
+        {name:"여성 울혼방 더블 버튼 롱코트 누빔 안감 오버핏 겨울 아우터 애프리콧카멜", price:31500, ok:true, hide:false, url:"https://link.coupang.com/a/jAN1kkyrbE", img:"ootd46_n_2_3.jpg"},
+        {name:"시크블랙 레브미 A라인 미니 스커트 팬츠 + 벨트 세트 cpsk7624k61", price:30180, ok:true, hide:false, url:"https://link.coupang.com/a/jAN1ksTo8i", img:"ootd46_n_2_4.jpg"},
+        {name:"와폰 여성용 클래식 페니 라운드 통굽 로퍼 ZTC251", price:15500, ok:true, hide:false, url:"https://link.coupang.com/a/jAN1kDhXLU", img:"ootd46_n_2_5.jpg"}
+      ]},
+      { name: "차콜 니트 원피스 크림 보아 자켓 앵클부츠 룩", imgs: ["ootd46_l3_1.jpg"], items: [
+        {name:"바나나2 연말 볼륨업 겨울 골지 니트 목폴라 터틀넥 플레어 미니 원피스", price:28610, ok:true, hide:false, url:"https://link.coupang.com/a/jAN1nkb6fQ", img:"ootd46_n_3_1.jpg"},
+        {name:"스토리원 여성 양털안감 플리스 자켓 점퍼 후리스 WM-FWOT022", price:9970, ok:true, hide:false, url:"https://link.coupang.com/a/jAN1noEwFw", img:"ootd46_n_3_2.jpg"}
+      ]},
+      { name: "블랙 터틀 그레이 가디건 베이지 플리츠 스니커즈 룩", imgs: ["ootd46_l4_1.jpg"], items: [
+        {name:"양놀 여자 터틀넥 목폴라 니트티 오버핏 니트 티셔츠 폴라", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/jAN1nIqBt6", img:"ootd46_n_4_1.jpg"},
+        {name:"모이로브 니트 가디건 여성 브이넥 오버핏 루즈핏 간절기", price:23800, ok:true, hide:false, url:"https://link.coupang.com/a/jAN1nSxyZE", img:"ootd46_n_4_2.jpg"},
+        {name:"메이첼 포히 캐주얼 플리츠 스커트 12326", price:15740, ok:true, hide:false, url:"https://link.coupang.com/a/jAN1qddPFc", img:"ootd46_n_4_3.jpg"}
+      ]},
+      { name: "아이보리 와인 가디건 블랙 미니 메리제인 룩", imgs: ["ootd46_l5_1.jpg"], items: [
+        {name:"핑크셀럽 여성용 비스코스 포근 목 폴라 니트 티셔츠", price:17900, ok:true, hide:false, url:"https://link.coupang.com/a/jAN1gKMyVU", img:"ootd46_n_5_1.jpg"},
+        {name:"하바우 여성 루즈핏 베이직 라운드 니트가디건", price:16900, ok:true, hide:false, url:"https://link.coupang.com/a/jAN1qUQdpc", img:"ootd46_n_5_2.jpg"},
+        {name:"시크블랙 레브미 A라인 미니 스커트 팬츠 + 벨트 세트 cpsk7624k61", price:30180, ok:true, hide:false, url:"https://link.coupang.com/a/jAN1ksTo8i", img:"ootd46_n_5_3.jpg"}
+      ]}
+    ]
   }
 ];
