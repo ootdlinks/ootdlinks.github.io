@@ -1940,5 +1940,40 @@ const EPISODES = [
         {name:"레이스장식 니삭스 여성용 편안한 일상복 캐주얼 양말 실내외 활동복 그레이 블랙", price:14520, ok:true, hide:false, url:"https://link.coupang.com/a/jAOZD0vda8", img:"ootd47_n_5_5.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD48",
+    label: "OOTD 48",
+    pov: "예술의전당 트리 앞인데 친구가 "그 치마 안 추워?" 하는 순간",
+    looks: [
+      { name: "크림 숏패딩 블랙 터틀 그레이 체크 플리츠 미니 앵클부츠 룩", imgs: ["ootd48_l1_1.jpg"], items: [
+        {name:"슈즈앤 폭스나인 여성용 포인트 장식 앵클부츠 sn547", price:15990, ok:true, hide:false, url:"https://link.coupang.com/a/jCtySBPFPU", img:"ootd48_n_1_1.jpg"},
+        {name:"양놀 여자 터틀넥 목폴라 니트티 오버핏 니트 티셔츠 폴라", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/jCtySbh1Ai", img:"ootd48_n_1_2.jpg"},
+        {name:"와폰 여성용 스탠드카라 루즈핏 숏 패딩 점퍼 ZTC257", price:19900, ok:true, hide:false, url:"https://link.coupang.com/a/jCtyR0y376", img:"ootd48_n_1_3.jpg"},
+        {name:"여성용 하이웨이스트 체크 플리츠 스커트 가을 겨울 시즌 심플 슬림핏 A라인 미니스커트", price:23600, ok:true, hide:false, url:"https://link.coupang.com/a/jCtySmHMg8", img:"ootd48_n_1_4.jpg"}
+      ]},
+      { name: "차콜 울 롱코트 화이트 케이블 터틀 블랙 A라인 미니 스웨이드 롱부츠 룩", imgs: ["ootd48_l2_1.jpg"], items: [
+        {name:"KDNC 여성 인조스웨이드 PU 하이웨이스트 A라인 미니스커트", price:27900, ok:true, hide:false, url:"https://link.coupang.com/a/jCtyVcG4U8", img:"ootd48_n_2_1.jpg"},
+        {name:"지시크릿 스웨이드 롱부츠", price:14800, ok:true, hide:false, url:"https://link.coupang.com/a/jCtyVnp2nk", img:"ootd48_n_2_2.jpg"},
+        {name:"타니즈 카넬 더블버튼 로브 울 롱코트", price:39510, ok:true, hide:false, url:"https://link.coupang.com/a/jCtySMI1W8", img:"ootd48_n_2_3.jpg"},
+        {name:"DADADA 여성 목폴라 세미크롭 꽈배기 니트티 케이블 여성긴팔니트티 터틀넥 스웨터", price:19800, ok:true, hide:false, url:"https://link.coupang.com/a/jCtyU177Cu", img:"ootd48_n_2_4.jpg"}
+      ]},
+      { name: "브라운 스웨이드 숏자켓 크림 케이블 니트 브라운 플리츠 미니 로퍼 룩", imgs: ["ootd48_l3_1.jpg"], items: [
+        {name:"스타일닥터 여성 로퍼 발편한 소프트 레더 슬립온 라운드토 리본 장식 데일리 단화 모카신", price:27900, ok:true, hide:false, url:"https://link.coupang.com/a/jCtyX8RKWi", img:"ootd48_n_3_1.jpg"},
+        {name:"여성 메이라드 브라운 카멜 울 플리츠 스커트 가을 겨울 하이웨이스트 힙라인 미니스커트", price:32120, ok:true, hide:false, url:"https://link.coupang.com/a/jCtyXYqoCa", img:"ootd48_n_3_2.jpg"},
+        {name:"vosim가을 여성 스웨이드 숏 자켓 포라칼라 지퍼 오버핏 브라운 캐주얼 아우터 데일리룩", price:31160, ok:true, hide:false, url:"https://link.coupang.com/a/jCtyVwQA9I", img:"ootd48_n_3_3.jpg"},
+        {name:"앤드스타일 여성용 스퀘어넥 케이블 니트 258961", price:16000, ok:true, hide:false, url:"https://link.coupang.com/a/jCtyVNF5uS", img:"ootd48_n_3_4.jpg"}
+      ]},
+      { name: "연핑크 니트 가디건 화이트 블라우스 그레이 플리츠 미니 스니커즈 룩", imgs: ["ootd48_l4_1.jpg"], items: [
+        {name:"여성 플리츠 반신형 가을 겨울 하이웨이스트 중기장 스커트 버클리 회색 울 미니스커트", price:31370, ok:true, hide:false, url:"https://link.coupang.com/a/jCty0EnTpY", img:"ootd48_n_4_1.jpg"},
+        {name:"CBHV 여성 여리핏 펀칭 니트 가디건 라운드넥 긴팔 데일리 상의", price:15800, ok:true, hide:false, url:"https://link.coupang.com/a/jCtyYtAtq0", img:"ootd48_n_4_2.jpg"},
+        {name:"SNRD 캔버스 스니커즈 SN152", price:15900, ok:true, hide:false, url:"https://link.coupang.com/a/jCty0QLDX2", img:"ootd48_n_4_3.jpg"}
+      ]},
+      { name: "블랙 퀼팅 숏자켓 아이보리 하프넥 니트 브라운 체크 울 미니 메리제인 룩", imgs: ["ootd48_l5_1.jpg"], items: [
+        {name:"타니즈 로메아 리본 스트랩 메리제인 플랫슈즈 여성 단화 1cm", price:17010, ok:true, hide:false, url:"https://link.coupang.com/a/jCty3v6PD2", img:"ootd48_n_5_1.jpg"},
+        {name:"클로즈 여성 라운드넥 퀼팅 숏패딩 스냅 단추 이너 패딩 자켓", price:24900, ok:true, hide:false, url:"https://link.coupang.com/a/jCty1dtync", img:"ootd48_n_5_2.jpg"},
+        {name:"안다로미 윈터헤비체크 미니 스커트", price:14070, ok:true, hide:false, url:"https://link.coupang.com/a/jCty3meFz2", img:"ootd48_n_5_3.jpg"}
+      ]}
+    ]
   }
 ];
