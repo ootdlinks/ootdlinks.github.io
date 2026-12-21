@@ -2086,5 +2086,43 @@ const EPISODES = [
         {name:"iDEAER 여성 겨울 패딩 점퍼 루즈핏 다이아몬드 퀼팅 보온 누빔 숏 재킷 아우터", price:18000, ok:true, hide:false, url:"https://link.coupang.com/a/jD9aDNSDkW", img:"ootd50_n_5_4.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD52",
+    label: "OOTD 52",
+    pov: "남산타워 전망 테라스에서 껴입고 인생샷 노린 낮",
+    looks: [
+      { name: "브라운 스웨이드 숏자켓 플래드 플리츠 미니 브라운 롱부츠 룩", imgs: ["ootd52_l1_1.jpg"], items: [
+        {name:"타니즈 데어 버클 투웨이 통굽 여성 롱 부츠", price:28900, ok:true, hide:false, url:"https://link.coupang.com/a/jFNQ3NBgjc", img:"ootd52_n_1_1.jpg"},
+        {name:"style dr 여성 가을 스웨이드 터치 숏 자켓 캐주얼 카라 아우터", price:20900, ok:true, hide:false, url:"https://link.coupang.com/a/jFNQ3i5xpQ", img:"ootd52_n_1_2.jpg"},
+        {name:"신축성 있는 허리 디자인의 체크 모직 스커트, 가을과 겨울을 위한 새로운 만능 하이웨이스트 스커트, 프레피 플리츠 스커트, 골프 스커트", price:18300, ok:true, hide:false, url:"https://link.coupang.com/a/jFNQ3IJ2iq", img:"ootd52_n_1_3.jpg"},
+        {name:"포플러앤씨 여성용 모모아비 반폴라 니트 P25WKN101402", price:23760, ok:true, hide:false, url:"https://link.coupang.com/a/jFNQ3sAWGq", img:"ootd52_n_1_4.jpg"}
+      ]},
+      { name: "베이지 더블 롱코트 그레이 플리츠 미니 흰 니삭스 블랙 로퍼 룩", imgs: ["ootd52_l2_1.jpg"], items: [
+        {name:"착한구두 여성용 샌더슨 페니 레더 로퍼 LFLTR3e851", price:39900, ok:true, hide:false, url:"https://link.coupang.com/a/jFNQ6YaDts", img:"ootd52_n_2_1.jpg"},
+        {name:"젬블링 테니스 플리츠 스커트", price:16900, ok:true, hide:false, url:"https://link.coupang.com/a/jFNQ6HyWL6", img:"ootd52_n_2_2.jpg"},
+        {name:"Xiyuliman 여성용 더블 롱 코트", price:20090, ok:true, hide:false, url:"https://link.coupang.com/a/jFNQ3Y00Z2", img:"ootd52_n_2_3.jpg"},
+        {name:"DADADA 여성 목폴라 세미크롭 꽈배기 니트티 케이블 여성긴팔니트티 터틀넥 스웨터", price:19800, ok:true, hide:false, url:"https://link.coupang.com/a/jFNQ6w7ArY", img:"ootd52_n_2_4.jpg"},
+        {name:"구냥씩 여성용 무지 반장목 니삭스", price:2900, ok:true, hide:false, url:"https://link.coupang.com/a/jFNQ6PtFCe", img:"ootd52_n_2_5.jpg"}
+      ]},
+      { name: "크림 양털 숏자켓 블랙 터틀넥 블랙 가죽 미니 블랙 니하이 부츠 룩", imgs: ["ootd52_l3_1.jpg"], items: [
+        {name:"SONOVA 소노바 부드러운 무지 반폴라 니트 18컬러 여성 데일리 기본핏 쫀쫀한 신축성 슬림핏 이너 긴팔티", price:29800, ok:true, hide:false, url:"https://link.coupang.com/a/jFNQ9CCYXA", img:"ootd52_n_3_1.jpg"},
+        {name:"모노소울 뮤이 5.5cm 싸이하이 롱부츠 쫀쫀 스웨이드 니하이 삭스 옆지퍼 부츠", price:39800, ok:true, hide:false, url:"https://link.coupang.com/a/jFNQ9WdiV2", img:"ootd52_n_3_2.jpg"},
+        {name:"어썸풀 여성용 레오넬로 절개 라인 슬림 미니 스커트 A26FSK070911", price:26900, ok:true, hide:false, url:"https://link.coupang.com/a/jFNQ9NabzE", img:"ootd52_n_3_3.jpg"},
+        {name:"여성 PU 재킷 A라인 스커트 겨울 아이보리색 양털 숏 자켓 퍼 상의", price:48640, ok:true, hide:false, url:"https://link.coupang.com/a/jFNQ67VA4q", img:"ootd52_n_3_4.jpg"}
+      ]},
+      { name: "버건디 롱코트 베이지 플리츠 미니 블랙 앵클부츠 룩", imgs: ["ootd52_l4_1.jpg"], items: [
+        {name:"클래식 모직 플리츠 미니스커트 2553", price:13900, ok:true, hide:false, url:"https://link.coupang.com/a/jFNRcFQPxQ", img:"ootd52_n_4_1.jpg"},
+        {name:"착한구두 나디아 미들힐 앵클부츠 BSSDS4b96100", price:37900, ok:true, hide:false, url:"https://link.coupang.com/a/jFNRcOQP2y", img:"ootd52_n_4_2.jpg"},
+        {name:"엘라코닉 여성 캐시미어 울 핸드메이드 롱코트 겨울 울코트 버건디", price:118900, ok:true, hide:false, url:"https://link.coupang.com/a/jFNRachQaW", img:"ootd52_n_4_3.jpg"},
+        {name:"Y.EDEN 멜로우 포근 라운드 니트", price:16900, ok:true, hide:false, url:"https://link.coupang.com/a/jFNRagEqiG", img:"ootd52_n_4_4.jpg"}
+      ]},
+      { name: "카키 파카 데님 미니 화이트 스니커즈 룩", imgs: ["ootd52_l5_1.jpg"], items: [
+        {name:"제너럴아이디어 여성용 로우라이즈 컷팅 데님 미니스커트 WBE3L13504", price:33920, ok:true, hide:false, url:"https://link.coupang.com/a/jFNRdlzRFk", img:"ootd52_n_5_1.jpg"},
+        {name:"더시럽 여성용 내추럴 루즈핏 스탠드넥 싱글 롱 야상 점퍼", price:35800, ok:true, hide:false, url:"https://link.coupang.com/a/jFNRc0hWUu", img:"ootd52_n_5_2.jpg"},
+        {name:"에버라스트 남성 여성 스니커즈 캐주얼 로우컷 단화 운동화 레이시스 신발 EY 에드스타", price:34500, ok:true, hide:false, url:"https://link.coupang.com/a/jFNRfK5jxY", img:"ootd52_n_5_3.jpg"},
+        {name:"몰토벨리노 로스엔젤리스 소프트 특양면 맨투맨N", price:23680, ok:true, hide:false, url:"https://link.coupang.com/a/jFNRc9zyxg", img:"ootd52_n_5_4.jpg"}
+      ]}
+    ]
   }
 ];
