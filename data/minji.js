@@ -2207,7 +2207,7 @@ const EPISODES = [
     pov: "호텔 로비 트리 앞에서 숙박객인 척 사진 찍을 때",
     looks: [
       { name: "화이트 리본 블라우스 연핑크 카디건 크림 트위드 자켓 블랙 플리츠 미니 메리제인 룩", imgs: ["ootd55_l1_1.jpg"], items: [
-        {name:"케익 왕리본 하객룩 페미닌 고급 쉬폰 블라우스 S93", price:38990, ok:true, hide:false, url:"https://link.coupang.com/a/jHtB8K92LA", img:"ootd55_n_1_1.jpg"},
+        {name:"케익 왕리본 하객룩 페미닌 고급 쉬폰 블라우스 S93", price:68900, ok:true, hide:false, url:"https://link.coupang.com/a/jHtB8K92LA", img:"ootd55_n_1_1.jpg"},
         {name:"페이퍼먼츠 여성용 소브 단추 라운드 보솜 니트 가디건 15771", price:29610, ok:true, hide:false, url:"https://link.coupang.com/a/jHtB8RvONM", img:"ootd55_n_1_2.jpg"},
         {name:"라운드 트위드 자켓 봄 가을 노카라 포켓 여성 하객룩", price:42500, ok:true, hide:false, url:"https://link.coupang.com/a/jHtB88PlJI", img:"ootd55_n_1_3.jpg"},
         {name:"르샵 핀턱 플리츠 밴딩 미니 스커트 DP4WH002A", price:14790, ok:true, hide:false, url:"https://link.coupang.com/a/jHtB9eOYgK", img:"ootd55_n_1_4.jpg"},
