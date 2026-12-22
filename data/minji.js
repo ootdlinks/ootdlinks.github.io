@@ -2162,5 +2162,43 @@ const EPISODES = [
         {name:"에버라스트 남성 여성 스니커즈 캐주얼 로우컷 단화 운동화 레이시스 신발 EY 에드스타", price:34500, ok:true, hide:false, url:"https://link.coupang.com/a/jFMOjDsygm", img:"ootd53_n_5_4.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD54",
+    label: "OOTD 54",
+    pov: "광화문 마켓 트리 앞인데 이 치마 입고 올 날씨 맞나?",
+    looks: [
+      { name: "아이보리 부클 퍼 숏자켓 화이트 하프넥 카멜 플리츠 미니 블랙 앵클부츠 룩", imgs: ["ootd54_l1_1.jpg"], items: [
+        {name:"슈즈앤 폭스나인 여성용 포인트 장식 앵클부츠 sn547", price:15990, ok:true, hide:false, url:"https://link.coupang.com/a/jHsEFRFvIy", img:"ootd54_n_1_1.jpg"},
+        {name:"페이퍼먼츠 스완 A라인 플리츠 미니 스커트 11294", price:19900, ok:true, hide:false, url:"https://link.coupang.com/a/jHsEFGHKOO", img:"ootd54_n_1_2.jpg"},
+        {name:"라뷰드 페이크 퍼 부클 카라 숏자켓", price:24500, ok:true, hide:false, url:"https://link.coupang.com/a/jHsEFnq4L6", img:"ootd54_n_1_3.jpg"},
+        {name:"가을 겨울 따뜻한 여성 반목 니트 하프넥 긴팔 데일리 베이직 모크넥니트", price:21800, ok:true, hide:false, url:"https://link.coupang.com/a/jHsEFwFb5M", img:"ootd54_n_1_4.jpg"}
+      ]},
+      { name: "블랙 숏패딩 레드 케이블 니트 그레이 플리츠 미니 블랙 첼시 부츠 룩", imgs: ["ootd54_l2_1.jpg"], items: [
+        {name:"레트로무드 여성용 첼시 앵클 부츠 RW-4308", price:43900, ok:true, hide:false, url:"https://link.coupang.com/a/jHsEI2E7Zk", img:"ootd54_n_2_1.jpg"},
+        {name:"루미아드 여성 집업 자켓 숏 패딩", price:30380, ok:true, hide:false, url:"https://link.coupang.com/a/jHsEF0zFVk", img:"ootd54_n_2_2.jpg"},
+        {name:"COSYEVNO 여성용 미니스커트 가을 겨울 빈티지 울 플리츠 스커트 A라인 스커트", price:32600, ok:true, hide:false, url:"https://link.coupang.com/a/jHsEISiB9o", img:"ootd54_n_2_3.jpg"},
+        {name:"아이니 여성 케이블 라운드 도톰 니트 스웨터", price:19900, ok:true, hide:false, url:"https://link.coupang.com/a/jHsEIG0sq4", img:"ootd54_n_2_4.jpg"}
+      ]},
+      { name: "브라운 코듀로이 패딩 숏자켓 크림 터틀넥 라이트블루 데님 미니 화이트 니삭스 화이트 스니커즈 룩", imgs: ["ootd54_l3_1.jpg"], items: [
+        {name:"[토바] 코듀로이 패딩 숏자켓 하이넥 오버핏 겨울 아우터 따뜻한 기본점퍼 캐주얼룩 TVC116", price:29900, ok:true, hide:false, url:"https://link.coupang.com/a/jHsEJcZhQq", img:"ootd54_n_3_1.jpg"},
+        {name:"더시럽 여성용 로열 소프트 터치 슬림핏 골지 터틀넥 긴팔 니트", price:21800, ok:true, hide:false, url:"https://link.coupang.com/a/jHsEJoeDSe", img:"ootd54_n_3_2.jpg"},
+        {name:"여성 쿨톤 포인트 차분한 워싱 데님 미니 스커트 라이트블루 1P A라인", price:37430, ok:true, hide:false, url:"https://link.coupang.com/a/jHsELMj56y", img:"ootd54_n_3_3.jpg"},
+        {name:"구냥씩 여성용 무지 반장목 니삭스", price:2900, ok:true, hide:false, url:"https://link.coupang.com/a/jHsELYq0po", img:"ootd54_n_3_4.jpg"},
+        {name:"어바웃슈 여성용 로우탑 가벼운 스니커스 TSP1131", price:8850, ok:true, hide:false, url:"https://link.coupang.com/a/jHsEL4L1yK", img:"ootd54_n_3_5.jpg"}
+      ]},
+      { name: "차콜 롱 가디건 화이트 셔츠 블랙 울 미니 블랙 로퍼 룩", imgs: ["ootd54_l4_1.jpg"], items: [
+        {name:"착한구두 여성용 샌더슨 페니 레더 로퍼 LFLTR3e851", price:39900, ok:true, hide:false, url:"https://link.coupang.com/a/jHsEPeDfjg", img:"ootd54_n_4_1.jpg"},
+        {name:"[Bahn,3컬러] 어반 울 A라인 오피스룩 미니 스커트", price:24780, ok:true, hide:false, url:"https://link.coupang.com/a/jHsEO1NuX6", img:"ootd54_n_4_2.jpg"},
+        {name:"KDNC 여성 니트 가디건 롱가디건 루즈핏 빅사이즈 스웨터 코트", price:29800, ok:true, hide:false, url:"https://link.coupang.com/a/jHsEMd4ZmC", img:"ootd54_n_4_3.jpg"},
+        {name:"셀러크루 여성 스판 오피스 셔츠 블라우스 데일리 출근룩 S- L", price:26400, ok:true, hide:false, url:"https://link.coupang.com/a/jHsEMmm9CK", img:"ootd54_n_4_4.jpg"}
+      ]},
+      { name: "아이보리 롱패딩 블랙 하프넥 그레이 글렌체크 미니 베이지 양털 부츠 룩", imgs: ["ootd54_l5_1.jpg"], items: [
+        {name:"트리샤 여성용 타미나 천연가죽 천연양모 통굽 미니 어그 털부츠 UG-K381", price:38200, ok:true, hide:false, url:"https://link.coupang.com/a/jHsESqLf6i", img:"ootd54_n_5_1.jpg"},
+        {name:"Y.EDEN 구름 포근 반목 니트", price:21900, ok:true, hide:false, url:"https://link.coupang.com/a/jHsEPE654C", img:"ootd54_n_5_2.jpg"},
+        {name:"시크블랙 어추머 글렌 체크 맞주름 플리츠 미니 스커트 cpsk6836k4a", price:20830, ok:true, hide:false, url:"https://link.coupang.com/a/jHtKP02NwG", img:"ootd54_n_5_3.jpg"},
+        {name:"Vigik 여성 가을 겨울 캐주얼 슬림핏 데일리룩 스텐드넥 후드 집업 허리 스트랩 방풍 보온 누빔 웰톤 롱 패딩 아우터", price:31000, ok:true, hide:false, url:"https://link.coupang.com/a/jHuex92bxQ", img:"ootd54_n_5_4.jpg"}
+      ]}
+    ]
   }
 ];
