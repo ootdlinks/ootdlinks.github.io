@@ -2124,5 +2124,43 @@ const EPISODES = [
         {name:"몰토벨리노 로스엔젤리스 소프트 특양면 맨투맨N", price:23680, ok:true, hide:false, url:"https://link.coupang.com/a/jFNRc9zyxg", img:"ootd52_n_5_4.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD53",
+    label: "OOTD 53",
+    pov: "롯데 불빛 정원 앞에서 안 추운 척하며 사진 찍음",
+    looks: [
+      { name: "아이보리 니트 베이지 롱코트 블랙 체크 미니 브라운 롱부츠 룩", imgs: ["ootd53_l1_1.jpg"], items: [
+        {name:"Y.EDEN 구름 포근 반목 니트", price:21900, ok:true, hide:false, url:"https://link.coupang.com/a/jFMN7NQqbc", img:"ootd53_n_1_1.jpg"},
+        {name:"ALLHAVE 여성 겨울 울 혼방 롱 코트", price:78800, ok:true, hide:false, url:"https://link.coupang.com/a/jFMN7ZoOQu", img:"ootd53_n_1_2.jpg"},
+        {name:"샤일리 모직 체크 A라인 하이웨이스트 미니 스커트", price:15800, ok:true, hide:false, url:"https://link.coupang.com/a/jFMN79Hxca", img:"ootd53_n_1_3.jpg"},
+        {name:"타니즈 데어 버클 투웨이 통굽 여성 롱 부츠", price:28900, ok:true, hide:false, url:"https://link.coupang.com/a/jFMN8lfVRs", img:"ootd53_n_1_4.jpg"}
+      ]},
+      { name: "블랙 니트 핑크 퍼 집업 자켓 아이보리 미니 블랙 로퍼 룩", imgs: ["ootd53_l2_1.jpg"], items: [
+        {name:"SONOVA 소노바 부드러운 무지 반폴라 니트 18컬러 여성 데일리 기본핏 쫀쫀한 신축성 슬림핏 이너 긴팔티", price:29800, ok:true, hide:false, url:"https://link.coupang.com/a/jFMN8u75Vs", img:"ootd53_n_2_1.jpg"},
+        {name:"더시럽 여성용 루즈핏 버니 포근 퍼 집업 자켓", price:36800, ok:true, hide:false, url:"https://link.coupang.com/a/jFMOaO6wmq", img:"ootd53_n_2_2.jpg"},
+        {name:"[Bahn,3컬러] 어반 울 A라인 오피스룩 미니 스커트", price:21680, ok:true, hide:false, url:"https://link.coupang.com/a/jFMOaYyrjU", img:"ootd53_n_2_3.jpg"},
+        {name:"착한구두 여성용 샌더슨 페니 레더 로퍼 LFLTR3e851", price:39900, ok:true, hide:false, url:"https://link.coupang.com/a/jFMObhoy4W", img:"ootd53_n_2_4.jpg"}
+      ]},
+      { name: "화이트 셔츠 블랙 니트 조끼 블랙 바이커 자켓 타탄 미니 블랙 앵클부츠 룩", imgs: ["ootd53_l3_1.jpg"], items: [
+        {name:"루나걸 심플 베이직 셔츠", price:16760, ok:true, hide:false, url:"https://link.coupang.com/a/jFMObtlLlk", img:"ootd53_n_3_1.jpg"},
+        {name:"바바 여성 브이넥 케이블 니트조끼 레이어드 베스트", price:12350, ok:true, hide:false, url:"https://link.coupang.com/a/jFMOdAL2zc", img:"ootd53_n_3_2.jpg"},
+        {name:"여성용 소프트한 가죽 카라넥 라이더자켓 숏 자켓 PU자켓 Women's Jacket", price:8800, ok:true, hide:false, url:"https://link.coupang.com/a/jFMOdKXyrQ", img:"ootd53_n_3_3.jpg"},
+        {name:"[Bahn,3컬러] 레트로 타탄 체크 미니 스커트", price:15800, ok:true, hide:false, url:"https://link.coupang.com/a/jFMOdXliZU", img:"ootd53_n_3_4.jpg"},
+        {name:"착한구두 나디아 미들힐 앵클부츠 BSSDS4b96100", price:37900, ok:true, hide:false, url:"https://link.coupang.com/a/jFMOd53Imy", img:"ootd53_n_3_5.jpg"}
+      ]},
+      { name: "모카 니트 베이지 양털 테디 자켓 진밤색 플리츠 미니 브라운 앵클부츠 룩", imgs: ["ootd53_l4_1.jpg"], items: [
+        {name:"디커스텀 여성용 라운드넥 니트 티셔츠", price:15890, ok:true, hide:false, url:"https://link.coupang.com/a/jFMOehuPeu", img:"ootd53_n_4_1.jpg"},
+        {name:"여성 양털 무스탕 코트 겨울 페이크 퍼 아우터 루즈핏 도톰한 보온성 데일리 캐주얼 오버핏", price:56800, ok:true, hide:false, url:"https://link.coupang.com/a/jFMOgwRR6a", img:"ootd53_n_4_2.jpg"},
+        {name:"여성 모헤어 플리츠 반신형 가을 하이웨이스트 미니스커트 아이보리 컬러로 슬림핏 5부 스커트", price:31370, ok:true, hide:false, url:"https://link.coupang.com/a/jFMOgFiGkK", img:"ootd53_n_4_3.jpg"},
+        {name:"올리 소가죽 양모 앵클부츠 3cm", price:35900, ok:true, hide:false, url:"https://link.coupang.com/a/jFMOgOW2KW", img:"ootd53_n_4_4.jpg"}
+      ]},
+      { name: "화이트 보우 가디건 블랙 숏패딩 데님 미니 화이트 스니커즈 룩", imgs: ["ootd53_l5_1.jpg"], items: [
+        {name:"파라다이소 여성용 가을 니트 레이지 스타일 가디건", price:26520, ok:true, hide:false, url:"https://link.coupang.com/a/jFMOg9FLfF", img:"ootd53_n_5_1.jpg"},
+        {name:"루미아드 여성 집업 자켓 숏 패딩", price:30380, ok:true, hide:false, url:"https://link.coupang.com/a/jFMOjiNDfU", img:"ootd53_n_5_2.jpg"},
+        {name:"제너럴아이디어 여성용 로우라이즈 컷팅 데님 미니스커트 WBE3L13504", price:33920, ok:true, hide:false, url:"https://link.coupang.com/a/jFMOjsDKwe", img:"ootd53_n_5_3.jpg"},
+        {name:"에버라스트 남성 여성 스니커즈 캐주얼 로우컷 단화 운동화 레이시스 신발 EY 에드스타", price:34500, ok:true, hide:false, url:"https://link.coupang.com/a/jFMOjDsygm", img:"ootd53_n_5_4.jpg"}
+      ]}
+    ]
   }
 ];
