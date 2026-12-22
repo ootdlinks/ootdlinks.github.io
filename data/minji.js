@@ -2200,5 +2200,44 @@ const EPISODES = [
         {name:"Vigik 여성 가을 겨울 캐주얼 슬림핏 데일리룩 스텐드넥 후드 집업 허리 스트랩 방풍 보온 누빔 웰톤 롱 패딩 아우터", price:31000, ok:true, hide:false, url:"https://link.coupang.com/a/jHuex92bxQ", img:"ootd54_n_5_4.jpg"}
       ]}
     ]
+  },
+  {
+    tab: "OOTD55",
+    label: "OOTD 55",
+    pov: "호텔 로비 트리 앞에서 숙박객인 척 사진 찍을 때",
+    looks: [
+      { name: "화이트 리본 블라우스 연핑크 카디건 크림 트위드 자켓 블랙 플리츠 미니 메리제인 룩", imgs: ["ootd55_l1_1.jpg"], items: [
+        {name:"케익 왕리본 하객룩 페미닌 고급 쉬폰 블라우스 S93", price:38990, ok:true, hide:false, url:"https://link.coupang.com/a/jHtB8K92LA", img:"ootd55_n_1_1.jpg"},
+        {name:"페이퍼먼츠 여성용 소브 단추 라운드 보솜 니트 가디건 15771", price:29610, ok:true, hide:false, url:"https://link.coupang.com/a/jHtB8RvONM", img:"ootd55_n_1_2.jpg"},
+        {name:"라운드 트위드 자켓 봄 가을 노카라 포켓 여성 하객룩", price:42500, ok:true, hide:false, url:"https://link.coupang.com/a/jHtB88PlJI", img:"ootd55_n_1_3.jpg"},
+        {name:"르샵 핀턱 플리츠 밴딩 미니 스커트 DP4WH002A", price:14790, ok:true, hide:false, url:"https://link.coupang.com/a/jHtB9eOYgK", img:"ootd55_n_1_4.jpg"},
+        {name:"디아망 스티치 소프트 레더 메리제인 플랫", price:17900, ok:true, hide:false, url:"https://link.coupang.com/a/jHtB9ps5eK", img:"ootd55_n_1_5.jpg"}
+      ]},
+      { name: "레드 하프넥 블랙 벨트 하프코트 블랙 A라인 미니 스타킹 앵클부츠 룩", imgs: ["ootd55_l2_1.jpg"], items: [
+        {name:"더시럽 여성용 모던 숄더버튼 하프넥 슬림 니트", price:23800, ok:true, hide:false, url:"https://link.coupang.com/a/jHtCb8KBVY", img:"ootd55_n_2_1.jpg"},
+        {name:"미스손 여자 가을겨울 모직코트 벨트 하프코트 스탠드카라 루즈핏 포켓 데일리 울코트 MQ26CX1510", price:24900, ok:true, hide:false, url:"https://link.coupang.com/a/jHtCckcpqv", img:"ootd55_n_2_2.jpg"},
+        {name:"[Bahn,3컬러] 어반 울 A라인 오피스룩 미니 스커트", price:24780, ok:true, hide:false, url:"https://link.coupang.com/a/jHtCcttkqG", img:"ootd55_n_2_3.jpg"},
+        {name:"슈즈앤 폭스나인 여성용 포인트 장식 앵클부츠 sn547", price:15990, ok:true, hide:false, url:"https://link.coupang.com/a/jHtCcFcI3g", img:"ootd55_n_2_4.jpg"}
+      ]},
+      { name: "화이트 티 그레이 니트 조끼 차콜 블레이저 연청 데님 미니 스니커즈 룩", imgs: ["ootd55_l3_1.jpg"], items: [
+        {name:"허블리 여성 슬림 베이직 면 스판 유넥 긴팔 티셔츠 LT", price:10000, ok:true, hide:false, url:"https://link.coupang.com/a/jHtCfmXEVo", img:"ootd55_n_3_1.jpg"},
+        {name:"셀러크루 여성 브이넥 니트조끼 간절기 레이어드 베스트", price:19900, ok:true, hide:false, url:"https://link.coupang.com/a/jHtCfvWYNw", img:"ootd55_n_3_2.jpg"},
+        {name:"미쏘 여성용 테일러드 세미 오버핏 자켓 MIWJKGTB02", price:39920, ok:true, hide:false, url:"https://link.coupang.com/a/jHtCfFMla0", img:"ootd55_n_3_3.jpg"},
+        {name:"여성 쿨톤 포인트 차분한 워싱 데님 미니 스커트 라이트블루 1P A라인", price:37430, ok:true, hide:false, url:"https://link.coupang.com/a/jHtCfOMlFI", img:"ootd55_n_3_4.jpg"},
+        {name:"어바웃슈 여성용 로우탑 가벼운 스니커스 TSP1131", price:8850, ok:true, hide:false, url:"https://link.coupang.com/a/jHtCiBD3S0", img:"ootd55_n_3_5.jpg"}
+      ]},
+      { name: "차콜 니트 미니원피스 아이보리 페이크퍼 숏코트 블랙 니하이 부츠 룩", imgs: ["ootd55_l4_1.jpg"], items: [
+        {name:"제이유미 여성 반목 긴팔 허리라인을 잡아주는 무지 니트 미니 원피스", price:37260, ok:true, hide:false, url:"https://link.coupang.com/a/jHtCiLNO44", img:"ootd55_n_4_1.jpg"},
+        {name:"여성 아이보리 페이크퍼 자켓 루즈핏 숏 보온 인조퍼 코트 겨울 아우터 TS1018", price:29500, ok:true, hide:false, url:"https://link.coupang.com/a/jHtCiYlYia", img:"ootd55_n_4_2.jpg"},
+        {name:"모노소울 뮤이 5.5cm 싸이하이 롱부츠 쫀쫀 스웨이드 니하이 삭스 옆지퍼 부츠", price:39800, ok:true, hide:false, url:"https://link.coupang.com/a/jHtCi46xVs", img:"ootd55_n_4_3.jpg"}
+      ]},
+      { name: "라벤더 니트 화이트 티 크림 숏패딩 다크그레이 플리츠 미니 로퍼 룩", imgs: ["ootd55_l5_1.jpg"], items: [
+        {name:"샤일리 여성 라운드넥 루즈핏 니트 스웨터", price:21800, ok:true, hide:false, url:"https://link.coupang.com/a/jHtCjgeHue", img:"ootd55_n_5_1.jpg"},
+        {name:"라라온 여성용 슬림핏 기본 라운드넥 긴팔 무지 티셔츠 TSP2867", price:6900, ok:true, hide:false, url:"https://link.coupang.com/a/jHtClJ5hZc", img:"ootd55_n_5_2.jpg"},
+        {name:"[루엘라]여성 파스텔 글로시 크롭 숏패딩", price:25900, ok:true, hide:false, url:"https://link.coupang.com/a/jHtClU5Qzs", img:"ootd55_n_5_3.jpg"},
+        {name:"COSYEVNO 여성용 미니스커트 가을 겨울 빈티지 울 플리츠 스커트 A라인 스커트", price:32600, ok:true, hide:false, url:"https://link.coupang.com/a/jHtCl8uNaK", img:"ootd55_n_5_4.jpg"},
+        {name:"착한구두 여성용 샌더슨 페니 레더 로퍼 LFLTR3e851", price:39900, ok:true, hide:false, url:"https://link.coupang.com/a/jHtCmuRiXA", img:"ootd55_n_5_5.jpg"}
+      ]}
+    ]
   }
 ];
